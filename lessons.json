@@ -305,6 +305,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hpY2ggaXMgZXF1YWwgdG8gXHUyMjEyNSh4IFx1MjIxMiAyKT8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyNXggXHUyMjEyIDEwIiwgIlx1MjIxMjV4ICsgMTAiLCAiXHUyMjEyNXggXHUyMjEyIDIiLCAiNXggKyAxMCJdLCAiYSI6IDEsICJ3aHkiOiAiSGl0IGJvdGggdGVybXM6IFx1MjIxMjUgXHUwMGQ3IHggPSBcdTIyMTI1eCBhbmQgXHUyMjEyNSBcdTAwZDcgXHUyMjEyMiA9ICsxMC4ifQ==",
+    "eyJwcm9tcHQiOiAiXHUyMjEyNCh4ICsgMykgPSA4LiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIjEiLCAiNSIsICJcdTIyMTI1IiwgIlx1MjIxMjUvNCJdLCAiYSI6IDIsICJ3aHkiOiAiXHUyMjEyNHggXHUyMjEyIDEyID0gOCBcdTIxOTIgXHUyMjEyNHggPSAyMCBcdTIxOTIgeCA9IFx1MjIxMjUuIn0=",
+    "eyJwcm9tcHQiOiAiNiBcdTIyMTIgMih4IFx1MjIxMiAxKSA9IDEyLiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIlx1MjIxMjQiLCAiNCIsICIyIiwgIlx1MjIxMjIiXSwgImEiOiAzLCAid2h5IjogIjYgXHUyMjEyIDJ4ICsgMiA9IDEyIFx1MjE5MiA4IFx1MjIxMiAyeCA9IDEyIFx1MjE5MiBcdTIyMTIyeCA9IDQgXHUyMTkyIHggPSBcdTIyMTIyLiAoRG9uJ3QgZG8gNiBcdTIyMTIgMiBmaXJzdCEpIn0=",
+    "eyJwcm9tcHQiOiAiQSBzdWIgaXMgYXQgXHUyMjEyNDAgbSAoYmVsb3cgc2VhIGxldmVsKSBhbmQgcmlzZXMgNiBtIGVhY2ggbWludXRlLiBBZnRlciBob3cgbWFueSBtaW51dGVzIGlzIGl0IGF0IFx1MjIxMjEwIG0/IiwgImNob2ljZXMiOiBbIjUiLCAiXHUyMjEyNSIsICIyNS8zIiwgIjUwIl0sICJhIjogMCwgIndoeSI6ICJcdTIyMTI0MCArIDZ0ID0gXHUyMjEyMTAgXHUyMTkyIDZ0ID0gMzAgXHUyMTkyIHQgPSA1IG1pbnV0ZXMuIn0=",
+    "eyJwcm9tcHQiOiAiSWYgXHUyMjEyMygyeCBcdTIyMTIgNCkgPSAzMCwgd2hhdCBpcyB0aGUgdmFsdWUgb2YgMnggXHUyMjEyIDQ/IiwgImNob2ljZXMiOiBbIlx1MjIxMjMiLCAiMTAiLCAiXHUyMjEyMTAiLCAiXHUyMjEyNiJdLCAiYSI6IDIsICJ3aHkiOiAiRGl2aWRlIGJvdGggc2lkZXMgYnkgXHUyMjEyMzogMnggXHUyMjEyIDQgPSBcdTIyMTIxMC4gTm8gbmVlZCB0byBmaW5kIHghIn0="
+   ],
+   "day": 10,
+   "title": "Sign Squad",
+   "video": "videos/day010.mp4",
+   "poster": "videos/day010.jpg",
+   "q": "eyJwcm9tcHQiOiAiXHUyMjEyMih4IFx1MjIxMiA1KSA9IDE2LiBXaGF0IGlzIHRoZSB2YWx1ZSBvZiB4PyIsICJjaG9pY2VzIjogWyIzIiwgIlx1MjIxMjEzIiwgIlx1MjIxMjMiLCAiXHUyMjEyMTEvMiJdLCAiYSI6IDIsICJleHBsYWluIjogIlNwbGFzaCB0aGUgXHUyMjEyMiBvbnRvIGJvdGggdGVybXM6IFx1MjIxMjJ4ICsgMTAgPSAxNiAoXHUyMjEyMiBcdTAwZDcgXHUyMjEyNSA9ICsxMCkuIFRoZW4gXHUyMjEyMnggPSA2LCBzbyB4ID0gXHUyMjEyMy4gQ2hlY2s6IFx1MjIxMjIgXHUwMGQ3IChcdTIyMTIzIFx1MjIxMiA1KSA9IFx1MjIxMjIgXHUwMGQ3IFx1MjIxMjggPSAxNi4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Do one Khan Academy practice set on the distributive property with negative numbers (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=distributive%20property%20with%20negative%20numbers"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type -2(x-5)=16 into the SAT's own calculator and check your answer.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {
