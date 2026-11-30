@@ -339,6 +339,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXHUyMjEyNnggPSA0Mi4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyJcdTIyMTI3IiwgIjciLCAiNDgiLCAiXHUyMjEyNDgiXSwgImEiOiAwLCAid2h5IjogIkRpdmlkZSBieSBcdTIyMTI2OiA0MiBcdTAwZjcgKFx1MjIxMjYpID0gXHUyMjEyNy4gRGlmZmVyZW50IHNpZ25zIG1ha2UgYSBtaW51cy4ifQ==",
+    "eyJwcm9tcHQiOiAiMTAgXHUyMjEyIDJ4ID0gNC4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyIzIiwgIlx1MjIxMjMiLCAiNyIsICJcdTIyMTI3Il0sICJhIjogMCwgIndoeSI6ICJTdWJ0cmFjdCAxMDogXHUyMjEyMnggPSBcdTIyMTI2LiBEaXZpZGUgYnkgXHUyMjEyMjogeCA9IDMgKHNhbWUgc2lnbnMgbWFrZSBhIHBsdXMpLiJ9",
+    "eyJwcm9tcHQiOiAiXHUyMjEyOCBcdTIyMTIgNXggPSAxMi4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI0IiwgIlx1MjIxMjQiLCAiXHUyMjEyNC81IiwgIjQvNSJdLCAiYSI6IDEsICJ3aHkiOiAiQWRkIDg6IFx1MjIxMjV4ID0gMjAuIERpdmlkZSBieSBcdTIyMTI1OiB4ID0gXHUyMjEyNC4ifQ==",
+    "eyJwcm9tcHQiOiAiSXQncyBcdTIyMTIxMlx1MDBiMEYgYXQgNiBhbSBhbmQgdGhlIHRlbXBlcmF0dXJlIGRyb3BzIDNcdTAwYjAgZWFjaCBob3VyLiBBZnRlciBob3cgbWFueSBob3VycyBpcyBpdCBcdTIyMTIyN1x1MDBiMEY/IiwgImNob2ljZXMiOiBbIjUiLCAiXHUyMjEyNSIsICIxMyIsICIxNSJdLCAiYSI6IDAsICJ3aHkiOiAiXHUyMjEyMTIgXHUyMjEyIDNoID0gXHUyMjEyMjcgXHUyMTkyIFx1MjIxMjNoID0gXHUyMjEyMTUgXHUyMTkyIGggPSA1IGhvdXJzLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgOSBcdTIyMTIgNHggPSAyMSwgd2hhdCBpcyB0aGUgdmFsdWUgb2YgNHg/IiwgImNob2ljZXMiOiBbIlx1MjIxMjEyIiwgIjEyIiwgIlx1MjIxMjMiLCAiMzAiXSwgImEiOiAwLCAid2h5IjogIlN1YnRyYWN0IDk6IFx1MjIxMjR4ID0gMTIsIHNvIDR4ID0gXHUyMjEyMTIuIE5vIG5lZWQgdG8gZmluZCB4ISJ9"
+   ],
+   "day": 11,
+   "title": "Minus Mission",
+   "video": "videos/day011.mp4",
+   "poster": "videos/day011.jpg",
+   "q": "eyJwcm9tcHQiOiAiNSBcdTIyMTIgNHggPSAyNS4gV2hhdCBpcyB0aGUgdmFsdWUgb2YgeD8iLCAiY2hvaWNlcyI6IFsiNSIsICJcdTIyMTI1IiwgIjI1IiwgIlx1MjIxMjE1LzIiXSwgImEiOiAxLCAiZXhwbGFpbiI6ICJUaGUgbWludXMgc3RpY2tzIHRvIDR4LCBzbyBpdCdzIFx1MjIxMjR4LiBTdWJ0cmFjdCA1OiBcdTIyMTI0eCA9IDIwLiBEaXZpZGUgYnkgXHUyMjEyNDogeCA9IFx1MjIxMjUuIENoZWNrOiA1IFx1MjIxMiA0KFx1MjIxMjUpID0gNSArIDIwID0gMjUuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Do one Khan Academy practice set on two-step equations with negative numbers (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equations%20with%20negative%20numbers"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 5-4x=25 into the SAT's own calculator and check your answer.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {

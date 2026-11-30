@@ -1,0 +1,125 @@
+{
+  "day": 11,
+  "title": "Minus Mission",
+  "topic": "Negative numbers in equations (sign traps) (Instant Replay: one sign move at a time)",
+  "sat_domain": "Algebra",
+  "level": 5.3,
+  "boss": false,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "MINUS MISSION",
+      "sub": "Instant Replay: one sign at a time",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz, day eleven! Instant Replay, slow-motion edition. Those minus signs are sneaky, so we beat them one tiny step at a time. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "STEP 1: STICKY MINUS",
+      "lines": [
+        {"t": "7 − 3x = 19", "c": "white", "s": 100},
+        {"t": "The minus sticks to 3x", "c": "pink"},
+        {"t": "It's really −3x", "c": "yellow", "s": 100}
+      ],
+      "note": "Circle each sign with its number.",
+      "note_at": 2.5,
+      "say": "Step one. Seven minus three x equals nineteen. That minus sign is glued to the three x. It's really negative three x!"
+    },
+    {
+      "kind": "board",
+      "heading": "STEP 2: MOVE THE 7",
+      "lines": [
+        {"t": "7 − 3x = 19", "c": "white", "s": 100},
+        {"t": "−7 from both sides", "c": "pink"},
+        {"t": "−3x = 12", "c": "yellow", "s": 100}
+      ],
+      "note": "19 − 7 = 12. Keep the −3x!",
+      "note_at": 2.5,
+      "say": "Step two. Subtract seven from both sides. Nineteen minus seven is twelve. Negative three x equals twelve. Keep that minus!"
+    },
+    {
+      "kind": "board",
+      "heading": "STEP 3: DIVIDE BY −3",
+      "lines": [
+        {"t": "−3x = 12", "c": "white", "s": 100},
+        {"t": "x = 12 ÷ (−3)", "c": "yellow", "s": 100},
+        {"t": "x = −4", "c": "green", "s": 100}
+      ],
+      "note": "Check: 7 − 3(−4) = 7 + 12 = 19",
+      "note_at": 2.5,
+      "say": "Step three. Divide by negative three. Twelve divided by negative three is negative four. Check it: seven plus twelve is nineteen. Boom!"
+    },
+    {
+      "kind": "question",
+      "prompt": "5 − 4x = 25",
+      "ask": "What is the value of x?",
+      "choices": ["5", "−5", "25", "−15/2"],
+      "hold": 3.0,
+      "say": "Your turn, champ! Twenty-five XP on the line. Five minus four x equals twenty-five. What is x? Tap your answer below the video!"
+    }
+  ],
+  "question": {
+    "prompt": "5 − 4x = 25. What is the value of x?",
+    "choices": ["5", "−5", "25", "−15/2"],
+    "answer": 1,
+    "explain": "The minus sticks to 4x, so it's −4x. Subtract 5: −4x = 20. Divide by −4: x = −5. Check: 5 − 4(−5) = 5 + 20 = 25.",
+    "trap_notes": {
+      "0": "Dropped the minus: treated −4x = 20 as 4x = 20",
+      "2": "Combined 5 − 4 into 1 first: (5 − 4)x = 25 gives x = 25",
+      "3": "Added 5 instead of subtracting: −4x = 30 gives x = −15/2"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Do one Khan Academy practice set on two-step equations with negative numbers (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equations%20with%20negative%20numbers"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 5-4x=25 into the SAT's own calculator and check your answer.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Digital SAT Math",
+      "label": "You're at Level 5 — the real SAT course is unlocked. Free, made with the College Board.",
+      "url": "https://www.khanacademy.org/digital-sat"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "−6x = 42. What is x?",
+      "choices": ["−7", "7", "48", "−48"],
+      "answer": 0,
+      "why": "Divide by −6: 42 ÷ (−6) = −7. Different signs make a minus."
+    },
+    {
+      "prompt": "10 − 2x = 4. What is x?",
+      "choices": ["3", "−3", "7", "−7"],
+      "answer": 0,
+      "why": "Subtract 10: −2x = −6. Divide by −2: x = 3 (same signs make a plus)."
+    },
+    {
+      "prompt": "−8 − 5x = 12. What is x?",
+      "choices": ["4", "−4", "−4/5", "4/5"],
+      "answer": 1,
+      "why": "Add 8: −5x = 20. Divide by −5: x = −4."
+    },
+    {
+      "prompt": "It's −12°F at 6 am and the temperature drops 3° each hour. After how many hours is it −27°F?",
+      "choices": ["5", "−5", "13", "15"],
+      "answer": 0,
+      "why": "−12 − 3h = −27 → −3h = −15 → h = 5 hours."
+    },
+    {
+      "prompt": "If 9 − 4x = 21, what is the value of 4x?",
+      "choices": ["−12", "12", "−3", "30"],
+      "answer": 0,
+      "why": "Subtract 9: −4x = 12, so 4x = −12. No need to find x!"
+    }
+  ]
+}
