@@ -1,5 +1,5 @@
 {
-  "last_day": 11,
+  "last_day": 12,
   "topic_index": 5,
   "level": 5.3,
   "history": [
@@ -77,8 +77,15 @@
       "day": 11,
       "topic": "Negative numbers in equations (sign traps) (Instant Replay: one sign move at a time)",
       "title": "Minus Mission",
-      "result": "pending",
+      "result": "skipped",
       "sent": true
+    },
+    {
+      "day": 12,
+      "topic": "Negative numbers in equations (sign traps) (Instant Replay: spot the sign slip)",
+      "title": "Sign Detective",
+      "result": "pending",
+      "sent": false
     }
   ]
 }

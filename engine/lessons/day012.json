@@ -1,0 +1,125 @@
+{
+  "day": 12,
+  "title": "Sign Detective",
+  "topic": "Negative numbers in equations (sign traps) (Instant Replay: spot the sign slip)",
+  "sat_domain": "Algebra",
+  "level": 5.3,
+  "boss": false,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "SIGN DETECTIVE",
+      "sub": "Instant Replay: catch the sign slip",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz, day twelve! Instant Replay, detective edition. Somebody lost a minus sign. Your job? Catch the slip before it costs you points!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE CRIME SCENE",
+      "lines": [
+        {"t": "4 − 2x = 10", "c": "white", "s": 100},
+        {"t": "−4 from both sides", "c": "pink"},
+        {"t": "2x = 6   ← ???", "c": "yellow", "s": 100}
+      ],
+      "note": "Where did the minus go?",
+      "note_at": 2.5,
+      "say": "Crime scene! Four minus two x equals ten. Subtract four from both sides, and they wrote two x equals six. Wait, where'd the minus go?"
+    },
+    {
+      "kind": "board",
+      "heading": "THE FIX",
+      "lines": [
+        {"t": "4 − 2x = 10", "c": "white", "s": 100},
+        {"t": "−2x = 6", "c": "yellow", "s": 100},
+        {"t": "x = 6 ÷ (−2) = −3", "c": "green", "s": 100}
+      ],
+      "note": "Check: 4 − 2(−3) = 4 + 6 = 10",
+      "note_at": 2.5,
+      "say": "The fix! The minus stays glued to two x. Negative two x equals six. Divide by negative two: x is negative three. Case closed!"
+    },
+    {
+      "kind": "board",
+      "heading": "DETECTIVE RULE",
+      "lines": [
+        {"t": "Sign + number = one team", "c": "white"},
+        {"t": "Never drop a minus", "c": "pink"},
+        {"t": "Plug it back in to check", "c": "yellow"}
+      ],
+      "note": "Same signs ÷ → plus. Different → minus.",
+      "note_at": 2.5,
+      "say": "Detective rule! A sign and its number are one team. Never leave the minus behind. And always plug your answer back in to check."
+    },
+    {
+      "kind": "question",
+      "prompt": "8 − 3x = 2",
+      "ask": "What is the value of x?",
+      "choices": ["−2", "−6", "2", "−10/3"],
+      "hold": 3.0,
+      "say": "Your turn, detective! Twenty-five XP on the line. Eight minus three x equals two. What is x? Watch that minus and tap your answer below!"
+    }
+  ],
+  "question": {
+    "prompt": "8 − 3x = 2. What is the value of x?",
+    "choices": ["−2", "−6", "2", "−10/3"],
+    "answer": 2,
+    "explain": "The minus sticks to 3x. Subtract 8: −3x = −6. Divide by −3: x = 2 (same signs make a plus). Check: 8 − 3(2) = 2.",
+    "trap_notes": {
+      "0": "Dropped the minus: wrote 3x = −6 and got x = −2",
+      "1": "Stopped at −3x = −6 and read it as x = −6 (forgot to divide)",
+      "3": "Added 8 instead of subtracting: −3x = 10 gives x = −10/3"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Do one Khan Academy practice set on equations with negative coefficients (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equations%20negative%20coefficients"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 8-3x=2 into the SAT's own calculator and check your answer.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Digital SAT Math",
+      "label": "You're at Level 5 — the real SAT course is unlocked. Free, made with the College Board.",
+      "url": "https://www.khanacademy.org/digital-sat"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "−5x = −35. What is x?",
+      "choices": ["7", "−7", "−30", "−40"],
+      "answer": 0,
+      "why": "Divide by −5: same signs make a plus, so x = 7."
+    },
+    {
+      "prompt": "6 − x = 11. What is x?",
+      "choices": ["5", "−5", "17", "−17"],
+      "answer": 1,
+      "why": "Subtract 6: −x = 5, so x = −5."
+    },
+    {
+      "prompt": "−3 − 2x = 9. What is x?",
+      "choices": ["−6", "6", "−3", "3"],
+      "answer": 0,
+      "why": "Add 3: −2x = 12. Divide by −2: x = −6."
+    },
+    {
+      "prompt": "A submarine is at −40 m and rises 5 m each minute. After how many minutes is it at −15 m?",
+      "choices": ["5", "11", "−5", "−11"],
+      "answer": 0,
+      "why": "−40 + 5t = −15 → 5t = 25 → t = 5 minutes."
+    },
+    {
+      "prompt": "If 7 − 5x = −8, what is the value of 5x − 7?",
+      "choices": ["8", "−8", "3", "15"],
+      "answer": 0,
+      "why": "5x − 7 is the opposite of 7 − 5x, so it's 8. (x = 3 checks out too.)"
+    }
+  ]
+}

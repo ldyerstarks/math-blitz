@@ -373,6 +373,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXHUyMjEyNXggPSBcdTIyMTIzNS4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI3IiwgIlx1MjIxMjciLCAiXHUyMjEyMzAiLCAiXHUyMjEyNDAiXSwgImEiOiAwLCAid2h5IjogIkRpdmlkZSBieSBcdTIyMTI1OiBzYW1lIHNpZ25zIG1ha2UgYSBwbHVzLCBzbyB4ID0gNy4ifQ==",
+    "eyJwcm9tcHQiOiAiNiBcdTIyMTIgeCA9IDExLiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIjUiLCAiXHUyMjEyNSIsICIxNyIsICJcdTIyMTIxNyJdLCAiYSI6IDEsICJ3aHkiOiAiU3VidHJhY3QgNjogXHUyMjEyeCA9IDUsIHNvIHggPSBcdTIyMTI1LiJ9",
+    "eyJwcm9tcHQiOiAiXHUyMjEyMyBcdTIyMTIgMnggPSA5LiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIlx1MjIxMjYiLCAiNiIsICJcdTIyMTIzIiwgIjMiXSwgImEiOiAwLCAid2h5IjogIkFkZCAzOiBcdTIyMTIyeCA9IDEyLiBEaXZpZGUgYnkgXHUyMjEyMjogeCA9IFx1MjIxMjYuIn0=",
+    "eyJwcm9tcHQiOiAiQSBzdWJtYXJpbmUgaXMgYXQgXHUyMjEyNDAgbSBhbmQgcmlzZXMgNSBtIGVhY2ggbWludXRlLiBBZnRlciBob3cgbWFueSBtaW51dGVzIGlzIGl0IGF0IFx1MjIxMjE1IG0/IiwgImNob2ljZXMiOiBbIjUiLCAiMTEiLCAiXHUyMjEyNSIsICJcdTIyMTIxMSJdLCAiYSI6IDAsICJ3aHkiOiAiXHUyMjEyNDAgKyA1dCA9IFx1MjIxMjE1IFx1MjE5MiA1dCA9IDI1IFx1MjE5MiB0ID0gNSBtaW51dGVzLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgNyBcdTIyMTIgNXggPSBcdTIyMTI4LCB3aGF0IGlzIHRoZSB2YWx1ZSBvZiA1eCBcdTIyMTIgNz8iLCAiY2hvaWNlcyI6IFsiOCIsICJcdTIyMTI4IiwgIjMiLCAiMTUiXSwgImEiOiAwLCAid2h5IjogIjV4IFx1MjIxMiA3IGlzIHRoZSBvcHBvc2l0ZSBvZiA3IFx1MjIxMiA1eCwgc28gaXQncyA4LiAoeCA9IDMgY2hlY2tzIG91dCB0b28uKSJ9"
+   ],
+   "day": 12,
+   "title": "Sign Detective",
+   "video": "videos/day012.mp4",
+   "poster": "videos/day012.jpg",
+   "q": "eyJwcm9tcHQiOiAiOCBcdTIyMTIgM3ggPSAyLiBXaGF0IGlzIHRoZSB2YWx1ZSBvZiB4PyIsICJjaG9pY2VzIjogWyJcdTIyMTIyIiwgIlx1MjIxMjYiLCAiMiIsICJcdTIyMTIxMC8zIl0sICJhIjogMiwgImV4cGxhaW4iOiAiVGhlIG1pbnVzIHN0aWNrcyB0byAzeC4gU3VidHJhY3QgODogXHUyMjEyM3ggPSBcdTIyMTI2LiBEaXZpZGUgYnkgXHUyMjEyMzogeCA9IDIgKHNhbWUgc2lnbnMgbWFrZSBhIHBsdXMpLiBDaGVjazogOCBcdTIyMTIgMygyKSA9IDIuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Do one Khan Academy practice set on equations with negative coefficients (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equations%20negative%20coefficients"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 8-3x=2 into the SAT's own calculator and check your answer.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {
