@@ -407,6 +407,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXHUyMjEyNHggPSAyOC4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI3IiwgIlx1MjIxMjciLCAiMjQiLCAiXHUyMjEyMzIiXSwgImEiOiAxLCAid2h5IjogIkRpdmlkZSBieSBcdTIyMTI0OiBkaWZmZXJlbnQgc2lnbnMgbWFrZSBhIG1pbnVzLCBzbyB4ID0gXHUyMjEyNy4ifQ==",
+    "eyJwcm9tcHQiOiAiXHUyMjEyOSBcdTIyMTIgeCA9IDQuIFdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiMTMiLCAiXHUyMjEyNSIsICI1IiwgIlx1MjIxMjEzIl0sICJhIjogMywgIndoeSI6ICJBZGQgOTogXHUyMjEyeCA9IDEzLCBzbyB4ID0gXHUyMjEyMTMuIn0=",
+    "eyJwcm9tcHQiOiAiMyBcdTIyMTIgNHggPSBcdTIyMTIxNy4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI1IiwgIlx1MjIxMjUiLCAiMy41IiwgIlx1MjIxMjIwIl0sICJhIjogMCwgIndoeSI6ICJTdWJ0cmFjdCAzOiBcdTIyMTI0eCA9IFx1MjIxMjIwLiBEaXZpZGUgYnkgXHUyMjEyNDogeCA9IDUuIn0=",
+    "eyJwcm9tcHQiOiAiWW91ciBnYW1lIHNjb3JlIGlzIFx1MjIxMjIwLiBZb3UgZ2FpbiAxNSBwb2ludHMgZWFjaCBsZXZlbC4gQWZ0ZXIgaG93IG1hbnkgbGV2ZWxzIGlzIHlvdXIgc2NvcmUgNzA/IiwgImNob2ljZXMiOiBbIjEwLzMiLCAiXHUyMjEyNiIsICI2IiwgIjkwIl0sICJhIjogMiwgIndoeSI6ICJcdTIyMTIyMCArIDE1TCA9IDcwIFx1MjE5MiAxNUwgPSA5MCBcdTIxOTIgTCA9IDYgbGV2ZWxzLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgXHUyMjEyMih4ICsgNCkgPSAxMCwgd2hhdCBpcyB0aGUgdmFsdWUgb2YgeCArIDQ/IiwgImNob2ljZXMiOiBbIlx1MjIxMjkiLCAiXHUyMjEyNSIsICI1IiwgIlx1MjIxMjEiXSwgImEiOiAxLCAid2h5IjogIkRpdmlkZSBib3RoIHNpZGVzIGJ5IFx1MjIxMjI6IHggKyA0ID0gXHUyMjEyNS4gKFx1MjIxMjkgaXMgeCwgbm90IHggKyA0LikifQ=="
+   ],
+   "day": 13,
+   "title": "Below Zero",
+   "video": "videos/day013.mp4",
+   "poster": "videos/day013.jpg",
+   "q": "eyJwcm9tcHQiOiAiQXQgbWlkbmlnaHQgdGhlIHRlbXBlcmF0dXJlIHdhcyA1XHUwMGIwRi4gSXQgZmVsbCAzXHUwMGIwRiBldmVyeSBob3VyLiBBZnRlciBob3cgbWFueSBob3VycyB3YXMgdGhlIHRlbXBlcmF0dXJlIFx1MjIxMjEzXHUwMGIwRj8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyNiIsICIxOCIsICI2IiwgIjgvMyJdLCAiYSI6IDIsICJleHBsYWluIjogIjUgXHUyMjEyIDNoID0gXHUyMjEyMTMuIFN1YnRyYWN0IDU6IFx1MjIxMjNoID0gXHUyMjEyMTguIERpdmlkZSBieSBcdTIyMTIzOiBoID0gNiAoc2FtZSBzaWducyBtYWtlIGEgcGx1cykuIENoZWNrOiA1IFx1MjIxMiAzKDYpID0gXHUyMjEyMTMuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Do one Khan Academy practice set on two-step equation word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equation%20word%20problems"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 5-3x=-13 into the SAT's own calculator and check your answer.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {

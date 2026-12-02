@@ -1,0 +1,195 @@
+{
+  "day": 13,
+  "title": "Below Zero",
+  "topic": "Negative numbers in equations (sign traps) (Instant Replay: signs in real life)",
+  "sat_domain": "Algebra",
+  "level": 5.3,
+  "boss": false,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "BELOW ZERO",
+      "sub": "Instant Replay: signs in real life",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz, day thirteen! We're back, and it's freezing out there. Today minus signs leave the page and hit real life. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "COLD FRONT",
+      "lines": [
+        {
+          "t": "Now: −3°",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "Drops 2° every hour",
+          "c": "pink"
+        },
+        {
+          "t": "When is it −11°?",
+          "c": "yellow"
+        },
+        {
+          "t": "−3 − 2h = −11",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "\"drops\" means minus",
+      "note_at": 2.5,
+      "say": "Cold front! It's negative three degrees and dropping two degrees every hour. When does it hit negative eleven? Negative three minus two h equals negative eleven."
+    },
+    {
+      "kind": "board",
+      "heading": "THAW IT OUT",
+      "lines": [
+        {
+          "t": "−3 − 2h = −11",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "+3 both sides:  −2h = −8",
+          "c": "pink"
+        },
+        {
+          "t": "÷ (−2):  h = 4",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "Check: −3 − 2(4) = −11",
+      "note_at": 2.5,
+      "say": "Add three to both sides: negative two h equals negative eight. Divide by negative two. Same signs make a plus, so h is four hours!"
+    },
+    {
+      "kind": "board",
+      "heading": "SIGN CODE",
+      "lines": [
+        {
+          "t": "below zero → negative",
+          "c": "white"
+        },
+        {
+          "t": "drops, loses → minus",
+          "c": "pink"
+        },
+        {
+          "t": "Answer the question asked",
+          "c": "yellow"
+        }
+      ],
+      "note": "Hours? Degrees? Read it twice.",
+      "note_at": 2.5,
+      "say": "Sign code! Below zero means negative. Drops or loses means minus. And answer the exact question they ask. Hours, not degrees!"
+    },
+    {
+      "kind": "question",
+      "prompt": "It was 5°F. It fell 3°F each hour.",
+      "ask": "After how many hours was it −13°F?",
+      "choices": [
+        "−6",
+        "18",
+        "6",
+        "8/3"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Twenty-five XP on the line. It was five degrees and fell three each hour. After how many hours was it negative thirteen? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "At midnight the temperature was 5°F. It fell 3°F every hour. After how many hours was the temperature −13°F?",
+    "choices": [
+      "−6",
+      "18",
+      "6",
+      "8/3"
+    ],
+    "answer": 2,
+    "explain": "5 − 3h = −13. Subtract 5: −3h = −18. Divide by −3: h = 6 (same signs make a plus). Check: 5 − 3(6) = −13.",
+    "trap_notes": {
+      "0": "Sign slip: wrote −3h = 18 (or divided −18 by 3) and got −6",
+      "1": "Right number, wrong question: 18 is the total degrees it fell, not the hours",
+      "3": "Added 5 instead of subtracting: −3h = −8 gives 8/3"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Do one Khan Academy practice set on two-step equation word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=two-step%20equation%20word%20problems"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 5-3x=-13 into the SAT's own calculator and check your answer.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Digital SAT Math",
+      "label": "You're at Level 5 — the real SAT course is unlocked. Free, made with the College Board.",
+      "url": "https://www.khanacademy.org/digital-sat"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "−4x = 28. What is x?",
+      "choices": [
+        "7",
+        "−7",
+        "24",
+        "−32"
+      ],
+      "answer": 1,
+      "why": "Divide by −4: different signs make a minus, so x = −7."
+    },
+    {
+      "prompt": "−9 − x = 4. What is x?",
+      "choices": [
+        "13",
+        "−5",
+        "5",
+        "−13"
+      ],
+      "answer": 3,
+      "why": "Add 9: −x = 13, so x = −13."
+    },
+    {
+      "prompt": "3 − 4x = −17. What is x?",
+      "choices": [
+        "5",
+        "−5",
+        "3.5",
+        "−20"
+      ],
+      "answer": 0,
+      "why": "Subtract 3: −4x = −20. Divide by −4: x = 5."
+    },
+    {
+      "prompt": "Your game score is −20. You gain 15 points each level. After how many levels is your score 70?",
+      "choices": [
+        "10/3",
+        "−6",
+        "6",
+        "90"
+      ],
+      "answer": 2,
+      "why": "−20 + 15L = 70 → 15L = 90 → L = 6 levels."
+    },
+    {
+      "prompt": "If −2(x + 4) = 10, what is the value of x + 4?",
+      "choices": [
+        "−9",
+        "−5",
+        "5",
+        "−1"
+      ],
+      "answer": 1,
+      "why": "Divide both sides by −2: x + 4 = −5. (−9 is x, not x + 4.)"
+    }
+  ]
+}
