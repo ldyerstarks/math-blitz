@@ -1,0 +1,125 @@
+{
+  "day": 14,
+  "title": "Sign Showdown",
+  "topic": "Boss Battle: Week 2 mix (sign traps, distributing a negative, variables on both sides)",
+  "sat_domain": "Algebra",
+  "level": 5.3,
+  "boss": true,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "SIGN SHOWDOWN",
+      "sub": "Week two boss: every sign trap, one fight",
+      "tag": "SAT skill: Algebra  ·  +50 XP",
+      "say": "Math Blitz, day fourteen! It's Boss Battle day! Minus signs, both sides, the whole gang in one equation. Double XP on the line. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE GAME PLAN",
+      "lines": [
+        {"t": "1. Distribute the minus", "c": "yellow"},
+        {"t": "2. x on one side", "c": "pink"},
+        {"t": "3. Divide, watch the sign", "c": "white"},
+        {"t": "4. Answer what they ask", "c": "green"}
+      ],
+      "say": "Game plan! Distribute the minus to everybody. Get x on one side. Divide and watch the sign. Then answer what they actually ask."
+    },
+    {
+      "kind": "board",
+      "heading": "ROUND ONE",
+      "lines": [
+        {"t": "−3(x − 4) = 2x − 8", "c": "white", "s": 100},
+        {"t": "−3x + 12 = 2x − 8", "c": "pink", "s": 100},
+        {"t": "12 + 8 = 2x + 3x", "c": "yellow", "s": 100},
+        {"t": "20 = 5x  →  x = 4", "c": "green", "s": 100}
+      ],
+      "note": "−3 times −4 is PLUS 12",
+      "note_at": 2.5,
+      "say": "Negative three times x minus four. Negative three times negative four is plus twelve! Move the x's together: twenty equals five x, so x is four."
+    },
+    {
+      "kind": "board",
+      "heading": "BOSS TWIST",
+      "lines": [
+        {"t": "x = 4", "c": "white", "s": 100},
+        {"t": "Asked for x − 4?", "c": "yellow"},
+        {"t": "Say 0, not 4!", "c": "green", "s": 110}
+      ],
+      "note": "Read the last line twice",
+      "note_at": 2.0,
+      "say": "Boss twist! If they ask for x minus four, the answer is zero, not four. Always read the last line twice."
+    },
+    {
+      "kind": "question",
+      "prompt": "−2(x + 3) = 4x − 18",
+      "ask": "What is the value of x + 3?",
+      "choices": ["2", "5", "7", "9"],
+      "hold": 3.0,
+      "say": "Boss time, champ! Fifty XP on the line. Negative two times x plus three equals four x minus eighteen. Careful, they want x plus three! Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "If −2(x + 3) = 4x − 18, what is the value of x + 3?",
+    "choices": ["2", "5", "7", "9"],
+    "answer": 1,
+    "explain": "Distribute: −2x − 6 = 4x − 18. Add 18 and 2x: 12 = 6x, so x = 2. They asked for x + 3, so the answer is 5.",
+    "trap_notes": {
+      "0": "Found x = 2 but answered x instead of x + 3",
+      "2": "Sign slip distributing: wrote −2x + 6 (gives x = 4, so x + 3 = 7)",
+      "3": "Moved −2x the wrong way: 12 = 2x gives x = 6, so x + 3 = 9"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Boss quest: do one Khan Academy practice set on equations with variables on both sides with distribution (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=equations%20with%20variables%20on%20both%20sides%20distributive%20property"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type -2(x+3)=4x-18 into the SAT's own calculator and check where the answer pops up.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Digital SAT Math",
+      "label": "You're at Level 5 — the real SAT course is unlocked. Free, made with the College Board.",
+      "url": "https://www.khanacademy.org/digital-sat"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "−5x + 3 = 18. What is x?",
+      "choices": ["3", "−3", "−4.2", "15"],
+      "answer": 1,
+      "why": "Subtract 3: −5x = 15. Divide by −5: x = −3."
+    },
+    {
+      "prompt": "4(x − 2) = −20. What is x?",
+      "choices": ["−7", "−4.5", "−3", "3"],
+      "answer": 2,
+      "why": "Divide by 4: x − 2 = −5, so x = −3."
+    },
+    {
+      "prompt": "7 − x = 3x − 13. What is x?",
+      "choices": ["5", "−5", "10", "−1.5"],
+      "answer": 0,
+      "why": "Add x and 13: 20 = 4x, so x = 5."
+    },
+    {
+      "prompt": "A diver is at −40 m. She rises 6 m each minute. After how many minutes is she at −10 m?",
+      "choices": ["−5", "5", "30", "25/3"],
+      "answer": 1,
+      "why": "−40 + 6t = −10 → 6t = 30 → t = 5 minutes."
+    },
+    {
+      "prompt": "If 3 − 2(x + 1) = −9, what is the value of 4x?",
+      "choices": ["5", "20", "28", "−40"],
+      "answer": 1,
+      "why": "3 − 2x − 2 = −9 → −2x = −10 → x = 5, so 4x = 20."
+    }
+  ]
+}

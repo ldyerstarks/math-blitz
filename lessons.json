@@ -441,6 +441,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXHUyMjEyNXggKyAzID0gMTguIFdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiMyIsICJcdTIyMTIzIiwgIlx1MjIxMjQuMiIsICIxNSJdLCAiYSI6IDEsICJ3aHkiOiAiU3VidHJhY3QgMzogXHUyMjEyNXggPSAxNS4gRGl2aWRlIGJ5IFx1MjIxMjU6IHggPSBcdTIyMTIzLiJ9",
+    "eyJwcm9tcHQiOiAiNCh4IFx1MjIxMiAyKSA9IFx1MjIxMjIwLiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIlx1MjIxMjciLCAiXHUyMjEyNC41IiwgIlx1MjIxMjMiLCAiMyJdLCAiYSI6IDIsICJ3aHkiOiAiRGl2aWRlIGJ5IDQ6IHggXHUyMjEyIDIgPSBcdTIyMTI1LCBzbyB4ID0gXHUyMjEyMy4ifQ==",
+    "eyJwcm9tcHQiOiAiNyBcdTIyMTIgeCA9IDN4IFx1MjIxMiAxMy4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI1IiwgIlx1MjIxMjUiLCAiMTAiLCAiXHUyMjEyMS41Il0sICJhIjogMCwgIndoeSI6ICJBZGQgeCBhbmQgMTM6IDIwID0gNHgsIHNvIHggPSA1LiJ9",
+    "eyJwcm9tcHQiOiAiQSBkaXZlciBpcyBhdCBcdTIyMTI0MCBtLiBTaGUgcmlzZXMgNiBtIGVhY2ggbWludXRlLiBBZnRlciBob3cgbWFueSBtaW51dGVzIGlzIHNoZSBhdCBcdTIyMTIxMCBtPyIsICJjaG9pY2VzIjogWyJcdTIyMTI1IiwgIjUiLCAiMzAiLCAiMjUvMyJdLCAiYSI6IDEsICJ3aHkiOiAiXHUyMjEyNDAgKyA2dCA9IFx1MjIxMjEwIFx1MjE5MiA2dCA9IDMwIFx1MjE5MiB0ID0gNSBtaW51dGVzLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgMyBcdTIyMTIgMih4ICsgMSkgPSBcdTIyMTI5LCB3aGF0IGlzIHRoZSB2YWx1ZSBvZiA0eD8iLCAiY2hvaWNlcyI6IFsiNSIsICIyMCIsICIyOCIsICJcdTIyMTI0MCJdLCAiYSI6IDEsICJ3aHkiOiAiMyBcdTIyMTIgMnggXHUyMjEyIDIgPSBcdTIyMTI5IFx1MjE5MiBcdTIyMTIyeCA9IFx1MjIxMjEwIFx1MjE5MiB4ID0gNSwgc28gNHggPSAyMC4ifQ=="
+   ],
+   "day": 14,
+   "title": "Sign Showdown",
+   "video": "videos/day014.mp4",
+   "poster": "videos/day014.jpg",
+   "q": "eyJwcm9tcHQiOiAiSWYgXHUyMjEyMih4ICsgMykgPSA0eCBcdTIyMTIgMTgsIHdoYXQgaXMgdGhlIHZhbHVlIG9mIHggKyAzPyIsICJjaG9pY2VzIjogWyIyIiwgIjUiLCAiNyIsICI5Il0sICJhIjogMSwgImV4cGxhaW4iOiAiRGlzdHJpYnV0ZTogXHUyMjEyMnggXHUyMjEyIDYgPSA0eCBcdTIyMTIgMTguIEFkZCAxOCBhbmQgMng6IDEyID0gNngsIHNvIHggPSAyLiBUaGV5IGFza2VkIGZvciB4ICsgMywgc28gdGhlIGFuc3dlciBpcyA1LiJ9",
+   "boss": true,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Boss quest: do one Khan Academy practice set on equations with variables on both sides with distribution (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=equations%20with%20variables%20on%20both%20sides%20distributive%20property"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type -2(x+3)=4x-18 into the SAT's own calculator and check where the answer pops up.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {

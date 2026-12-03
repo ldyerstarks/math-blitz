@@ -1,5 +1,5 @@
 {
-  "last_day": 13,
+  "last_day": 14,
   "topic_index": 5,
   "level": 5.3,
   "history": [
@@ -91,8 +91,15 @@
       "day": 13,
       "topic": "Negative numbers in equations (sign traps) (Instant Replay: signs in real life)",
       "title": "Below Zero",
-      "result": "pending",
+      "result": "skipped",
       "sent": true
+    },
+    {
+      "day": 14,
+      "topic": "Boss Battle: Week 2 mix (sign traps, distributing a negative, variables on both sides)",
+      "title": "Sign Showdown",
+      "result": "pending",
+      "sent": false
     }
   ]
 }
