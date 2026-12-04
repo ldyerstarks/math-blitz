@@ -1,5 +1,5 @@
 {
-  "last_day": 14,
+  "last_day": 15,
   "topic_index": 5,
   "level": 5.3,
   "history": [
@@ -98,8 +98,15 @@
       "day": 14,
       "topic": "Boss Battle: Week 2 mix (sign traps, distributing a negative, variables on both sides)",
       "title": "Sign Showdown",
-      "result": "pending",
+      "result": "skipped",
       "sent": true
+    },
+    {
+      "day": 15,
+      "topic": "Boss Battle: Week 2 mix (Instant Replay: one sign move at a time, then check)",
+      "title": "Showdown Rematch",
+      "result": "pending",
+      "sent": false
     }
   ]
 }

@@ -475,6 +475,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXHUyMjEyNCh4ICsgMSkgPSAxMi4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyJcdTIyMTI0IiwgIlx1MjIxMjIiLCAiNCIsICJcdTIyMTIzIl0sICJhIjogMCwgIndoeSI6ICJEaXZpZGUgYnkgXHUyMjEyNDogeCArIDEgPSBcdTIyMTIzLCBzbyB4ID0gXHUyMjEyNC4ifQ==",
+    "eyJwcm9tcHQiOiAiNSBcdTIyMTIgMnggPSAzeCBcdTIyMTIgMjAuIFdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyNSIsICIyNSIsICI1IiwgIlx1MjIxMjMiXSwgImEiOiAyLCAid2h5IjogIkFkZCAyeCBhbmQgMjAgdG8gYm90aCBzaWRlczogMjUgPSA1eCwgc28geCA9IDUuIn0=",
+    "eyJwcm9tcHQiOiAiXHUyMjEyKHggXHUyMjEyIDcpID0gMnggKyAxLiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIlx1MjIxMjgvMyIsICIyIiwgIjYiLCAiOC8zIl0sICJhIjogMSwgIndoeSI6ICJUaGUgbWludXMgZmxpcHMgYm90aCBzaWduczogXHUyMjEyeCArIDcgPSAyeCArIDEgXHUyMTkyIDYgPSAzeCBcdTIxOTIgeCA9IDIuIn0=",
+    "eyJwcm9tcHQiOiAiSXQncyBcdTIyMTI4XHUwMGIwRiBhbmQgdGhlIHRlbXBlcmF0dXJlIHJpc2VzIDNcdTAwYjAgZWFjaCBob3VyLiBBZnRlciBob3cgbWFueSBob3VycyBpcyBpdCA3XHUwMGIwRj8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyMS8zIiwgIjEvMyIsICIxNSIsICI1Il0sICJhIjogMywgIndoeSI6ICJcdTIyMTI4ICsgM2ggPSA3IFx1MjE5MiAzaCA9IDE1IFx1MjE5MiBoID0gNSBob3Vycy4ifQ==",
+    "eyJwcm9tcHQiOiAiSWYgXHUyMjEyMigzIFx1MjIxMiB4KSA9IDQgXHUyMjEyIHgsIHdoYXQgaXMgdGhlIHZhbHVlIG9mIDN4IFx1MjIxMiAxPyIsICJjaG9pY2VzIjogWyI5IiwgIjEwIiwgIjEwLzMiLCAiXHUyMjEyMzEiXSwgImEiOiAwLCAid2h5IjogIlx1MjIxMjYgKyAyeCA9IDQgXHUyMjEyIHggXHUyMTkyIDN4ID0gMTAsIHNvIDN4IFx1MjIxMiAxID0gOSAobm8gbmVlZCB0byBmaW5kIHghKS4ifQ=="
+   ],
+   "day": 15,
+   "title": "Showdown Rematch",
+   "video": "videos/day015.mp4",
+   "poster": "videos/day015.jpg",
+   "q": "eyJwcm9tcHQiOiAiSWYgXHUyMjEyMyh4IFx1MjIxMiAyKSA9IHggXHUyMjEyIDE0LCB3aGF0IGlzIHRoZSB2YWx1ZSBvZiB4PyIsICJjaG9pY2VzIjogWyIyIiwgIjMiLCAiNSIsICIxMCJdLCAiYSI6IDIsICJleHBsYWluIjogIkRpc3RyaWJ1dGU6IFx1MjIxMjN4ICsgNiA9IHggXHUyMjEyIDE0LiBBZGQgM3ggYW5kIDE0IHRvIGJvdGggc2lkZXM6IDIwID0gNHgsIHNvIHggPSA1LiBDaGVjazogXHUyMjEyMyg1IFx1MjIxMiAyKSA9IFx1MjIxMjkgYW5kIDUgXHUyMjEyIDE0ID0gXHUyMjEyOS4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Rematch quest: do one Khan Academy practice set on multi-step equations with the distributive property (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=multi-step%20equations%20distributive%20property"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type -3(x-2)=x-14 into the SAT's own calculator and see where the answer pops up.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {
