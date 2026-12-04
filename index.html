@@ -35,6 +35,7 @@
   .daytitle b { font-size:22px; }
   .oldday { display:block; width:100%; border:0; cursor:pointer; text-align:left; background:var(--y); color:#0e1230; border-radius:14px; padding:12px 14px; margin-top:10px; font-weight:800; font-size:16px; }
   .oldday small { display:block; font-weight:600; font-size:13px; }
+  .bossbanner.cb { background:var(--g); color:#0e1230; }
   .bossbanner { background:var(--r); color:#fff; font-weight:900; text-align:center; border-radius:14px; padding:10px; margin-top:10px; letter-spacing:1px; animation:pulse 1.2s infinite; }
   @keyframes pulse { 50% { transform:scale(1.03); } }
   .screen { display:none; }
@@ -249,8 +250,8 @@ $("fbSend").onclick = () => {
   const t = $("fbText").value.trim(); if (!t) return;
   call("feedback", { pick: t.slice(0, 500) }); $("fbText").value = ""; $("fb").classList.remove("on"); toast("Sent to Dad 👍"); track("fbs");
 };
-// next video time: 7am on weekdays, 10am on weekends (Eastern)
-function nextDrop() { const d = new Date(Date.now() + 86400000).getDay(); return (d === 0 || d === 6) ? "10am" : "7am"; }
+// next video text: 4pm on weekdays, 10am on weekends (Eastern)
+function nextDrop() { const d = new Date(Date.now() + 86400000).getDay(); return (d === 0 || d === 6) ? "10am" : "4pm"; }
 
 async function boot() {
   const app = $("app");
@@ -260,7 +261,7 @@ async function boot() {
   const latest = man.days[man.days.length - 1];
   const want = parseInt(new URLSearchParams(location.search).get("d") || "0", 10);
   const L = man.days.find(x => x.day === want) || latest;
-  const boss = !!L.boss, mult = boss ? 2 : 1;
+  const boss = !!L.boss; let mult = boss ? 2 : 1;
   Object.assign(STATE, { day: L.day, title: L.title, prizes: man.prizes || {} });
   if (boss) document.body.classList.add("boss");
   if (L.day < latest.day) document.body.classList.add("old");
@@ -291,7 +292,20 @@ async function boot() {
     $("days").querySelectorAll("a").forEach(a => a.onclick = () => { track("p" + a.dataset.d); flush(); });
   };
   renderPlayer();
-  call("stats").then(s => { if (s) { renderPlayer(s); syncDay(s); } });
+  // Comeback day: back after 3+ skipped days = double XP. Only shown when the scoreboard script
+  // reports the rule (comebackGap), so the page never promises XP the scoreboard won't give.
+  const comebackCheck = s => {
+    if (boss || !s || !s.comebackGap || !s.days) return;
+    const prev = Object.keys(s.days).map(Number).filter(n => n < L.day && s.days[String(n)].pick).sort((a, b) => b - a)[0];
+    if (!prev || L.day - prev < s.comebackGap) return;
+    mult = 2;
+    if (!$("cbBanner")) {
+      const b = document.createElement("div"); b.id = "cbBanner"; b.className = "bossbanner cb";
+      b.textContent = "💪 COMEBACK DAY · DOUBLE XP 💪";
+      $("app").insertBefore(b, $("app").querySelector(".daytitle"));
+    }
+  };
+  call("stats").then(s => { if (s) { renderPlayer(s); comebackCheck(s); syncDay(s); } });
 
   // ---------- progress through the four steps ----------
   let cur = null, answeredLocal = store("blitz_ans_" + L.day), unlockedAt = store(ukey) || 0;
