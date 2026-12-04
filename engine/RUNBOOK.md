@@ -1,4 +1,4 @@
-# Math Blitz — daily 7:00 am ET run
+# Math Blitz — daily run (text goes out 4:00 pm ET weekdays, 10:00 am ET weekends)
 
 You are making today's Math Blitz video for Len's 13-year-old son and texting it to him. Personal project (never mix with Len's work). Keep it fun, accurate and short.
 
@@ -11,7 +11,7 @@ You are making today's Math Blitz video for Len's 13-year-old son and texting it
 
 ## 1. Check yesterday and Dad's settings (cheap: one Drive read)
 Read the "Math Blitz Log" Google Sheet with the Google Drive connector (`read_file_content`, sheet ID in the task prompt). It has two tabs:
-- **Sheet1 (log):** one row per event: `watched` (with % watched), `answered` (Picked, Correct? yes/no), `bonus`, `feedback` (a note from Jack — read it and adjust). No `answered` row for the last day → he skipped it (treat like a miss for pacing).
+- **Sheet1 (log):** one row per event: `watched` (with % watched), `answered` (Picked, Correct? yes/no), `bonus`, `feedback` (a note from Jack — read it and adjust). No `answered` row for the last day → he skipped it. A skip is NOT a miss: he never tried it, so don't replay it (see step 2).
 - **Settings:** `Level adjustment` (B2), `Pause texts` (B3), `Note to the video maker` (B4), `Level before adjustment (auto)` (B5).
   - If Pause texts = yes → do nothing today (no video, no text) and stop.
   - His Math Level = B5 + B2, clamped to 1–10. Write today's question at that level.
@@ -21,7 +21,8 @@ Only fall back to Gmail (`subject:"Math Blitz" newer_than:2d`) if the Drive read
 ## 2. Plan today
 - **First check `progress.json`: if the newest day has `"sent": false`, it was never texted. Skip making a new video and just text that day's link (step 5), then set `sent: true` and push.**
 - Today's day number = `progress.json.last_day + 1`. If that's a multiple of 7 → **Boss Battle** (`"boss": true`): no new topic, a harder mixed question over the last 6 days' topics.
-- Otherwise pick the topic per curriculum.md: next topic if he got the last one right; **Instant Replay** (same topic, new angle, one notch easier) if he missed or skipped it.
+- Otherwise pick the topic per curriculum.md: next topic if he got the last one right **or skipped it**; **Instant Replay** (same topic, new angle, one notch easier) only if he answered and got it wrong. Never run the same topic more than 2 days in a row.
+- **Fresh Start day:** if he skipped 3+ days in a row, today is a fresh start: a NEW topic he hasn't seen (next in the list), written half a level easier, shortest video (≈110 words), title and text that sound fun and new, never mention the missed days in the video.
 - Write the question at his Math Level (see the level table in curriculum.md). 4 choices; the 3 wrong ones are the classic mistakes. Double-check the math by actually computing it (run Python). Exactly one choice may be correct.
 
 ## 3. Write the lesson file `engine/lessons/dayNNN.json`
@@ -44,20 +45,23 @@ The page is a 4-step flow: Watch → Answer → Rapid Fire → Bonus, with a ste
 Codes: `vp` play · `vs` tried to skip ahead · `vd` video done · `x`/`n`/`s` + W/A/R/B = went to Watch/Answer/Rapid/Bonus automatically / with the Next button / with the stepper · `L`+letter = tapped a locked step · `A`+letter+`±` = daily answer · `r`N`±` = Rapid Fire answer · `rg` "Got it" after a miss · `qo` opened the quest · `qx` tapped "I did it" before opening · `qd` quest claimed · `me` stats · `p`N past day · `OLD` old-day banner → today · `fb`/`fbs` opened/sent a note to Dad.
 Each run, read yesterday's ux rows and look for friction: locked-step taps, tries to skip, steps he never reached (e.g. answered but no `R`), long gaps, bouncing between steps, old-day visits, notes from Jack. Make **at most one small, safe change** to `index.html` that fixes the clearest problem (wording, button text, which step he lands on, what's shown where). Test it at iPhone size with Playwright using `?test=1` (that turns off all logging so tests never touch his scoreboard), walk the whole flow, look at the screenshots, then commit "Page: <what changed>". Keep the scoreboard rules, XP, prizes, quest lock and the alert script as they are. If there are no ux rows or nothing looks wrong, change nothing. Add one line per change to the "Page changes" list at the end of this file.
 
-## 4b. Nudge rule ("bug him" — Dad's request)
+## 4b. Nudge rule (rewritten 2026-12-04 at Dad's request)
 From the log sheet, count the released days *before today* in a row (most recent first) with **no `answered` row** — the days he skipped.
-- **0–1 skipped:** normal hype text.
-- **2 skipped:** today's text leads with a playful, teasing nudge (never mean or guilt-trippy), e.g. "2 days, no Blitz?! Your streak is on life support 🚑 — 60 seconds to save it" or "Rapid Fire misses you 😤 Dad's prize isn't gonna win itself". Name what's at stake (streak, XP to the next rank, the next prize from engine/config.json). Use send_style "loud". Still only one text per day.
-- **4+ skipped:** same nudge, and also email Len (subject "Math Blitz — Jack has skipped N days") with the dates, so Dad can step in. Don't escalate further on your own.
+Why it changed: Days 9–14 he read every text (two a day, "loud", "streak on life support") and opened none. Guilt and volume weren't working.
+- **Tone, always:** friendly and curious, never guilt. No "life support", "misses you", "on the line", countdowns or streak warnings. Lead with what's NEW or fun about today (the topic, a hook, a 60-second promise). Never send_style "loud".
+- **0–2 skipped:** normal hype text.
+- **3+ skipped:** it's a Fresh Start day (step 2): a light "new one today, 60 seconds" text. No mention of the skipped days.
+- **4+ skipped:** also email Len (subject "Math Blitz — Jack has skipped N days") with the dates, so Dad can step in. Don't escalate further on your own.
+- **One Math Blitz text per day, total.** The 3:15 pm reminder no longer mentions Math Blitz unless it's to say nice work.
 - If Pause texts = yes, skip all of this.
 
 ## 5. Text him (Inkbox iMessage, identity @jackiesmath)
-Send to his number (given in the scheduled-task prompt, never written in this repo) with `inkbox_imessage_send`. One short hype line naming today's topic and the XP on the line, then the link `https://ldyerstarks.github.io/math-blitz/?d=NNN`. Boss days: add send_style "fireworks". Never send more than one text per day; never reply to his messages beyond a short friendly acknowledgment, and nothing personal.
+Send to his number (given in the scheduled-task prompt, never written in this repo) with `inkbox_imessage_send`. One short hype line naming today's topic and the XP on the line, then the link `https://ldyerstarks.github.io/math-blitz/?d=NNN`. Boss days: add send_style "fireworks". No other send styles. Never send more than one text per day; never reply to his messages beyond a short friendly acknowledgment, and nothing personal.
 After a successful send set `sent: true` in progress.json and push. If the send fails because he isn't connected, leave `sent: false` and email Len (the Gmail connector account, subject "Math Blitz — couldn't text him today") with the link so he can forward it.
 
 ## Guardrails
 - Original questions only; never copy Khan/College Board content. Linking is fine.
-- Text at 7:00 am ET on weekdays and 10:00 am ET on Saturdays and Sundays (Dad's rule): if everything is ready earlier, wait until that time before sending.
+- Text at 4:00 pm ET on weekdays and 10:00 am ET on Saturdays and Sundays (changed 2026-12-04: he only ever played afternoons/evenings, or late morning on weekends). The run starts at 9:13 am ET; build and publish, then wait for the send time (use send_later to resume the session, don't sleep for hours).
 - Stop and email Len instead of publishing if the render fails twice or the math can't be verified.
 - Don't change the alert script, the scoreboard rules, or the prizes; those are Len's calls.
 
@@ -66,3 +70,4 @@ After a successful send set `sent: true` in progress.json and push. If the send 
 - 2026-11-23: Added a big "⚡ Rapid Fire · 5 quick taps · +XP" button right under the answer explanation (hidden once Rapid Fire is done). Why: on Day 3 he answered right at 68 s, then left at 90 s without ever reaching Rapid Fire — the only way on was the bottom Next bar.
 - 2026-11-24: Added a "⭐ Last step: Bonus Quest · +30 XP" button right under the Rapid Fire score (hidden once the quest is claimed). Why: on Day 4 he finished Rapid Fire 4/5 at 215 s, then left at 230 s without ever opening the Bonus step — the only way on was the bottom Next bar.
 - 2026-11-26: After a fresh daily answer, the "⚡ Rapid Fire" button now counts down ("starts in 5…") and rolls into Rapid Fire on its own after ~6 s (stops if he taps anywhere else first). Why: on Day 6 he answered right at 111 s and left at 122 s without ever reaching Rapid Fire, even with the button right under the explanation.
+- 2026-12-04 (no page change — rules): one friendly text a day at 4 pm weekdays / 10 am weekends, no guilt nudges, skips move on to a new topic, Fresh Start day after 3+ skips. Why: Days 9–14 every text was read, none opened; he'd been stuck on sign traps for 6 days.

@@ -3,7 +3,7 @@
 Rules for the daily lesson writer:
 - One topic per day, in order. Each video teaches ONE idea in 45–75 seconds, then asks ONE multiple-choice question (4 choices; wrong choices are the classic mistakes).
 - Every 7th day (days 7, 14, 21, …) is a **Boss Battle**: no new topic. A harder mixed question that combines the last week's topics.
-- If he missed yesterday's question, or didn't answer it, the next video re-teaches that topic from a new angle ("Instant Replay") before moving on. Two misses in a row on the same topic → slow down: split it into smaller steps.
+- If he missed yesterday's question, the next video re-teaches that topic from a new angle ("Instant Replay") before moving on. If he didn't answer it at all (skipped), move on to the next topic instead — a skip isn't a miss. Never the same topic more than 2 days in a row. Two misses in a row on the same topic → slow down: split it into smaller steps.
 - If he gets 5 in a row right, start using harder, SAT-style wording for that unit.
 - Questions get closer to real SAT style as the units go on (word problems, "which of the following", grid-in style answers given as choices).
 
@@ -15,7 +15,7 @@ The alert script keeps his Math Level from his answers: +0.18 for a right answer
 - **6.5–8 SAT Medium:** multi-step, combine two ideas, units or context to decode.
 - **8–9.5 SAT Hard:** the hardest-question patterns: parameters (constants like k), "no solution" or "infinitely many", equivalent forms, Desmos-solvable shortcuts.
 - **9.5–10 1600 Mode:** SAT's toughest module-2 style; finish in under 90 seconds.
-Pace through the topic list by results: advance one topic per correct day; on a miss do an Instant Replay of the same topic one level easier; three right in a row at Level 7 or higher lets you skip a topic he clearly already knows (note it in the progress file).
+Pace through the topic list by results: advance one topic per correct or skipped day; on a miss do an Instant Replay of the same topic one level easier; three right in a row at Level 7 or higher lets you skip a topic he clearly already knows (note it in the progress file).
 
 ## Free resources (link only, never copy their content)
 - Every lesson gets a ⭐ Bonus Quest: a Khan Academy practice link for that exact topic, using the search URL `https://www.khanacademy.org/search?page_search_query=<topic words>` (it lists the matching exercise first).
