@@ -509,6 +509,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiNSBtb3JlIHRoYW4gMyB0aW1lcyBhIG51bWJlciBpcyAyNi4gV2hhdCBpcyB0aGUgbnVtYmVyPyIsICJjaG9pY2VzIjogWyI3IiwgIjIxIiwgIjMxLzMiLCAiMTEvMyJdLCAiYSI6IDAsICJ3aHkiOiAiM24gKyA1ID0gMjYgXHUyMTkyIDNuID0gMjEgXHUyMTkyIG4gPSA3LiJ9",
+    "eyJwcm9tcHQiOiAiWW91IGhhdmUgMTggd2lucyBhbmQgZ2V0IDQgbW9yZSBlYWNoIGRheS4gQWZ0ZXIgaG93IG1hbnkgZGF5cyB3aWxsIHlvdSBoYXZlIDUwIHdpbnM/IiwgImNob2ljZXMiOiBbIjEyLjUiLCAiOCIsICIzMiIsICIxNyJdLCAiYSI6IDEsICJ3aHkiOiAiMTggKyA0ZCA9IDUwIFx1MjE5MiA0ZCA9IDMyIFx1MjE5MiBkID0gOCBkYXlzLiJ9",
+    "eyJwcm9tcHQiOiAiVHdpY2UgYSBudW1iZXIsIG1pbnVzIDksIGlzIDE1LiBXaGF0IGlzIHRoZSBudW1iZXI/IiwgImNob2ljZXMiOiBbIjMiLCAiMjQiLCAiMTIiLCAiMzMvMiJdLCAiYSI6IDIsICJ3aHkiOiAiMm4gXHUyMjEyIDkgPSAxNSBcdTIxOTIgMm4gPSAyNCBcdTIxOTIgbiA9IDEyLiJ9",
+    "eyJwcm9tcHQiOiAiQSB0YXhpIGNoYXJnZXMgJDMuNTAgcGx1cyAkMiBwZXIgbWlsZS4gVGhlIHJpZGUgY29zdCAkMTcuNTAuIEhvdyBtYW55IG1pbGVzIHdhcyBpdD8iLCAiY2hvaWNlcyI6IFsiOC43NSIsICIxMC41IiwgIjciLCAiMTQiXSwgImEiOiAyLCAid2h5IjogIjMuNTAgKyAybSA9IDE3LjUwIFx1MjE5MiAybSA9IDE0IFx1MjE5MiBtID0gNyBtaWxlcy4ifQ==",
+    "eyJwcm9tcHQiOiAiU2FtIGhhcyAzIHRpbWVzIGFzIG1hbnkgcG9pbnRzIGFzIEF2YS4gVG9nZXRoZXIgdGhleSBoYXZlIDg0LiBIb3cgbWFueSBNT1JFIHBvaW50cyBkb2VzIFNhbSBoYXZlPyIsICJjaG9pY2VzIjogWyIyMSIsICI2MyIsICI0MiIsICIyOCJdLCAiYSI6IDIsICJ3aHkiOiAiYSArIDNhID0gODQgXHUyMTkyIGEgPSAyMSwgU2FtID0gNjMsIHNvIFNhbSBoYXMgNjMgXHUyMjEyIDIxID0gNDIgbW9yZS4ifQ=="
+   ],
+   "day": 16,
+   "title": "Code Breaker",
+   "video": "videos/day016.mp4",
+   "poster": "videos/day016.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBtb3ZpZSBjbHViIGNvc3RzICQxMiB0byBqb2luIHBsdXMgJDggZm9yIGVhY2ggbW92aWUuIE1heWEgcGFpZCAkNjAgaW4gYWxsLiBIb3cgbWFueSBtb3ZpZXMgZGlkIHNoZSBzZWU/IiwgImNob2ljZXMiOiBbIjcuNSIsICI2IiwgIjkiLCAiNDgiXSwgImEiOiAxLCAiZXhwbGFpbiI6ICJXcml0ZSBpdCBhcyAxMiArIDhtID0gNjAuIFRha2UgYXdheSB0aGUgJDEyIGZlZTogOG0gPSA0OCwgc28gbSA9IDYgbW92aWVzLiBDaGVjazogMTIgKyA4IFx1MDBkNyA2ID0gNjAuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Code Breaker quest: do one Khan Academy practice set on writing equations from word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=linear%20equation%20word%20problems"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 12+8x=60 into the SAT's own calculator and watch the answer pop up.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Digital SAT Math",
+     "label": "You're at Level 5 \u2014 the real SAT course is unlocked. Free, made with the College Board.",
+     "url": "https://www.khanacademy.org/digital-sat"
+    }
+   ]
   }
  ],
  "prizes": {

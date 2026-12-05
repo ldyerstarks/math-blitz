@@ -1,0 +1,128 @@
+{
+  "day": 16,
+  "title": "Code Breaker",
+  "topic": "Turning word problems into equations",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "CODE BREAKER",
+      "sub": "Word problems are just math in disguise.",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz! Brand new mission today: Code Breaker! Word problems are just math in disguise. Sixty seconds to crack the code. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE DECODER",
+      "lines": [
+        {"t": "each / per  →  ×", "c": "pink", "s": 100},
+        {"t": "is / total  →  =", "c": "yellow", "s": 100},
+        {"t": "left / less  →  −", "c": "white", "s": 100},
+        {"t": "more / plus  →  +", "c": "green", "s": 100}
+      ],
+      "note": "Pick a letter for the unknown",
+      "note_at": 2.5,
+      "say": "Here's your decoder ring. Each means times. Is means equals. Left means minus. Pick a letter for the thing you don't know."
+    },
+    {
+      "kind": "board",
+      "heading": "CRACK IT",
+      "lines": [
+        {"t": "Start: 200 coins", "c": "white", "s": 100},
+        {"t": "Skins: 35 each", "c": "pink", "s": 100},
+        {"t": "Left: 60 coins", "c": "yellow", "s": 100},
+        {"t": "200 − 35s = 60", "c": "green", "s": 100}
+      ],
+      "note": "s = number of skins",
+      "note_at": 2.5,
+      "say": "You've got two hundred coins. Skins cost thirty-five each. You end with sixty. That's two hundred minus thirty-five s equals sixty!"
+    },
+    {
+      "kind": "board",
+      "heading": "SOLVE IT",
+      "lines": [
+        {"t": "200 − 35s = 60", "c": "white", "s": 100},
+        {"t": "140 = 35s", "c": "yellow", "s": 100},
+        {"t": "s = 4 skins", "c": "green", "s": 110}
+      ],
+      "note": "Check: 200 − 140 = 60",
+      "note_at": 2.0,
+      "say": "Slide it over: one forty equals thirty-five s. Four skins! Check it: two hundred minus one forty is sixty. Cracked!"
+    },
+    {
+      "kind": "question",
+      "prompt": "$12 to join + $8 per movie = $60",
+      "ask": "How many movies did Maya see?",
+      "choices": ["7.5", "6", "9", "48"],
+      "hold": 3.0,
+      "say": "Your turn, champ! Twelve dollars to join, eight per movie, sixty total. How many movies? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A movie club costs $12 to join plus $8 for each movie. Maya paid $60 in all. How many movies did she see?",
+    "choices": ["7.5", "6", "9", "48"],
+    "answer": 1,
+    "explain": "Write it as 12 + 8m = 60. Take away the $12 fee: 8m = 48, so m = 6 movies. Check: 12 + 8 × 6 = 60.",
+    "trap_notes": {
+      "0": "Ignored the $12 join fee: 60 ÷ 8 = 7.5",
+      "2": "Added the fee instead of taking it away: (60 + 12) ÷ 8 = 9",
+      "3": "Stopped at 8m = 48 and forgot to divide by 8"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Code Breaker quest: do one Khan Academy practice set on writing equations from word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=linear%20equation%20word%20problems"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 12+8x=60 into the SAT's own calculator and watch the answer pop up.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Digital SAT Math",
+      "label": "You're at Level 5 — the real SAT course is unlocked. Free, made with the College Board.",
+      "url": "https://www.khanacademy.org/digital-sat"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "5 more than 3 times a number is 26. What is the number?",
+      "choices": ["7", "21", "31/3", "11/3"],
+      "answer": 0,
+      "why": "3n + 5 = 26 → 3n = 21 → n = 7."
+    },
+    {
+      "prompt": "You have 18 wins and get 4 more each day. After how many days will you have 50 wins?",
+      "choices": ["12.5", "8", "32", "17"],
+      "answer": 1,
+      "why": "18 + 4d = 50 → 4d = 32 → d = 8 days."
+    },
+    {
+      "prompt": "Twice a number, minus 9, is 15. What is the number?",
+      "choices": ["3", "24", "12", "33/2"],
+      "answer": 2,
+      "why": "2n − 9 = 15 → 2n = 24 → n = 12."
+    },
+    {
+      "prompt": "A taxi charges $3.50 plus $2 per mile. The ride cost $17.50. How many miles was it?",
+      "choices": ["8.75", "10.5", "7", "14"],
+      "answer": 2,
+      "why": "3.50 + 2m = 17.50 → 2m = 14 → m = 7 miles."
+    },
+    {
+      "prompt": "Sam has 3 times as many points as Ava. Together they have 84. How many MORE points does Sam have?",
+      "choices": ["21", "63", "42", "28"],
+      "answer": 2,
+      "why": "a + 3a = 84 → a = 21, Sam = 63, so Sam has 63 − 21 = 42 more."
+    }
+  ]
+}
