@@ -543,6 +543,40 @@
      "url": "https://www.khanacademy.org/digital-sat"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiU29sdmU6IHggXHUyMjEyIDUgPCAzIiwgImNob2ljZXMiOiBbInggPCA4IiwgInggPCBcdTIyMTIyIiwgInggPiA4IiwgInggPCBcdTIyMTI4Il0sICJhIjogMCwgIndoeSI6ICJBZGQgNSB0byBib3RoIHNpZGVzOiB4IDwgOC4ifQ==",
+    "eyJwcm9tcHQiOiAiU29sdmU6IFx1MjIxMjR4ID4gMjAiLCAiY2hvaWNlcyI6IFsieCA+IFx1MjIxMjUiLCAieCA8IFx1MjIxMjUiLCAieCA8IDUiLCAieCA+IDUiXSwgImEiOiAxLCAid2h5IjogIkRpdmlkZSBieSBcdTIyMTI0IGFuZCBmbGlwIHRoZSBzaWduOiB4IDwgXHUyMjEyNS4ifQ==",
+    "eyJwcm9tcHQiOiAiU29sdmU6IDN4ICsgMiBcdTIyNjQgMTciLCAiY2hvaWNlcyI6IFsieCBcdTIyNjQgNSIsICJ4IFx1MjI2NSA1IiwgInggXHUyMjY0IDE5LzMiLCAieCBcdTIyNjQgMTUiXSwgImEiOiAwLCAid2h5IjogIjN4IFx1MjI2NCAxNSwgc28geCBcdTIyNjQgNS4gTm8gZmxpcDogeW91IGRpdmlkZWQgYnkgYSBwb3NpdGl2ZS4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBnYW1lIHBhc3MgaXMgJDEwIHBsdXMgJDMgcGVyIGxldmVsLiBZb3UgaGF2ZSAkNDAuIFdoYXQncyB0aGUgbW9zdCBsZXZlbHMgeW91IGNhbiB1bmxvY2s/IiwgImNob2ljZXMiOiBbIjEwIiwgIjEzIiwgIjE2IiwgIjMwIl0sICJhIjogMCwgIndoeSI6ICIxMCArIDNMIFx1MjI2NCA0MCBcdTIxOTIgM0wgXHUyMjY0IDMwIFx1MjE5MiBMIFx1MjI2NCAxMCwgc28gMTAgbGV2ZWxzLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgNSBcdTIyMTIgMnggPiAxMSwgd2hpY2ggdmFsdWUgb2YgeCB3b3Jrcz8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyNCIsICJcdTIyMTIzIiwgIjAiLCAiNCJdLCAiYSI6IDAsICJ3aHkiOiAiXHUyMjEyMnggPiA2IFx1MjE5MiB4IDwgXHUyMjEyMyAoZmxpcCEpLCBhbmQgb25seSBcdTIyMTI0IGlzIGxlc3MgdGhhbiBcdTIyMTIzLiJ9"
+   ],
+   "day": 17,
+   "title": "Flip Zone",
+   "video": "videos/day017.mp4",
+   "poster": "videos/day017.jpg",
+   "q": "eyJwcm9tcHQiOiAiU29sdmU6IDcgXHUyMjEyIDN4IFx1MjI2NSAxOSIsICJjaG9pY2VzIjogWyJ4IFx1MjI2NSBcdTIyMTI0IiwgInggXHUyMjY0IFx1MjIxMjQiLCAieCBcdTIyNjUgNCIsICJ4IFx1MjI2NCBcdTIyMTIyNi8zIl0sICJhIjogMSwgImV4cGxhaW4iOiAiVGFrZSA3IGZyb20gYm90aCBzaWRlczogXHUyMjEyM3ggXHUyMjY1IDEyLiBEaXZpZGUgYnkgXHUyMjEyMyBhbmQgZmxpcCB0aGUgc2lnbjogeCBcdTIyNjQgXHUyMjEyNC4gQ2hlY2sgeCA9IFx1MjIxMjU6IDcgKyAxNSA9IDIyLCBhbmQgMjIgXHUyMjY1IDE5LiJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Flip Zone quest: do one Khan Academy practice set on two-step inequalities (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=two-step%20inequalities"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 7-3x>=19 into the SAT's own calculator and see which side gets shaded.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

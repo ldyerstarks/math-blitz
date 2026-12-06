@@ -1,6 +1,6 @@
 {
-  "last_day": 16,
-  "topic_index": 6,
+  "last_day": 17,
+  "topic_index": 7,
   "level": 5.3,
   "history": [
     {
@@ -112,8 +112,15 @@
       "day": 16,
       "topic": "Turning word problems into equations (Fresh Start)",
       "title": "Code Breaker",
-      "result": "pending",
+      "result": "skipped",
       "sent": true
+    },
+    {
+      "day": 17,
+      "topic": "Inequalities: solving, and flipping the sign (Fresh Start)",
+      "title": "Flip Zone",
+      "result": "pending",
+      "sent": false
     }
   ]
 }

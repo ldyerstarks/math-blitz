@@ -1,0 +1,126 @@
+{
+  "day": 17,
+  "title": "Flip Zone",
+  "topic": "Inequalities: solving, and flipping the sign",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "FLIP ZONE",
+      "sub": "Inequalities: one sneaky twist.",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz! Brand new zone today: the Flip Zone! Inequalities work just like equations, with one sneaky twist. Sixty seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "SAME MOVES",
+      "lines": [
+        {"t": "x + 4 > 10", "c": "white", "s": 100},
+        {"t": "−4 on both sides", "c": "pink", "s": 90},
+        {"t": "x > 6", "c": "green", "s": 110}
+      ],
+      "note": "Solve it like an equation",
+      "note_at": 2.0,
+      "say": "x plus four is greater than ten. Take four from both sides, same as always. x is greater than six. Easy!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE FLIP",
+      "lines": [
+        {"t": "−2x < 8", "c": "white", "s": 100},
+        {"t": "÷ (−2)  →  FLIP IT", "c": "pink", "s": 100},
+        {"t": "x > −4", "c": "green", "s": 110}
+      ],
+      "note": "× or ÷ by a negative? Flip the sign!",
+      "note_at": 2.5,
+      "say": "Now the twist. Negative two x is less than eight. Divide by negative two, and the sign flips! x is greater than negative four."
+    },
+    {
+      "kind": "board",
+      "heading": "CHECK IT",
+      "lines": [
+        {"t": "Try x = 0", "c": "white", "s": 100},
+        {"t": "−2 × 0 = 0", "c": "yellow", "s": 100},
+        {"t": "0 < 8  works!", "c": "green", "s": 110}
+      ],
+      "note": "Plug one in to be sure",
+      "note_at": 2.0,
+      "say": "Check it. Plug in zero. Zero is less than eight. It works!"
+    },
+    {
+      "kind": "question",
+      "prompt": "7 − 3x ≥ 19",
+      "ask": "Which one is right?",
+      "choices": ["x ≥ −4", "x ≤ −4", "x ≥ 4", "x ≤ −26/3"],
+      "hold": 3.0,
+      "say": "Your turn, champ! Seven minus three x is at least nineteen. Watch for the flip. Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "Solve: 7 − 3x ≥ 19",
+    "choices": ["x ≥ −4", "x ≤ −4", "x ≥ 4", "x ≤ −26/3"],
+    "answer": 1,
+    "explain": "Take 7 from both sides: −3x ≥ 12. Divide by −3 and flip the sign: x ≤ −4. Check x = −5: 7 + 15 = 22, and 22 ≥ 19.",
+    "trap_notes": {
+      "0": "Divided by −3 but forgot to flip the sign",
+      "2": "Dropped the negative: divided by 3 instead of −3",
+      "3": "Added 7 instead of taking it away: −3x ≥ 26"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Flip Zone quest: do one Khan Academy practice set on two-step inequalities (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=two-step%20inequalities"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 7-3x>=19 into the SAT's own calculator and see which side gets shaded.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Solve: x − 5 < 3",
+      "choices": ["x < 8", "x < −2", "x > 8", "x < −8"],
+      "answer": 0,
+      "why": "Add 5 to both sides: x < 8."
+    },
+    {
+      "prompt": "Solve: −4x > 20",
+      "choices": ["x > −5", "x < −5", "x < 5", "x > 5"],
+      "answer": 1,
+      "why": "Divide by −4 and flip the sign: x < −5."
+    },
+    {
+      "prompt": "Solve: 3x + 2 ≤ 17",
+      "choices": ["x ≤ 5", "x ≥ 5", "x ≤ 19/3", "x ≤ 15"],
+      "answer": 0,
+      "why": "3x ≤ 15, so x ≤ 5. No flip: you divided by a positive."
+    },
+    {
+      "prompt": "A game pass is $10 plus $3 per level. You have $40. What's the most levels you can unlock?",
+      "choices": ["10", "13", "16", "30"],
+      "answer": 0,
+      "why": "10 + 3L ≤ 40 → 3L ≤ 30 → L ≤ 10, so 10 levels."
+    },
+    {
+      "prompt": "If 5 − 2x > 11, which value of x works?",
+      "choices": ["−4", "−3", "0", "4"],
+      "answer": 0,
+      "why": "−2x > 6 → x < −3 (flip!), and only −4 is less than −3."
+    }
+  ]
+}
