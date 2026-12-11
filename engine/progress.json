@@ -120,7 +120,9 @@
       "topic": "Inequalities: solving, and flipping the sign (Fresh Start)",
       "title": "Flip Zone",
       "result": "pending",
-      "sent": false
+      "sent": true,
+      "sent_date": "2026-12-11",
+      "asked": "A) basketball / B) video games"
     }
   ],
   "picks": [],
