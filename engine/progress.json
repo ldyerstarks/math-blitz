@@ -129,9 +129,10 @@
       "topic": "Inequalities in word problems (\"at least\", \"no more than\") (Fresh Start)",
       "title": "Clutch Points",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "basketball",
-      "asked": "A) video games / B) food"
+      "asked": "A) video games / B) food",
+      "sent_date": "2026-12-12"
     }
   ],
   "picks": [],
