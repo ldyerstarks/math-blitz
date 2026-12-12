@@ -1,0 +1,128 @@
+{
+  "day": 18,
+  "title": "Clutch Points",
+  "topic": "Inequalities in word problems (\"at least\", \"no more than\")",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "basketball",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "CLUTCH POINTS",
+      "sub": "Turn game talk into math.",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz! New one today: Clutch Points! Words like at least turn into math symbols. Sixty seconds on the clock. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "WORDS → SYMBOLS",
+      "lines": [
+        {"t": "at least  →  ≥", "c": "green", "s": 100},
+        {"t": "no more than  →  ≤", "c": "pink", "s": 100},
+        {"t": "more than  →  >", "c": "yellow", "s": 100}
+      ],
+      "note": "\"At least\" includes the number itself",
+      "note_at": 2.5,
+      "say": "At least means greater than or equal to. No more than means less than or equal to. More than? Just greater than."
+    },
+    {
+      "kind": "board",
+      "heading": "GAME TIME",
+      "lines": [
+        {"t": "6 pts, +3 per shot", "c": "white", "s": 90},
+        {"t": "need at least 18", "c": "yellow", "s": 90},
+        {"t": "6 + 3s ≥ 18", "c": "pink", "s": 100},
+        {"t": "s ≥ 4", "c": "green", "s": 110}
+      ],
+      "note": "Solve it like an equation",
+      "note_at": 2.5,
+      "say": "Six points, three per shot, need at least eighteen. Six plus three s is at least eighteen. Solve it: s is at least four!"
+    },
+    {
+      "kind": "board",
+      "heading": "CHECK IT",
+      "lines": [
+        {"t": "s = 4", "c": "white", "s": 100},
+        {"t": "6 + 3 × 4 = 18", "c": "yellow", "s": 100},
+        {"t": "18 ≥ 18  works!", "c": "green", "s": 110}
+      ],
+      "note": "Plug it back in to be sure",
+      "note_at": 2.0,
+      "say": "Check it. Four shots: six plus twelve is eighteen. Eighteen counts, because at least includes it!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Need at least 55",
+      "ask": "Your team has 41 points. Each basket is 2 points. How many more baskets, b?",
+      "choices": ["b ≥ 14", "b ≤ 7", "b ≥ 7", "b ≥ 48"],
+      "hold": 3.0,
+      "say": "Your shot, champ! Your team has forty-one. Each basket is two. You need at least fifty-five. Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "Your team has 41 points. Each basket is 2 points. You need at least 55 to win. How many more baskets, b?",
+    "choices": ["b ≥ 14", "b ≤ 7", "b ≥ 7", "b ≥ 48"],
+    "answer": 2,
+    "explain": "41 + 2b ≥ 55, so 2b ≥ 14 and b ≥ 7. Check: 41 + 2 × 7 = 55, and 55 counts as at least 55.",
+    "trap_notes": {
+      "0": "Found the 14 points still needed but forgot each basket is worth 2",
+      "1": "Used ≤: 'at least' means ≥",
+      "3": "Added 41 instead of taking it away: 2b ≥ 96"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Clutch Points quest: do one Khan Academy practice set on inequality word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=inequality%20word%20problems"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 41+2x>=55 into the SAT's own calculator and see where the shading starts.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "\"Score at least 12 points\" means p is...",
+      "choices": ["p ≤ 12", "p < 12", "p ≥ 12", "p > 12"],
+      "answer": 2,
+      "why": "At least 12 means 12 or more: p ≥ 12."
+    },
+    {
+      "prompt": "Game tickets are $8 each. You can spend no more than $50. Which fits t tickets?",
+      "choices": ["8t ≤ 50", "8t ≥ 50", "t + 8 ≤ 50", "8t < 50"],
+      "answer": 0,
+      "why": "Cost is 8t, and no more than $50 means ≤ 50."
+    },
+    {
+      "prompt": "Solve: 5s + 10 ≥ 35",
+      "choices": ["s ≥ 9", "s ≥ 5", "s ≤ 5", "s ≥ 25"],
+      "answer": 1,
+      "why": "Take 10: 5s ≥ 25. Divide by 5: s ≥ 5."
+    },
+    {
+      "prompt": "You have $30 for new hoops shoes and save $15 a week. You need at least $120. Fewest weeks?",
+      "choices": ["8", "10", "6", "5"],
+      "answer": 2,
+      "why": "30 + 15w ≥ 120 → 15w ≥ 90 → w ≥ 6."
+    },
+    {
+      "prompt": "Each shot made is 3 points. To score MORE than 20 points, what's the fewest shots?",
+      "choices": ["6", "7", "8", "60"],
+      "answer": 1,
+      "why": "3s > 20 → s > 6.67, and shots are whole numbers, so 7 (21 points)."
+    }
+  ]
+}

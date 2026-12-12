@@ -577,6 +577,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiXCJTY29yZSBhdCBsZWFzdCAxMiBwb2ludHNcIiBtZWFucyBwIGlzLi4uIiwgImNob2ljZXMiOiBbInAgXHUyMjY0IDEyIiwgInAgPCAxMiIsICJwIFx1MjI2NSAxMiIsICJwID4gMTIiXSwgImEiOiAyLCAid2h5IjogIkF0IGxlYXN0IDEyIG1lYW5zIDEyIG9yIG1vcmU6IHAgXHUyMjY1IDEyLiJ9",
+    "eyJwcm9tcHQiOiAiR2FtZSB0aWNrZXRzIGFyZSAkOCBlYWNoLiBZb3UgY2FuIHNwZW5kIG5vIG1vcmUgdGhhbiAkNTAuIFdoaWNoIGZpdHMgdCB0aWNrZXRzPyIsICJjaG9pY2VzIjogWyI4dCBcdTIyNjQgNTAiLCAiOHQgXHUyMjY1IDUwIiwgInQgKyA4IFx1MjI2NCA1MCIsICI4dCA8IDUwIl0sICJhIjogMCwgIndoeSI6ICJDb3N0IGlzIDh0LCBhbmQgbm8gbW9yZSB0aGFuICQ1MCBtZWFucyBcdTIyNjQgNTAuIn0=",
+    "eyJwcm9tcHQiOiAiU29sdmU6IDVzICsgMTAgXHUyMjY1IDM1IiwgImNob2ljZXMiOiBbInMgXHUyMjY1IDkiLCAicyBcdTIyNjUgNSIsICJzIFx1MjI2NCA1IiwgInMgXHUyMjY1IDI1Il0sICJhIjogMSwgIndoeSI6ICJUYWtlIDEwOiA1cyBcdTIyNjUgMjUuIERpdmlkZSBieSA1OiBzIFx1MjI2NSA1LiJ9",
+    "eyJwcm9tcHQiOiAiWW91IGhhdmUgJDMwIGZvciBuZXcgaG9vcHMgc2hvZXMgYW5kIHNhdmUgJDE1IGEgd2Vlay4gWW91IG5lZWQgYXQgbGVhc3QgJDEyMC4gRmV3ZXN0IHdlZWtzPyIsICJjaG9pY2VzIjogWyI4IiwgIjEwIiwgIjYiLCAiNSJdLCAiYSI6IDIsICJ3aHkiOiAiMzAgKyAxNXcgXHUyMjY1IDEyMCBcdTIxOTIgMTV3IFx1MjI2NSA5MCBcdTIxOTIgdyBcdTIyNjUgNi4ifQ==",
+    "eyJwcm9tcHQiOiAiRWFjaCBzaG90IG1hZGUgaXMgMyBwb2ludHMuIFRvIHNjb3JlIE1PUkUgdGhhbiAyMCBwb2ludHMsIHdoYXQncyB0aGUgZmV3ZXN0IHNob3RzPyIsICJjaG9pY2VzIjogWyI2IiwgIjciLCAiOCIsICI2MCJdLCAiYSI6IDEsICJ3aHkiOiAiM3MgPiAyMCBcdTIxOTIgcyA+IDYuNjcsIGFuZCBzaG90cyBhcmUgd2hvbGUgbnVtYmVycywgc28gNyAoMjEgcG9pbnRzKS4ifQ=="
+   ],
+   "day": 18,
+   "title": "Clutch Points",
+   "video": "videos/day018.mp4",
+   "poster": "videos/day018.jpg",
+   "q": "eyJwcm9tcHQiOiAiWW91ciB0ZWFtIGhhcyA0MSBwb2ludHMuIEVhY2ggYmFza2V0IGlzIDIgcG9pbnRzLiBZb3UgbmVlZCBhdCBsZWFzdCA1NSB0byB3aW4uIEhvdyBtYW55IG1vcmUgYmFza2V0cywgYj8iLCAiY2hvaWNlcyI6IFsiYiBcdTIyNjUgMTQiLCAiYiBcdTIyNjQgNyIsICJiIFx1MjI2NSA3IiwgImIgXHUyMjY1IDQ4Il0sICJhIjogMiwgImV4cGxhaW4iOiAiNDEgKyAyYiBcdTIyNjUgNTUsIHNvIDJiIFx1MjI2NSAxNCBhbmQgYiBcdTIyNjUgNy4gQ2hlY2s6IDQxICsgMiBcdTAwZDcgNyA9IDU1LCBhbmQgNTUgY291bnRzIGFzIGF0IGxlYXN0IDU1LiJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Clutch Points quest: do one Khan Academy practice set on inequality word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=inequality%20word%20problems"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 41+2x>=55 into the SAT's own calculator and see where the shading starts.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

@@ -1,6 +1,6 @@
 {
-  "last_day": 17,
-  "topic_index": 7,
+  "last_day": 18,
+  "topic_index": 8,
   "level": 5.3,
   "history": [
     {
@@ -119,10 +119,19 @@
       "day": 17,
       "topic": "Inequalities: solving, and flipping the sign (Fresh Start)",
       "title": "Flip Zone",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "sent_date": "2026-12-11",
       "asked": "A) basketball / B) video games"
+    },
+    {
+      "day": 18,
+      "topic": "Inequalities in word problems (\"at least\", \"no more than\") (Fresh Start)",
+      "title": "Clutch Points",
+      "result": "pending",
+      "sent": false,
+      "theme": "basketball",
+      "asked": "A) video games / B) food"
     }
   ],
   "picks": [],
