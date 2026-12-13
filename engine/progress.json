@@ -139,9 +139,10 @@
       "topic": "Absolute value equations (Fresh Start)",
       "title": "Double Spawn",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) football / B) music"
+      "asked": "A) football / B) music",
+      "sent_date": "2026-12-13"
     }
   ],
   "picks": [],
