@@ -1,0 +1,127 @@
+{
+  "day": 19,
+  "title": "Double Spawn",
+  "topic": "Absolute value equations",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "DOUBLE SPAWN",
+      "sub": "One equation. Two answers.",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz! New one today: Double Spawn! One equation, two answers. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "DISTANCE FROM 0",
+      "lines": [
+        {"t": "|x| = how far from 0", "c": "white", "s": 90},
+        {"t": "|5| = 5", "c": "green", "s": 110},
+        {"t": "|−5| = 5", "c": "yellow", "s": 110}
+      ],
+      "note": "Distance is never negative",
+      "note_at": 2.5,
+      "say": "Those bars mean absolute value: how far from zero. Five is five away. Negative five? Also five away!"
+    },
+    {
+      "kind": "board",
+      "heading": "TWO SPAWNS",
+      "lines": [
+        {"t": "|x − 3| = 7", "c": "white", "s": 100},
+        {"t": "x − 3 = 7  →  x = 10", "c": "green", "s": 90},
+        {"t": "x − 3 = −7  →  x = −4", "c": "pink", "s": 90}
+      ],
+      "note": "Split it: plus 7 and minus 7",
+      "note_at": 2.5,
+      "say": "Absolute value of x minus three equals seven. Split it! x minus three is seven, so x is ten. Or negative seven, so x is negative four."
+    },
+    {
+      "kind": "board",
+      "heading": "CHECK IT",
+      "lines": [
+        {"t": "|10 − 3| = 7", "c": "white", "s": 100},
+        {"t": "|−4 − 3| = |−7| = 7", "c": "yellow", "s": 90},
+        {"t": "both work!", "c": "green", "s": 110}
+      ],
+      "note": "Plug both back in",
+      "note_at": 2.0,
+      "say": "Check both. Ten minus three is seven. Negative four minus three is negative seven, and that's seven away. Two spawns!"
+    },
+    {
+      "kind": "question",
+      "prompt": "|x − 2| = 6",
+      "ask": "The checkpoint is at 2. You're 6 steps away. Where could you be?",
+      "choices": ["x = 8 only", "x = 4 or x = −8", "x = 8 or x = −4", "x = 6 or x = −6"],
+      "hold": 3.0,
+      "say": "Your turn, gamer! Checkpoint at two, you're six steps away. Absolute value of x minus two equals six. Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "Your player is on a number-line map. The checkpoint is at 2, and you're exactly 6 steps away: |x − 2| = 6. Where could you be?",
+    "choices": ["x = 8 only", "x = 4 or x = −8", "x = 8 or x = −4", "x = 6 or x = −6"],
+    "answer": 2,
+    "explain": "Split it: x − 2 = 6 gives x = 8, and x − 2 = −6 gives x = −4. Check: |8 − 2| = 6 and |−4 − 2| = 6.",
+    "trap_notes": {
+      "0": "Only solved the plus case: absolute value gives two answers",
+      "1": "Moved the 2 the wrong way (solved |x + 2| = 6)",
+      "3": "Ignored the − 2 inside the bars"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Double Spawn quest: do one Khan Academy practice set on absolute value equations (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=absolute%20value%20equations"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y=abs(x-2) and y=6 into the SAT's own calculator and spot the two crossing points.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "What is |−9|?",
+      "choices": ["−9", "9", "0", "1/9"],
+      "answer": 1,
+      "why": "Absolute value is distance from 0, and −9 is 9 away."
+    },
+    {
+      "prompt": "Solve: |x| = 4",
+      "choices": ["x = 4 only", "x = −4 only", "x = 4 or x = −4", "No solution"],
+      "answer": 2,
+      "why": "Both 4 and −4 are 4 away from 0."
+    },
+    {
+      "prompt": "Solve: |x + 5| = 3",
+      "choices": ["x = −2 or x = −8", "x = 2 or x = 8", "x = −2 only", "x = 8 or x = −2"],
+      "answer": 0,
+      "why": "x + 5 = 3 gives −2; x + 5 = −3 gives −8."
+    },
+    {
+      "prompt": "A speedrun target is 90 seconds. Your run was exactly 12 seconds off. Which equation finds your time t?",
+      "choices": ["|t − 90| = 12", "|t + 90| = 12", "t − 90 = 12", "|t − 12| = 90"],
+      "answer": 0,
+      "why": "Off by 12 either way means t is 12 away from 90: |t − 90| = 12."
+    },
+    {
+      "prompt": "|2x − 1| = 9 has two solutions. What is their SUM?",
+      "choices": ["1", "5", "9", "−1"],
+      "answer": 0,
+      "why": "2x − 1 = 9 gives 5; 2x − 1 = −9 gives −4; 5 + (−4) = 1."
+    }
+  ]
+}

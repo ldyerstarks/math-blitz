@@ -611,6 +611,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB8XHUyMjEyOXw/IiwgImNob2ljZXMiOiBbIlx1MjIxMjkiLCAiOSIsICIwIiwgIjEvOSJdLCAiYSI6IDEsICJ3aHkiOiAiQWJzb2x1dGUgdmFsdWUgaXMgZGlzdGFuY2UgZnJvbSAwLCBhbmQgXHUyMjEyOSBpcyA5IGF3YXkuIn0=",
+    "eyJwcm9tcHQiOiAiU29sdmU6IHx4fCA9IDQiLCAiY2hvaWNlcyI6IFsieCA9IDQgb25seSIsICJ4ID0gXHUyMjEyNCBvbmx5IiwgInggPSA0IG9yIHggPSBcdTIyMTI0IiwgIk5vIHNvbHV0aW9uIl0sICJhIjogMiwgIndoeSI6ICJCb3RoIDQgYW5kIFx1MjIxMjQgYXJlIDQgYXdheSBmcm9tIDAuIn0=",
+    "eyJwcm9tcHQiOiAiU29sdmU6IHx4ICsgNXwgPSAzIiwgImNob2ljZXMiOiBbInggPSBcdTIyMTIyIG9yIHggPSBcdTIyMTI4IiwgInggPSAyIG9yIHggPSA4IiwgInggPSBcdTIyMTIyIG9ubHkiLCAieCA9IDggb3IgeCA9IFx1MjIxMjIiXSwgImEiOiAwLCAid2h5IjogInggKyA1ID0gMyBnaXZlcyBcdTIyMTIyOyB4ICsgNSA9IFx1MjIxMjMgZ2l2ZXMgXHUyMjEyOC4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBzcGVlZHJ1biB0YXJnZXQgaXMgOTAgc2Vjb25kcy4gWW91ciBydW4gd2FzIGV4YWN0bHkgMTIgc2Vjb25kcyBvZmYuIFdoaWNoIGVxdWF0aW9uIGZpbmRzIHlvdXIgdGltZSB0PyIsICJjaG9pY2VzIjogWyJ8dCBcdTIyMTIgOTB8ID0gMTIiLCAifHQgKyA5MHwgPSAxMiIsICJ0IFx1MjIxMiA5MCA9IDEyIiwgInx0IFx1MjIxMiAxMnwgPSA5MCJdLCAiYSI6IDAsICJ3aHkiOiAiT2ZmIGJ5IDEyIGVpdGhlciB3YXkgbWVhbnMgdCBpcyAxMiBhd2F5IGZyb20gOTA6IHx0IFx1MjIxMiA5MHwgPSAxMi4ifQ==",
+    "eyJwcm9tcHQiOiAifDJ4IFx1MjIxMiAxfCA9IDkgaGFzIHR3byBzb2x1dGlvbnMuIFdoYXQgaXMgdGhlaXIgU1VNPyIsICJjaG9pY2VzIjogWyIxIiwgIjUiLCAiOSIsICJcdTIyMTIxIl0sICJhIjogMCwgIndoeSI6ICIyeCBcdTIyMTIgMSA9IDkgZ2l2ZXMgNTsgMnggXHUyMjEyIDEgPSBcdTIyMTI5IGdpdmVzIFx1MjIxMjQ7IDUgKyAoXHUyMjEyNCkgPSAxLiJ9"
+   ],
+   "day": 19,
+   "title": "Double Spawn",
+   "video": "videos/day019.mp4",
+   "poster": "videos/day019.jpg",
+   "q": "eyJwcm9tcHQiOiAiWW91ciBwbGF5ZXIgaXMgb24gYSBudW1iZXItbGluZSBtYXAuIFRoZSBjaGVja3BvaW50IGlzIGF0IDIsIGFuZCB5b3UncmUgZXhhY3RseSA2IHN0ZXBzIGF3YXk6IHx4IFx1MjIxMiAyfCA9IDYuIFdoZXJlIGNvdWxkIHlvdSBiZT8iLCAiY2hvaWNlcyI6IFsieCA9IDggb25seSIsICJ4ID0gNCBvciB4ID0gXHUyMjEyOCIsICJ4ID0gOCBvciB4ID0gXHUyMjEyNCIsICJ4ID0gNiBvciB4ID0gXHUyMjEyNiJdLCAiYSI6IDIsICJleHBsYWluIjogIlNwbGl0IGl0OiB4IFx1MjIxMiAyID0gNiBnaXZlcyB4ID0gOCwgYW5kIHggXHUyMjEyIDIgPSBcdTIyMTI2IGdpdmVzIHggPSBcdTIyMTI0LiBDaGVjazogfDggXHUyMjEyIDJ8ID0gNiBhbmQgfFx1MjIxMjQgXHUyMjEyIDJ8ID0gNi4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Double Spawn quest: do one Khan Academy practice set on absolute value equations (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=absolute%20value%20equations"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y=abs(x-2) and y=6 into the SAT's own calculator and spot the two crossing points.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
