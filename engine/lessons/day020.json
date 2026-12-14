@@ -1,0 +1,122 @@
+{
+  "day": 20,
+  "title": "Playbook Flip",
+  "topic": "Literal equations: solve for a letter (rearranging formulas)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "football",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "PLAYBOOK FLIP",
+      "sub": "Solve a formula for ANY letter.",
+      "tag": "SAT skill: Algebra  ·  +25 XP",
+      "say": "Math Blitz! New one today: Playbook Flip! Take any formula and solve it for the letter you want. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "LETTERS MOVE TOO",
+      "lines": [
+        {"t": "x + 4 = 10", "c": "white", "s": 100},
+        {"t": "x = 10 − 4", "c": "green", "s": 100},
+        {"t": "x + b = c  →  x = c − b", "c": "yellow", "s": 80}
+      ],
+      "note": "Same moves as with numbers",
+      "note_at": 2.5,
+      "say": "Here's the secret: letters move just like numbers. x plus four equals ten? Subtract four. x plus b equals c? Subtract b!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE SCORE FORMULA",
+      "lines": [
+        {"t": "P = 7t + 3f", "c": "white", "s": 100},
+        {"t": "P − 3f = 7t", "c": "yellow", "s": 100},
+        {"t": "t = (P − 3f) ÷ 7", "c": "green", "s": 100}
+      ],
+      "note": "t = touchdowns, f = field goals",
+      "note_at": 2.0,
+      "say": "Football points: P equals seven t plus three f. Want t? Subtract three f from both sides, then divide by seven. Touchdown!"
+    },
+    {
+      "kind": "board",
+      "heading": "CHECK IT",
+      "lines": [
+        {"t": "P = 27, f = 2", "c": "white", "s": 100},
+        {"t": "t = (27 − 6) ÷ 7 = 3", "c": "green", "s": 90},
+        {"t": "7(3) + 3(2) = 27", "c": "yellow", "s": 100}
+      ],
+      "note": "3 touchdowns. It works!",
+      "note_at": 2.0,
+      "say": "Check it. Twenty-seven points, two field goals. Twenty-seven minus six is twenty-one, divided by seven is three touchdowns!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Y = 4c + 10",
+      "ask": "10 free yards, plus 4 yards per carry. Solve for c.",
+      "choices": ["c = Y ÷ 4 − 10", "c = (Y − 10) ÷ 4", "c = (Y + 10) ÷ 4", "c = Y − 14"],
+      "hold": 3.0,
+      "say": "Your turn! Y equals four c plus ten. Undo the plus ten first, then the times four. Solve for c and tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A running back's total yards: Y = 4c + 10 (10 yards from a big play, plus 4 yards per carry c). Which formula gives c?",
+    "choices": ["c = Y ÷ 4 − 10", "c = (Y − 10) ÷ 4", "c = (Y + 10) ÷ 4", "c = Y − 14"],
+    "answer": 1,
+    "explain": "Subtract 10 from both sides: Y − 10 = 4c. Then divide by 4: c = (Y − 10) ÷ 4. Check: Y = 30 gives c = 5, and 4(5) + 10 = 30.",
+    "trap_notes": {
+      "0": "Divided before subtracting: the 10 has to come off first",
+      "2": "Added 10 instead of subtracting it (sign slip)",
+      "3": "Subtracted the 4 instead of dividing by it"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Playbook Flip quest: do one Khan Academy practice set on solving literal equations (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=literal%20equations"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Solve for x: x + b = c",
+      "choices": ["x = c − b", "x = c + b", "x = b − c", "x = bc"],
+      "answer": 0,
+      "why": "Subtract b from both sides, just like with a number."
+    },
+    {
+      "prompt": "A field's area: A = l × w. Solve for w.",
+      "choices": ["w = A − l", "w = A ÷ l", "w = l ÷ A", "w = A × l"],
+      "answer": 1,
+      "why": "w is multiplied by l, so divide both sides by l."
+    },
+    {
+      "prompt": "Solve for x: y = 3x − 6",
+      "choices": ["x = y ÷ 3 + 6", "x = (y − 6) ÷ 3", "x = (y + 6) ÷ 3", "x = 3y + 6"],
+      "answer": 2,
+      "why": "Add 6 first (y + 6 = 3x), then divide by 3."
+    },
+    {
+      "prompt": "Game tickets cost $12 each plus a $5 fee: C = 12n + 5. Which formula gives n, the number of tickets?",
+      "choices": ["n = (C − 5) ÷ 12", "n = C ÷ 12 − 5", "n = (C + 5) ÷ 12", "n = 12C − 5"],
+      "answer": 0,
+      "why": "Take off the $5 fee first, then divide by $12."
+    },
+    {
+      "prompt": "If P = 7t + 3f, what is 7t in terms of P and f?",
+      "choices": ["P + 3f", "P − 3f", "(P − 3f) ÷ 7", "3f − P"],
+      "answer": 1,
+      "why": "They asked for 7t, not t: just subtract 3f. No dividing!"
+    }
+  ]
+}

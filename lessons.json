@@ -645,6 +645,35 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiU29sdmUgZm9yIHg6IHggKyBiID0gYyIsICJjaG9pY2VzIjogWyJ4ID0gYyBcdTIyMTIgYiIsICJ4ID0gYyArIGIiLCAieCA9IGIgXHUyMjEyIGMiLCAieCA9IGJjIl0sICJhIjogMCwgIndoeSI6ICJTdWJ0cmFjdCBiIGZyb20gYm90aCBzaWRlcywganVzdCBsaWtlIHdpdGggYSBudW1iZXIuIn0=",
+    "eyJwcm9tcHQiOiAiQSBmaWVsZCdzIGFyZWE6IEEgPSBsIFx1MDBkNyB3LiBTb2x2ZSBmb3Igdy4iLCAiY2hvaWNlcyI6IFsidyA9IEEgXHUyMjEyIGwiLCAidyA9IEEgXHUwMGY3IGwiLCAidyA9IGwgXHUwMGY3IEEiLCAidyA9IEEgXHUwMGQ3IGwiXSwgImEiOiAxLCAid2h5IjogIncgaXMgbXVsdGlwbGllZCBieSBsLCBzbyBkaXZpZGUgYm90aCBzaWRlcyBieSBsLiJ9",
+    "eyJwcm9tcHQiOiAiU29sdmUgZm9yIHg6IHkgPSAzeCBcdTIyMTIgNiIsICJjaG9pY2VzIjogWyJ4ID0geSBcdTAwZjcgMyArIDYiLCAieCA9ICh5IFx1MjIxMiA2KSBcdTAwZjcgMyIsICJ4ID0gKHkgKyA2KSBcdTAwZjcgMyIsICJ4ID0gM3kgKyA2Il0sICJhIjogMiwgIndoeSI6ICJBZGQgNiBmaXJzdCAoeSArIDYgPSAzeCksIHRoZW4gZGl2aWRlIGJ5IDMuIn0=",
+    "eyJwcm9tcHQiOiAiR2FtZSB0aWNrZXRzIGNvc3QgJDEyIGVhY2ggcGx1cyBhICQ1IGZlZTogQyA9IDEybiArIDUuIFdoaWNoIGZvcm11bGEgZ2l2ZXMgbiwgdGhlIG51bWJlciBvZiB0aWNrZXRzPyIsICJjaG9pY2VzIjogWyJuID0gKEMgXHUyMjEyIDUpIFx1MDBmNyAxMiIsICJuID0gQyBcdTAwZjcgMTIgXHUyMjEyIDUiLCAibiA9IChDICsgNSkgXHUwMGY3IDEyIiwgIm4gPSAxMkMgXHUyMjEyIDUiXSwgImEiOiAwLCAid2h5IjogIlRha2Ugb2ZmIHRoZSAkNSBmZWUgZmlyc3QsIHRoZW4gZGl2aWRlIGJ5ICQxMi4ifQ==",
+    "eyJwcm9tcHQiOiAiSWYgUCA9IDd0ICsgM2YsIHdoYXQgaXMgN3QgaW4gdGVybXMgb2YgUCBhbmQgZj8iLCAiY2hvaWNlcyI6IFsiUCArIDNmIiwgIlAgXHUyMjEyIDNmIiwgIihQIFx1MjIxMiAzZikgXHUwMGY3IDciLCAiM2YgXHUyMjEyIFAiXSwgImEiOiAxLCAid2h5IjogIlRoZXkgYXNrZWQgZm9yIDd0LCBub3QgdDoganVzdCBzdWJ0cmFjdCAzZi4gTm8gZGl2aWRpbmchIn0="
+   ],
+   "day": 20,
+   "title": "Playbook Flip",
+   "video": "videos/day020.mp4",
+   "poster": "videos/day020.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBydW5uaW5nIGJhY2sncyB0b3RhbCB5YXJkczogWSA9IDRjICsgMTAgKDEwIHlhcmRzIGZyb20gYSBiaWcgcGxheSwgcGx1cyA0IHlhcmRzIHBlciBjYXJyeSBjKS4gV2hpY2ggZm9ybXVsYSBnaXZlcyBjPyIsICJjaG9pY2VzIjogWyJjID0gWSBcdTAwZjcgNCBcdTIyMTIgMTAiLCAiYyA9IChZIFx1MjIxMiAxMCkgXHUwMGY3IDQiLCAiYyA9IChZICsgMTApIFx1MDBmNyA0IiwgImMgPSBZIFx1MjIxMiAxNCJdLCAiYSI6IDEsICJleHBsYWluIjogIlN1YnRyYWN0IDEwIGZyb20gYm90aCBzaWRlczogWSBcdTIyMTIgMTAgPSA0Yy4gVGhlbiBkaXZpZGUgYnkgNDogYyA9IChZIFx1MjIxMiAxMCkgXHUwMGY3IDQuIENoZWNrOiBZID0gMzAgZ2l2ZXMgYyA9IDUsIGFuZCA0KDUpICsgMTAgPSAzMC4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Playbook Flip quest: do one Khan Academy practice set on solving literal equations (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=literal%20equations"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
