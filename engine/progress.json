@@ -149,9 +149,10 @@
       "topic": "Literal equations: solve for a letter (Fresh Start)",
       "title": "Playbook Flip",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "football",
-      "asked": "A) sneakers / B) video games"
+      "asked": "A) sneakers / B) video games",
+      "sent_date": "2026-12-14"
     }
   ],
   "picks": [],
