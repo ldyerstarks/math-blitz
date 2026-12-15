@@ -159,9 +159,10 @@
       "topic": "Ratios and proportions (cross-multiply) (Fresh Start; Boss Battle held until he's back)",
       "title": "Cross Combo",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) basketball / B) cars"
+      "asked": "A) basketball / B) cars",
+      "sent_date": "2026-12-15"
     }
   ],
   "picks": [],
