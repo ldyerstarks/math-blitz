@@ -674,6 +674,35 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiU29sdmUgZm9yIHg6IDMvNCA9IHgvMjAiLCAiY2hvaWNlcyI6IFsiMTkiLCAiNSIsICIxNSIsICI2MCJdLCAiYSI6IDIsICJ3aHkiOiAiQ3Jvc3MtbXVsdGlwbHk6IDR4ID0gNjAsIHNvIHggPSAxNS4ifQ==",
+    "eyJwcm9tcHQiOiAiU29sdmUgZm9yIHg6IDUvOCA9IDIwL3giLCAiY2hvaWNlcyI6IFsiMTIuNSIsICIzMiIsICIyMyIsICI0Il0sICJhIjogMSwgIndoeSI6ICJDcm9zcy1tdWx0aXBseTogNXggPSAxNjAsIHNvIHggPSAzMi4ifQ==",
+    "eyJwcm9tcHQiOiAiU29sdmUgZm9yIHg6IDYveCA9IDkvMTIiLCAiY2hvaWNlcyI6IFsiOCIsICI5IiwgIjQuNSIsICIxOCJdLCAiYSI6IDAsICJ3aHkiOiAiQ3Jvc3MtbXVsdGlwbHk6IDl4ID0gNzIsIHNvIHggPSA4LiJ9",
+    "eyJwcm9tcHQiOiAiT24gYSBnYW1lIG1hcCwgMiBjbSBzdGFuZHMgZm9yIDUwIG1ldGVycy4gVGhlIGJhc2UgaXMgNyBjbSBhd2F5IG9uIHRoZSBtYXAuIEhvdyBtYW55IG1ldGVycyBpcyB0aGF0PyIsICJjaG9pY2VzIjogWyI1NSIsICIzNTAiLCAiMjUiLCAiMTc1Il0sICJhIjogMywgIndoeSI6ICIyLzUwID0gNy94IGdpdmVzIDJ4ID0gMzUwLCBzbyB4ID0gMTc1LiJ9",
+    "eyJwcm9tcHQiOiAiWW91ciB3aW5zIHRvIGxvc3NlcyBhcmUgMyB0byAyIG92ZXIgNDAgZ2FtZXMgKG5vIHRpZXMpLiBIb3cgbWFueSBNT1JFIHdpbnMgdGhhbiBsb3NzZXMgZG8geW91IGhhdmU/IiwgImNob2ljZXMiOiBbIjI0IiwgIjgiLCAiMTYiLCAiMSJdLCAiYSI6IDEsICJ3aHkiOiAiNSBwYXJ0cyA9IDQwLCBzbyAxIHBhcnQgPSA4OiAyNCB3aW5zIFx1MjIxMiAxNiBsb3NzZXMgPSA4IG1vcmUuIn0="
+   ],
+   "day": 21,
+   "title": "Cross Combo",
+   "video": "videos/day021.mp4",
+   "poster": "videos/day021.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCA2IHF1ZXN0cyBlYXJuIDE1MCBjb2lucy4gQXQgdGhlIHNhbWUgcmF0ZSwgaG93IG1hbnkgcXVlc3RzIGluIGFsbCBkb2VzIGl0IHRha2UgdG8gZWFybiA0MDAgY29pbnM/IiwgImNob2ljZXMiOiBbIjEwIiwgIjE2IiwgIjI1IiwgIjI1NiJdLCAiYSI6IDEsICJleHBsYWluIjogIlF1ZXN0cyBvbiB0b3AsIGNvaW5zIG9uIHRoZSBib3R0b206IDYvMTUwID0geC80MDAuIENyb3NzLW11bHRpcGx5OiAxNTB4ID0gMjQwMCwgc28geCA9IDE2LiBDaGVjazogMjUgY29pbnMgcGVyIHF1ZXN0IFx1MDBkNyAxNiA9IDQwMC4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Cross Combo quest: do one Khan Academy practice set on solving proportions (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=solving%20proportions"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

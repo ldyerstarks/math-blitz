@@ -1,0 +1,111 @@
+{
+  "day": 21,
+  "title": "Cross Combo",
+  "topic": "Ratios and proportions (cross-multiply)",
+  "sat_domain": "Problem-Solving & Data Analysis",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "CROSS COMBO",
+      "sub": "One move cracks any ratio.",
+      "tag": "SAT skill: Ratios  ·  +25 XP",
+      "say": "Math Blitz! New one today: the Cross Combo! One move that cracks any ratio problem. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE COMBO MOVE",
+      "lines": [
+        {"t": "3/5 = 6/10", "c": "white", "s": 110},
+        {"t": "3 × 10 = 30", "c": "green", "s": 100},
+        {"t": "5 × 6 = 30", "c": "yellow", "s": 100}
+      ],
+      "note": "Equal ratios: cross products match",
+      "note_at": 2.5,
+      "say": "Three over five equals six over ten. Multiply across the corners: three times ten is thirty, five times six is thirty. They always match!"
+    },
+    {
+      "kind": "board",
+      "heading": "POWER UP",
+      "lines": [
+        {"t": "3 potions heal 45", "c": "white", "s": 90},
+        {"t": "3/45 = 7/x", "c": "yellow", "s": 110},
+        {"t": "3x = 45 × 7 = 315", "c": "white", "s": 90},
+        {"t": "x = 105", "c": "green", "s": 110}
+      ],
+      "note": "Potions on top, health on the bottom",
+      "note_at": 2.5,
+      "say": "Three potions heal forty-five. What do seven heal? Potions on top, health on the bottom. Cross-multiply: three x equals three fifteen. X is one-oh-five!"
+    },
+    {
+      "kind": "question",
+      "prompt": "6 quests = 150 coins",
+      "ask": "Same rate. How many quests to earn 400 coins?",
+      "choices": ["10", "16", "25", "256"],
+      "hold": 3.0,
+      "say": "Your turn! Six quests earn one hundred fifty coins. At the same rate, how many quests get you four hundred? Line it up, cross-multiply, and tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, 6 quests earn 150 coins. At the same rate, how many quests in all does it take to earn 400 coins?",
+    "choices": ["10", "16", "25", "256"],
+    "answer": 1,
+    "explain": "Quests on top, coins on the bottom: 6/150 = x/400. Cross-multiply: 150x = 2400, so x = 16. Check: 25 coins per quest × 16 = 400.",
+    "trap_notes": {
+      "0": "That's only the extra quests for the last 250 coins, not the total",
+      "2": "That's coins per quest, the right number for a different question",
+      "3": "Added 250 to both sides of the ratio; ratios grow by multiplying, not adding"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Cross Combo quest: do one Khan Academy practice set on solving proportions (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=solving%20proportions"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Solve for x: 3/4 = x/20",
+      "choices": ["19", "5", "15", "60"],
+      "answer": 2,
+      "why": "Cross-multiply: 4x = 60, so x = 15."
+    },
+    {
+      "prompt": "Solve for x: 5/8 = 20/x",
+      "choices": ["12.5", "32", "23", "4"],
+      "answer": 1,
+      "why": "Cross-multiply: 5x = 160, so x = 32."
+    },
+    {
+      "prompt": "Solve for x: 6/x = 9/12",
+      "choices": ["8", "9", "4.5", "18"],
+      "answer": 0,
+      "why": "Cross-multiply: 9x = 72, so x = 8."
+    },
+    {
+      "prompt": "On a game map, 2 cm stands for 50 meters. The base is 7 cm away on the map. How many meters is that?",
+      "choices": ["55", "350", "25", "175"],
+      "answer": 3,
+      "why": "2/50 = 7/x gives 2x = 350, so x = 175."
+    },
+    {
+      "prompt": "Your wins to losses are 3 to 2 over 40 games (no ties). How many MORE wins than losses do you have?",
+      "choices": ["24", "8", "16", "1"],
+      "answer": 1,
+      "why": "5 parts = 40, so 1 part = 8: 24 wins − 16 losses = 8 more."
+    }
+  ]
+}
