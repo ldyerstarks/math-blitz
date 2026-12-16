@@ -169,9 +169,10 @@
       "topic": "Percents: part, whole, percent (Fresh Start)",
       "title": "Hot Hand",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "basketball",
-      "asked": "A) cars / B) music"
+      "asked": "A) cars / B) music",
+      "sent_date": "2026-12-16"
     }
   ],
   "picks": [],
