@@ -1,6 +1,6 @@
 {
-  "last_day": 21,
-  "topic_index": 11,
+  "last_day": 22,
+  "topic_index": 12,
   "level": 5.3,
   "history": [
     {
@@ -158,11 +158,20 @@
       "day": 21,
       "topic": "Ratios and proportions (cross-multiply) (Fresh Start; Boss Battle held until he's back)",
       "title": "Cross Combo",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "video games",
       "asked": "A) basketball / B) cars",
       "sent_date": "2026-12-15"
+    },
+    {
+      "day": 22,
+      "topic": "Percents: part, whole, percent (Fresh Start)",
+      "title": "Hot Hand",
+      "result": "pending",
+      "sent": false,
+      "theme": "basketball",
+      "asked": "A) cars / B) music"
     }
   ],
   "picks": [],

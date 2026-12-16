@@ -703,6 +703,35 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyAzMCUgb2YgODA/IiwgImNob2ljZXMiOiBbIjIuNCIsICIyNCIsICI1NiIsICI1MCJdLCAiYSI6IDEsICJ3aHkiOiAiMC4zMCBcdTAwZDcgODAgPSAyNC4ifQ==",
+    "eyJwcm9tcHQiOiAiMTggaXMgd2hhdCBwZXJjZW50IG9mIDI0PyIsICJjaG9pY2VzIjogWyI3NSUiLCAiMjUlIiwgIjEzMyUiLCAiNiUiXSwgImEiOiAwLCAid2h5IjogIlBhcnQgXHUwMGY3IHdob2xlOiAxOCBcdTAwZjcgMjQgPSAwLjc1ID0gNzUlLiJ9",
+    "eyJwcm9tcHQiOiAiMTQgaXMgMjAlIG9mIHdoYXQgbnVtYmVyPyIsICJjaG9pY2VzIjogWyIyLjgiLCAiMzQiLCAiNzAiLCAiMjgiXSwgImEiOiAyLCAid2h5IjogIjE0ID0gMC4yMCBcdTAwZDcgdywgc28gdyA9IDE0IFx1MDBmNyAwLjIwID0gNzAuIn0=",
+    "eyJwcm9tcHQiOiAiQSBwbGF5ZXIgdG9vayA0MCBzaG90cyBhbmQgbWFkZSA1NSUgb2YgdGhlbS4gSG93IG1hbnkgc2hvdHMgZGlkIHRoZSBwbGF5ZXIgTUlTUz8iLCAiY2hvaWNlcyI6IFsiMjIiLCAiNDUiLCAiMTUiLCAiMTgiXSwgImEiOiAzLCAid2h5IjogIk1pc3NlZCA0NSU6IDAuNDUgXHUwMGQ3IDQwID0gMTguICgyMiBpcyB0aGUgbWFrZXMuKSJ9",
+    "eyJwcm9tcHQiOiAiQSB0ZWFtIHdvbiAxMiBvZiBpdHMgZmlyc3QgMjAgZ2FtZXMsIHRoZW4gd29uIHRoZSBuZXh0IDUuIFdoYXQgcGVyY2VudCBvZiBhbGwgaXRzIGdhbWVzIGhhcyBpdCB3b24/IiwgImNob2ljZXMiOiBbIjYwJSIsICI2OCUiLCAiNjUlIiwgIjg1JSJdLCAiYSI6IDEsICJ3aHkiOiAiTm93IGl0J3MgMTcgd2lucyBpbiAyNSBnYW1lczogMTcgXHUwMGY3IDI1ID0gNjglLiJ9"
+   ],
+   "day": 22,
+   "title": "Hot Hand",
+   "video": "videos/day022.mp4",
+   "poster": "videos/day022.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBiYXNrZXRiYWxsIHRlYW0gbWFkZSAzMCBzaG90cy4gVGhhdCB3YXMgNDAlIG9mIGFsbCB0aGUgc2hvdHMgaXQgdG9vay4gSG93IG1hbnkgc2hvdHMgZGlkIHRoZSB0ZWFtIHRha2U/IiwgImNob2ljZXMiOiBbIjEyIiwgIjQ1IiwgIjcwIiwgIjc1Il0sICJhIjogMywgImV4cGxhaW4iOiAiMzAgaXMgdGhlIHBhcnQgYW5kIHRoZSBzaG90cyB0YWtlbiBhcmUgdGhlIHdob2xlOiAzMCA9IDAuNDAgXHUwMGQ3IHcsIHNvIHcgPSAzMCBcdTAwZjcgMC40MCA9IDc1LiBDaGVjazogNDAlIG9mIDc1ID0gMzAuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Hot Hand quest: do one Khan Academy practice set on percent problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=percent%20problems"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

@@ -1,0 +1,110 @@
+{
+  "day": 22,
+  "title": "Hot Hand",
+  "topic": "Percents: part, whole, percent",
+  "sat_domain": "Problem-Solving & Data Analysis",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "basketball",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "HOT HAND",
+      "sub": "One rule runs every percent.",
+      "tag": "SAT skill: Percents  ·  +25 XP",
+      "say": "Math Blitz! New one today: Hot Hand! One little rule that handles every percent problem. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE ONE RULE",
+      "lines": [
+        {"t": "part = % × whole", "c": "yellow", "s": 100},
+        {"t": "12 makes, 20 shots", "c": "white", "s": 90},
+        {"t": "12 ÷ 20 = 0.60 = 60%", "c": "green", "s": 90}
+      ],
+      "note": "Makes = part, shots = whole",
+      "note_at": 2.5,
+      "say": "Part equals percent times whole. You make twelve out of twenty shots? Twelve divided by twenty is point six. That's sixty percent!"
+    },
+    {
+      "kind": "board",
+      "heading": "RUN IT BACKWARD",
+      "lines": [
+        {"t": "18 makes is 45%", "c": "white", "s": 100},
+        {"t": "18 = 0.45 × w", "c": "yellow", "s": 100},
+        {"t": "w = 18 ÷ 0.45 = 40", "c": "green", "s": 100}
+      ],
+      "note": "Check: 45% of 40 = 18",
+      "note_at": 3.0,
+      "say": "Now backward. Eighteen makes is forty-five percent of your shots. Eighteen equals point four five times the whole. So divide! Forty shots!"
+    },
+    {
+      "kind": "question",
+      "prompt": "30 makes = 40% of shots",
+      "ask": "How many shots did the team take?",
+      "choices": ["12", "45", "70", "75"],
+      "hold": 3.0,
+      "say": "Your turn! A team makes thirty shots. That's forty percent of all the shots it took. How many did it take? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A basketball team made 30 shots. That was 40% of all the shots it took. How many shots did the team take?",
+    "choices": ["12", "45", "70", "75"],
+    "answer": 3,
+    "explain": "30 is the part and the shots taken are the whole: 30 = 0.40 × w, so w = 30 ÷ 0.40 = 75. Check: 40% of 75 = 30.",
+    "trap_notes": {
+      "0": "That's 40% of 30: it treats the makes as the whole, not the part",
+      "1": "That's the number of misses, the right number for a different question",
+      "2": "Added 30 and 40; a percent multiplies, it doesn't add"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Hot Hand quest: do one Khan Academy practice set on percent problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=percent%20problems"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "What is 30% of 80?",
+      "choices": ["2.4", "24", "56", "50"],
+      "answer": 1,
+      "why": "0.30 × 80 = 24."
+    },
+    {
+      "prompt": "18 is what percent of 24?",
+      "choices": ["75%", "25%", "133%", "6%"],
+      "answer": 0,
+      "why": "Part ÷ whole: 18 ÷ 24 = 0.75 = 75%."
+    },
+    {
+      "prompt": "14 is 20% of what number?",
+      "choices": ["2.8", "34", "70", "28"],
+      "answer": 2,
+      "why": "14 = 0.20 × w, so w = 14 ÷ 0.20 = 70."
+    },
+    {
+      "prompt": "A player took 40 shots and made 55% of them. How many shots did the player MISS?",
+      "choices": ["22", "45", "15", "18"],
+      "answer": 3,
+      "why": "Missed 45%: 0.45 × 40 = 18. (22 is the makes.)"
+    },
+    {
+      "prompt": "A team won 12 of its first 20 games, then won the next 5. What percent of all its games has it won?",
+      "choices": ["60%", "68%", "65%", "85%"],
+      "answer": 1,
+      "why": "Now it's 17 wins in 25 games: 17 ÷ 25 = 68%."
+    }
+  ]
+}
