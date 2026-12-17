@@ -179,9 +179,10 @@
       "topic": "Percent increase and decrease (Fresh Start)",
       "title": "Price Glitch",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) football / B) food"
+      "asked": "A) football / B) food",
+      "sent_date": "2026-12-17"
     }
   ],
   "picks": [],
