@@ -1,0 +1,169 @@
+{
+  "day": 23,
+  "title": "Price Glitch",
+  "topic": "Percent increase and decrease",
+  "sat_domain": "Problem-Solving & Data Analysis",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "PRICE GLITCH",
+      "sub": "Up 20%? Down 30%? One move.",
+      "tag": "SAT skill: Percent change  ·  +25 XP",
+      "say": "Math Blitz! New one today: Price Glitch! One move that handles any percent up or percent down. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "GOING UP",
+      "lines": [
+        {
+          "t": "up 20%: × 1.20",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "50 coins, price up 20%",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "50 × 1.20 = 60",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "100% + 20% = 120% = 1.20",
+      "note_at": 2.5,
+      "say": "Going up? Add the percent to one hundred. Twenty percent more is one point two. Fifty coins times one point two is sixty!"
+    },
+    {
+      "kind": "board",
+      "heading": "GOING DOWN",
+      "lines": [
+        {
+          "t": "down 30%: × 0.70",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "40 coins, 30% off",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "40 × 0.70 = 28",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "100% − 30% = 70% = 0.70",
+      "note_at": 2.5,
+      "say": "Going down? Subtract the percent from one hundred. Thirty percent off is point seven. Forty coins times point seven is twenty-eight!"
+    },
+    {
+      "kind": "question",
+      "prompt": "$60 game, 25% off",
+      "ask": "What is the sale price?",
+      "choices": [
+        "75",
+        "45",
+        "15",
+        "35"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A game costs sixty dollars and it's twenty-five percent off. What's the sale price? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A video game costs $60. This week it is on sale for 25% off. What is the sale price?",
+    "choices": [
+      "75",
+      "45",
+      "15",
+      "35"
+    ],
+    "answer": 1,
+    "explain": "Sale means subtract: 100% − 25% = 75%, so 60 × 0.75 = 45. Check: 25% of 60 is 15, and 60 − 15 = 45.",
+    "trap_notes": {
+      "0": "That's 60 × 1.25: it added the 25% instead of taking it off",
+      "2": "That's the amount saved (25% of 60), the right number for a different question",
+      "3": "Subtracted 25 dollars instead of 25 percent"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Price Glitch quest: do one Khan Academy practice set on percent increase and decrease (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=percent%20increase%20and%20decrease"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "What is 20% more than 50?",
+      "choices": [
+        "60",
+        "10",
+        "70",
+        "40"
+      ],
+      "answer": 0,
+      "why": "Up 20% means × 1.20: 50 × 1.20 = 60."
+    },
+    {
+      "prompt": "A sword costs 80 coins and goes on sale for 25% off. What is the new price?",
+      "choices": [
+        "20",
+        "55",
+        "60",
+        "100"
+      ],
+      "answer": 2,
+      "why": "× 0.75: 80 × 0.75 = 60. (20 is the amount saved.)"
+    },
+    {
+      "prompt": "A score goes from 40 to 50. What is the percent increase?",
+      "choices": [
+        "10%",
+        "25%",
+        "20%",
+        "125%"
+      ],
+      "answer": 1,
+      "why": "Change ÷ START: 10 ÷ 40 = 0.25 = 25%."
+    },
+    {
+      "prompt": "A gamer had 200 gems, lost 15% of them, then found 20 more gems. How many gems now?",
+      "choices": [
+        "170",
+        "185",
+        "205",
+        "190"
+      ],
+      "answer": 3,
+      "why": "15% of 200 is 30, so 170, then 170 + 20 = 190."
+    },
+    {
+      "prompt": "A price goes up 20%, then the new price drops 20%. Compared to the start, the final price is:",
+      "choices": [
+        "the same",
+        "4% higher",
+        "4% lower",
+        "20% lower"
+      ],
+      "answer": 2,
+      "why": "1.20 × 0.80 = 0.96, so 4% lower than the start."
+    }
+  ]
+}

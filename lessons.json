@@ -732,6 +732,35 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyAyMCUgbW9yZSB0aGFuIDUwPyIsICJjaG9pY2VzIjogWyI2MCIsICIxMCIsICI3MCIsICI0MCJdLCAiYSI6IDAsICJ3aHkiOiAiVXAgMjAlIG1lYW5zIFx1MDBkNyAxLjIwOiA1MCBcdTAwZDcgMS4yMCA9IDYwLiJ9",
+    "eyJwcm9tcHQiOiAiQSBzd29yZCBjb3N0cyA4MCBjb2lucyBhbmQgZ29lcyBvbiBzYWxlIGZvciAyNSUgb2ZmLiBXaGF0IGlzIHRoZSBuZXcgcHJpY2U/IiwgImNob2ljZXMiOiBbIjIwIiwgIjU1IiwgIjYwIiwgIjEwMCJdLCAiYSI6IDIsICJ3aHkiOiAiXHUwMGQ3IDAuNzU6IDgwIFx1MDBkNyAwLjc1ID0gNjAuICgyMCBpcyB0aGUgYW1vdW50IHNhdmVkLikifQ==",
+    "eyJwcm9tcHQiOiAiQSBzY29yZSBnb2VzIGZyb20gNDAgdG8gNTAuIFdoYXQgaXMgdGhlIHBlcmNlbnQgaW5jcmVhc2U/IiwgImNob2ljZXMiOiBbIjEwJSIsICIyNSUiLCAiMjAlIiwgIjEyNSUiXSwgImEiOiAxLCAid2h5IjogIkNoYW5nZSBcdTAwZjcgU1RBUlQ6IDEwIFx1MDBmNyA0MCA9IDAuMjUgPSAyNSUuIn0=",
+    "eyJwcm9tcHQiOiAiQSBnYW1lciBoYWQgMjAwIGdlbXMsIGxvc3QgMTUlIG9mIHRoZW0sIHRoZW4gZm91bmQgMjAgbW9yZSBnZW1zLiBIb3cgbWFueSBnZW1zIG5vdz8iLCAiY2hvaWNlcyI6IFsiMTcwIiwgIjE4NSIsICIyMDUiLCAiMTkwIl0sICJhIjogMywgIndoeSI6ICIxNSUgb2YgMjAwIGlzIDMwLCBzbyAxNzAsIHRoZW4gMTcwICsgMjAgPSAxOTAuIn0=",
+    "eyJwcm9tcHQiOiAiQSBwcmljZSBnb2VzIHVwIDIwJSwgdGhlbiB0aGUgbmV3IHByaWNlIGRyb3BzIDIwJS4gQ29tcGFyZWQgdG8gdGhlIHN0YXJ0LCB0aGUgZmluYWwgcHJpY2UgaXM6IiwgImNob2ljZXMiOiBbInRoZSBzYW1lIiwgIjQlIGhpZ2hlciIsICI0JSBsb3dlciIsICIyMCUgbG93ZXIiXSwgImEiOiAyLCAid2h5IjogIjEuMjAgXHUwMGQ3IDAuODAgPSAwLjk2LCBzbyA0JSBsb3dlciB0aGFuIHRoZSBzdGFydC4ifQ=="
+   ],
+   "day": 23,
+   "title": "Price Glitch",
+   "video": "videos/day023.mp4",
+   "poster": "videos/day023.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSB2aWRlbyBnYW1lIGNvc3RzICQ2MC4gVGhpcyB3ZWVrIGl0IGlzIG9uIHNhbGUgZm9yIDI1JSBvZmYuIFdoYXQgaXMgdGhlIHNhbGUgcHJpY2U/IiwgImNob2ljZXMiOiBbIjc1IiwgIjQ1IiwgIjE1IiwgIjM1Il0sICJhIjogMSwgImV4cGxhaW4iOiAiU2FsZSBtZWFucyBzdWJ0cmFjdDogMTAwJSBcdTIyMTIgMjUlID0gNzUlLCBzbyA2MCBcdTAwZDcgMC43NSA9IDQ1LiBDaGVjazogMjUlIG9mIDYwIGlzIDE1LCBhbmQgNjAgXHUyMjEyIDE1ID0gNDUuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Price Glitch quest: do one Khan Academy practice set on percent increase and decrease (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=percent%20increase%20and%20decrease"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

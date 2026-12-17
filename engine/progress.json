@@ -1,6 +1,6 @@
 {
-  "last_day": 22,
-  "topic_index": 12,
+  "last_day": 23,
+  "topic_index": 13,
   "level": 5.3,
   "history": [
     {
@@ -168,11 +168,20 @@
       "day": 22,
       "topic": "Percents: part, whole, percent (Fresh Start)",
       "title": "Hot Hand",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "basketball",
       "asked": "A) cars / B) music",
       "sent_date": "2026-12-16"
+    },
+    {
+      "day": 23,
+      "topic": "Percent increase and decrease (Fresh Start)",
+      "title": "Price Glitch",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) football / B) food"
     }
   ],
   "picks": [],
