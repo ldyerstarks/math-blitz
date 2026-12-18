@@ -1,0 +1,169 @@
+{
+  "day": 24,
+  "title": "Unit Switch-Up",
+  "topic": "Unit rates and unit conversion",
+  "sat_domain": "Problem-Solving & Data Analysis",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "football",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "UNIT SWITCH-UP",
+      "sub": "One fraction changes any unit.",
+      "tag": "SAT skill: Unit rates & conversion  ·  +25 XP",
+      "say": "Math Blitz! New one today: Unit Switch-Up! Turn any unit into another with one little fraction. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "UNIT RATE",
+      "lines": [
+        {
+          "t": "per 1 = divide",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "240 yards in 4 games",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "240 ÷ 4 = 60 yards per game",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "'per' means divide",
+      "note_at": 2.5,
+      "say": "A unit rate means per one. Two hundred forty yards in four games? Divide! Sixty yards per game!"
+    },
+    {
+      "kind": "board",
+      "heading": "SWITCH UNITS",
+      "lines": [
+        {
+          "t": "1 yard = 3 feet",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "10 yards × 3 feet / 1 yard",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "= 30 feet",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "the old unit cancels out",
+      "note_at": 2.5,
+      "say": "Switching units? Multiply by a fraction that equals one. Three feet over one yard. The yards cancel, and ten yards becomes thirty feet!"
+    },
+    {
+      "kind": "question",
+      "prompt": "6 yards every second",
+      "ask": "How many FEET in 10 seconds?",
+      "choices": [
+        "60",
+        "180",
+        "20",
+        "18"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A runner covers six yards every second. How many feet does he cover in ten seconds? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A runner covers 6 yards every second. How many feet does he cover in 10 seconds?",
+    "choices": [
+      "60",
+      "180",
+      "20",
+      "18"
+    ],
+    "answer": 1,
+    "explain": "Switch units first: 6 yards × 3 = 18 feet per second. Then 18 × 10 seconds = 180 feet.",
+    "trap_notes": {
+      "0": "That's yards in 10 seconds: it forgot to switch to feet",
+      "2": "Divided by 3 instead of multiplying: feet are smaller than yards, so there are MORE of them",
+      "3": "That's feet per second: it stopped before multiplying by 10 seconds"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Unit Switch-Up quest: do one Khan Academy practice set on unit rates and unit conversion (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=unit%20rates%20and%20unit%20conversion"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "A team gains 120 yards in 4 plays. How many yards per play?",
+      "choices": [
+        "30",
+        "480",
+        "116",
+        "24"
+      ],
+      "answer": 0,
+      "why": "Per means divide: 120 ÷ 4 = 30."
+    },
+    {
+      "prompt": "How many feet are in 30 yards?",
+      "choices": [
+        "90",
+        "10",
+        "33",
+        "27"
+      ],
+      "answer": 0,
+      "why": "1 yard = 3 feet, so multiply: 30 × 3 = 90."
+    },
+    {
+      "prompt": "A kicker's field goal is 54 feet long. How many yards is that?",
+      "choices": [
+        "18",
+        "162",
+        "51",
+        "57"
+      ],
+      "answer": 0,
+      "why": "Feet to yards: divide by 3. 54 ÷ 3 = 18."
+    },
+    {
+      "prompt": "A stadium snack stand sells 3 hot dogs for $7.50. At that rate, what do 12 hot dogs cost?",
+      "choices": [
+        "$90",
+        "$30",
+        "$19.50",
+        "$22.50"
+      ],
+      "answer": 1,
+      "why": "12 hot dogs is 4 groups of 3: 4 × 7.50 = 30."
+    },
+    {
+      "prompt": "A player runs 40 yards in 5 seconds. At that speed, how many feet in 8 seconds?",
+      "choices": [
+        "64",
+        "192",
+        "120",
+        "24"
+      ],
+      "answer": 1,
+      "why": "8 yards a second × 8 = 64 yards, then × 3 = 192 feet."
+    }
+  ]
+}

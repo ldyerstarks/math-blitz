@@ -761,6 +761,35 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiQSB0ZWFtIGdhaW5zIDEyMCB5YXJkcyBpbiA0IHBsYXlzLiBIb3cgbWFueSB5YXJkcyBwZXIgcGxheT8iLCAiY2hvaWNlcyI6IFsiMzAiLCAiNDgwIiwgIjExNiIsICIyNCJdLCAiYSI6IDAsICJ3aHkiOiAiUGVyIG1lYW5zIGRpdmlkZTogMTIwIFx1MDBmNyA0ID0gMzAuIn0=",
+    "eyJwcm9tcHQiOiAiSG93IG1hbnkgZmVldCBhcmUgaW4gMzAgeWFyZHM/IiwgImNob2ljZXMiOiBbIjkwIiwgIjEwIiwgIjMzIiwgIjI3Il0sICJhIjogMCwgIndoeSI6ICIxIHlhcmQgPSAzIGZlZXQsIHNvIG11bHRpcGx5OiAzMCBcdTAwZDcgMyA9IDkwLiJ9",
+    "eyJwcm9tcHQiOiAiQSBraWNrZXIncyBmaWVsZCBnb2FsIGlzIDU0IGZlZXQgbG9uZy4gSG93IG1hbnkgeWFyZHMgaXMgdGhhdD8iLCAiY2hvaWNlcyI6IFsiMTgiLCAiMTYyIiwgIjUxIiwgIjU3Il0sICJhIjogMCwgIndoeSI6ICJGZWV0IHRvIHlhcmRzOiBkaXZpZGUgYnkgMy4gNTQgXHUwMGY3IDMgPSAxOC4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBzdGFkaXVtIHNuYWNrIHN0YW5kIHNlbGxzIDMgaG90IGRvZ3MgZm9yICQ3LjUwLiBBdCB0aGF0IHJhdGUsIHdoYXQgZG8gMTIgaG90IGRvZ3MgY29zdD8iLCAiY2hvaWNlcyI6IFsiJDkwIiwgIiQzMCIsICIkMTkuNTAiLCAiJDIyLjUwIl0sICJhIjogMSwgIndoeSI6ICIxMiBob3QgZG9ncyBpcyA0IGdyb3VwcyBvZiAzOiA0IFx1MDBkNyA3LjUwID0gMzAuIn0=",
+    "eyJwcm9tcHQiOiAiQSBwbGF5ZXIgcnVucyA0MCB5YXJkcyBpbiA1IHNlY29uZHMuIEF0IHRoYXQgc3BlZWQsIGhvdyBtYW55IGZlZXQgaW4gOCBzZWNvbmRzPyIsICJjaG9pY2VzIjogWyI2NCIsICIxOTIiLCAiMTIwIiwgIjI0Il0sICJhIjogMSwgIndoeSI6ICI4IHlhcmRzIGEgc2Vjb25kIFx1MDBkNyA4ID0gNjQgeWFyZHMsIHRoZW4gXHUwMGQ3IDMgPSAxOTIgZmVldC4ifQ=="
+   ],
+   "day": 24,
+   "title": "Unit Switch-Up",
+   "video": "videos/day024.mp4",
+   "poster": "videos/day024.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBydW5uZXIgY292ZXJzIDYgeWFyZHMgZXZlcnkgc2Vjb25kLiBIb3cgbWFueSBmZWV0IGRvZXMgaGUgY292ZXIgaW4gMTAgc2Vjb25kcz8iLCAiY2hvaWNlcyI6IFsiNjAiLCAiMTgwIiwgIjIwIiwgIjE4Il0sICJhIjogMSwgImV4cGxhaW4iOiAiU3dpdGNoIHVuaXRzIGZpcnN0OiA2IHlhcmRzIFx1MDBkNyAzID0gMTggZmVldCBwZXIgc2Vjb25kLiBUaGVuIDE4IFx1MDBkNyAxMCBzZWNvbmRzID0gMTgwIGZlZXQuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Unit Switch-Up quest: do one Khan Academy practice set on unit rates and unit conversion (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=unit%20rates%20and%20unit%20conversion"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
