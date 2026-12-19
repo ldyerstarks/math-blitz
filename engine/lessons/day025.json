@@ -1,0 +1,179 @@
+{
+  "day": 25,
+  "title": "Rise Over Run",
+  "topic": "Slope from two points",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "RISE OVER RUN",
+      "sub": "Steepness from just two points.",
+      "tag": "SAT skill: Slope  ·  +25 XP",
+      "say": "Math Blitz! New one today: Rise Over Run! Find how steep any line is, using just two points. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "SLOPE = STEEPNESS",
+      "lines": [
+        {
+          "t": "slope = rise ÷ run",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "rise = up or down",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "run = across",
+          "c": "white",
+          "s": 90
+        }
+      ],
+      "note": "steeper ramp = bigger slope",
+      "note_at": 2.5,
+      "say": "Slope tells you how steep a line is, like a ramp in your favorite game. Rise is how far it goes up or down. Run is how far across. Slope is rise over run!"
+    },
+    {
+      "kind": "board",
+      "heading": "TWO POINTS",
+      "lines": [
+        {
+          "t": "(1, 2) and (4, 8)",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "rise: 8 − 2 = 6",
+          "c": "yellow",
+          "s": 90
+        },
+        {
+          "t": "run: 4 − 1 = 3",
+          "c": "yellow",
+          "s": 90
+        },
+        {
+          "t": "slope = 6 ÷ 3 = 2",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "same order on top and bottom",
+      "note_at": 2.5,
+      "say": "Got two points? Subtract the y's for the rise. Subtract the x's for the run. Keep the same order on both! Six over three. Slope is two!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Ramp through (2, 3) and (6, 11)",
+      "ask": "What is its slope?",
+      "choices": [
+        "1/2",
+        "−2",
+        "2",
+        "7/4"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A game ramp passes through two, three and six, eleven. What is its slope? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A game ramp passes through the points (2, 3) and (6, 11). What is its slope?",
+    "choices": [
+      "1/2",
+      "−2",
+      "2",
+      "7/4"
+    ],
+    "answer": 2,
+    "explain": "Rise: 11 − 3 = 8. Run: 6 − 2 = 4. Slope = 8 ÷ 4 = 2.",
+    "trap_notes": {
+      "0": "Flipped it: that's run over rise. Slope is rise over RUN, up-down on top",
+      "1": "Subtracted in a different order on top and bottom, which flips the sign",
+      "3": "Added the coordinates instead of subtracting them"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Rise Over Run quest: do one Khan Academy practice set on slope from two points (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=slope%20from%20two%20points"
+    },
+    {
+      "name": "Desmos",
+      "label": "Plot two points and watch the line. Count the rise and run yourself.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "What is the slope of the line through (1, 2) and (3, 8)?",
+      "choices": [
+        "1/3",
+        "6",
+        "3",
+        "−3"
+      ],
+      "answer": 2,
+      "why": "Rise 8 − 2 = 6, run 3 − 1 = 2, so 6 ÷ 2 = 3."
+    },
+    {
+      "prompt": "What is the slope of the line through (2, 5) and (6, 13)?",
+      "choices": [
+        "8",
+        "2",
+        "1/2",
+        "−2"
+      ],
+      "answer": 1,
+      "why": "Rise 13 − 5 = 8, run 6 − 2 = 4, so slope = 2."
+    },
+    {
+      "prompt": "What is the slope of the line through (3, 10) and (7, 2)?",
+      "choices": [
+        "2",
+        "−1/2",
+        "−8",
+        "−2"
+      ],
+      "answer": 3,
+      "why": "Rise 2 − 10 = −8, run 7 − 3 = 4, so −8 ÷ 4 = −2. Going down means negative."
+    },
+    {
+      "prompt": "A score is 14 points at 2 seconds and 38 points at 6 seconds. Points per second?",
+      "choices": [
+        "24",
+        "6.5",
+        "6",
+        "1/6"
+      ],
+      "answer": 2,
+      "why": "Rise 38 − 14 = 24 points, run 6 − 2 = 4 seconds, so 24 ÷ 4 = 6."
+    },
+    {
+      "prompt": "The line through (2, k) and (6, 14) has slope 3. What is k?",
+      "choices": [
+        "26",
+        "12",
+        "2",
+        "42"
+      ],
+      "answer": 2,
+      "why": "(14 − k) ÷ 4 = 3, so 14 − k = 12 and k = 2."
+    }
+  ]
+}

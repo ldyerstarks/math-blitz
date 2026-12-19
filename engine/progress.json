@@ -1,6 +1,6 @@
 {
-  "last_day": 24,
-  "topic_index": 14,
+  "last_day": 25,
+  "topic_index": 15,
   "level": 5.3,
   "history": [
     {
@@ -188,11 +188,20 @@
       "day": 24,
       "topic": "Unit rates and unit conversion (Fresh Start)",
       "title": "Unit Switch-Up",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "football",
       "asked": "A) too easy / B) about right",
       "sent_date": "2026-12-18"
+    },
+    {
+      "day": 25,
+      "topic": "Slope from two points (Fresh Start)",
+      "title": "Rise Over Run",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) sneakers / B) music"
     }
   ],
   "picks": [],

@@ -790,6 +790,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgc2xvcGUgb2YgdGhlIGxpbmUgdGhyb3VnaCAoMSwgMikgYW5kICgzLCA4KT8iLCAiY2hvaWNlcyI6IFsiMS8zIiwgIjYiLCAiMyIsICJcdTIyMTIzIl0sICJhIjogMiwgIndoeSI6ICJSaXNlIDggXHUyMjEyIDIgPSA2LCBydW4gMyBcdTIyMTIgMSA9IDIsIHNvIDYgXHUwMGY3IDIgPSAzLiJ9",
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgc2xvcGUgb2YgdGhlIGxpbmUgdGhyb3VnaCAoMiwgNSkgYW5kICg2LCAxMyk/IiwgImNob2ljZXMiOiBbIjgiLCAiMiIsICIxLzIiLCAiXHUyMjEyMiJdLCAiYSI6IDEsICJ3aHkiOiAiUmlzZSAxMyBcdTIyMTIgNSA9IDgsIHJ1biA2IFx1MjIxMiAyID0gNCwgc28gc2xvcGUgPSAyLiJ9",
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgc2xvcGUgb2YgdGhlIGxpbmUgdGhyb3VnaCAoMywgMTApIGFuZCAoNywgMik/IiwgImNob2ljZXMiOiBbIjIiLCAiXHUyMjEyMS8yIiwgIlx1MjIxMjgiLCAiXHUyMjEyMiJdLCAiYSI6IDMsICJ3aHkiOiAiUmlzZSAyIFx1MjIxMiAxMCA9IFx1MjIxMjgsIHJ1biA3IFx1MjIxMiAzID0gNCwgc28gXHUyMjEyOCBcdTAwZjcgNCA9IFx1MjIxMjIuIEdvaW5nIGRvd24gbWVhbnMgbmVnYXRpdmUuIn0=",
+    "eyJwcm9tcHQiOiAiQSBzY29yZSBpcyAxNCBwb2ludHMgYXQgMiBzZWNvbmRzIGFuZCAzOCBwb2ludHMgYXQgNiBzZWNvbmRzLiBQb2ludHMgcGVyIHNlY29uZD8iLCAiY2hvaWNlcyI6IFsiMjQiLCAiNi41IiwgIjYiLCAiMS82Il0sICJhIjogMiwgIndoeSI6ICJSaXNlIDM4IFx1MjIxMiAxNCA9IDI0IHBvaW50cywgcnVuIDYgXHUyMjEyIDIgPSA0IHNlY29uZHMsIHNvIDI0IFx1MDBmNyA0ID0gNi4ifQ==",
+    "eyJwcm9tcHQiOiAiVGhlIGxpbmUgdGhyb3VnaCAoMiwgaykgYW5kICg2LCAxNCkgaGFzIHNsb3BlIDMuIFdoYXQgaXMgaz8iLCAiY2hvaWNlcyI6IFsiMjYiLCAiMTIiLCAiMiIsICI0MiJdLCAiYSI6IDIsICJ3aHkiOiAiKDE0IFx1MjIxMiBrKSBcdTAwZjcgNCA9IDMsIHNvIDE0IFx1MjIxMiBrID0gMTIgYW5kIGsgPSAyLiJ9"
+   ],
+   "day": 25,
+   "title": "Rise Over Run",
+   "video": "videos/day025.mp4",
+   "poster": "videos/day025.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBnYW1lIHJhbXAgcGFzc2VzIHRocm91Z2ggdGhlIHBvaW50cyAoMiwgMykgYW5kICg2LCAxMSkuIFdoYXQgaXMgaXRzIHNsb3BlPyIsICJjaG9pY2VzIjogWyIxLzIiLCAiXHUyMjEyMiIsICIyIiwgIjcvNCJdLCAiYSI6IDIsICJleHBsYWluIjogIlJpc2U6IDExIFx1MjIxMiAzID0gOC4gUnVuOiA2IFx1MjIxMiAyID0gNC4gU2xvcGUgPSA4IFx1MDBmNyA0ID0gMi4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Rise Over Run quest: do one Khan Academy practice set on slope from two points (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=slope%20from%20two%20points"
+    },
+    {
+     "name": "Desmos",
+     "label": "Plot two points and watch the line. Count the rise and run yourself.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
