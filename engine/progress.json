@@ -199,9 +199,10 @@
       "topic": "Slope from two points (Fresh Start)",
       "title": "Rise Over Run",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) sneakers / B) music"
+      "asked": "A) sneakers / B) music",
+      "sent_date": "2026-12-19"
     }
   ],
   "picks": [],
