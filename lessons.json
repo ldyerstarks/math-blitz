@@ -824,6 +824,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiSW4geSA9IDR4ICsgOSwgd2hhdCBpcyB0aGUgc2xvcGU/IiwgImNob2ljZXMiOiBbIjkiLCAiNCIsICIxMyIsICIxLzQiXSwgImEiOiAxLCAid2h5IjogIkluIHkgPSBteCArIGIsIHRoZSBudW1iZXIgd2l0aCB0aGUgeCBpcyB0aGUgc2xvcGUuIn0=",
+    "eyJwcm9tcHQiOiAiSW4geSA9IFx1MjIxMjJ4ICsgNywgd2hlcmUgZG9lcyB0aGUgbGluZSBjcm9zcyB0aGUgeS1heGlzPyIsICJjaG9pY2VzIjogWyJcdTIyMTIyIiwgIjUiLCAiNyIsICJcdTIyMTI3Il0sICJhIjogMiwgIndoeSI6ICJiIGlzIHRoZSBzdGFydDogd2hlbiB4ID0gMCwgeSA9IDcuIn0=",
+    "eyJwcm9tcHQiOiAiV2hpY2ggbGluZSBoYXMgc2xvcGUgMyBhbmQgeS1pbnRlcmNlcHQgXHUyMjEyNT8iLCAiY2hvaWNlcyI6IFsieSA9IFx1MjIxMjV4ICsgMyIsICJ5ID0gM3ggKyA1IiwgInkgPSAzeCBcdTIyMTIgNSIsICJ5ID0gXHUyMjEyM3ggXHUyMjEyIDUiXSwgImEiOiAyLCAid2h5IjogIlNsb3BlIGdvZXMgd2l0aCB4LCBzdGFydCBnb2VzIGF0IHRoZSBlbmQ6IHkgPSAzeCBcdTIyMTIgNS4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBneW0gY2hhcmdlcyAkMTUgdG8gam9pbiBwbHVzICQ4IHBlciB2aXNpdC4gV2hhdCBpcyB0aGUgdG90YWwgY29zdCBmb3IgNSB2aXNpdHM/IiwgImNob2ljZXMiOiBbIiQ4MyIsICIkNTUiLCAiJDExNSIsICIkNDAiXSwgImEiOiAxLCAid2h5IjogInkgPSA4eCArIDE1LCBzbyA4IFx1MDBkNyA1ICsgMTUgPSA1NS4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBsaW5lIHBhc3NlcyB0aHJvdWdoICgwLCA0KSBhbmQgKDIsIDEwKS4gSWYgaXQgaXMgeSA9IG14ICsgYiwgd2hhdCBpcyBtICsgYj8iLCAiY2hvaWNlcyI6IFsiMyIsICIxMiIsICI3IiwgIjQiXSwgImEiOiAyLCAid2h5IjogImIgPSA0ICh4ID0gMCksIG0gPSA2IFx1MDBmNyAyID0gMywgc28gbSArIGIgPSA3LiJ9"
+   ],
+   "day": 26,
+   "title": "Start Plus Speed",
+   "video": "videos/day026.mp4",
+   "poster": "videos/day026.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBiYXNrZXRiYWxsIGNhbXAgY29zdHMgJDQwIHRvIGpvaW4gcGx1cyAkMTIgZWFjaCB3ZWVrLiBXaGljaCBlcXVhdGlvbiBnaXZlcyB0aGUgdG90YWwgY29zdCB5IGFmdGVyIHggd2Vla3M/IiwgImNob2ljZXMiOiBbInkgPSA0MHggKyAxMiIsICJ5ID0gMTJ4ICsgNDAiLCAieSA9IDUyeCIsICJ5ID0gMTJ4IFx1MjIxMiA0MCJdLCAiYSI6IDEsICJleHBsYWluIjogIlRoZSAkMTIgZ3Jvd3MgZXZlcnkgd2Vlaywgc28gaXQgZ29lcyB3aXRoIHggKHRoZSBzbG9wZSkuIFRoZSAkNDAgaXMgcGFpZCBvbmNlIGF0IHRoZSBzdGFydCwgc28gaXQncyBiOiB5ID0gMTJ4ICsgNDAuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Start Plus Speed quest: do one Khan Academy practice set on slope-intercept form (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=slope%20intercept%20form"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y = 3x + 5, then change the 3 and the 5 and watch the line move.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

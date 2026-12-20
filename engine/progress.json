@@ -1,6 +1,6 @@
 {
-  "last_day": 25,
-  "topic_index": 15,
+  "last_day": 26,
+  "topic_index": 16,
   "level": 5.3,
   "history": [
     {
@@ -198,11 +198,21 @@
       "day": 25,
       "topic": "Slope from two points (Fresh Start)",
       "title": "Rise Over Run",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "video games",
       "asked": "A) sneakers / B) music",
       "sent_date": "2026-12-19"
+    },
+    {
+      "day": 26,
+      "topic": "Slope-intercept form y = mx + b (Fresh Start)",
+      "title": "Start Plus Speed",
+      "result": "pending",
+      "sent": false,
+      "theme": "basketball",
+      "asked": "A) cars / B) food",
+      "sent_date": "2026-12-20"
     }
   ],
   "picks": [],

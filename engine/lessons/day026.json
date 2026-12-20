@@ -1,0 +1,179 @@
+{
+  "day": 26,
+  "title": "Start Plus Speed",
+  "topic": "Slope-intercept form y = mx + b (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "basketball",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "START PLUS SPEED",
+      "sub": "Read any line in one second.",
+      "tag": "SAT skill: y = mx + b  ·  +25 XP",
+      "say": "Math Blitz! New one today: Start Plus Speed! Learn to read any line in one second flat. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE LINE RULE",
+      "lines": [
+        {
+          "t": "y = m x + b",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "m = slope (how fast)",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "b = start (when x = 0)",
+          "c": "white",
+          "s": 90
+        }
+      ],
+      "note": "two numbers tell the whole story",
+      "note_at": 2.5,
+      "say": "Every line is y equals m x plus b. The m is the slope, how fast it climbs. The b is the start. Two numbers!"
+    },
+    {
+      "kind": "board",
+      "heading": "TRY IT",
+      "lines": [
+        {
+          "t": "y = 3x + 5",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "m = 3: up 3 each step",
+          "c": "yellow",
+          "s": 90
+        },
+        {
+          "t": "b = 5: starts at 5",
+          "c": "yellow",
+          "s": 90
+        },
+        {
+          "t": "x = 1  →  y = 8",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "the number with x is the speed",
+      "note_at": 2.5,
+      "say": "Try y equals three x plus five. The number with the x is the slope, up three each step. The lonely number is the start: five!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Hoops camp: $40 to join, then $12 a week",
+      "ask": "Which equation gives the total cost y?",
+      "choices": [
+        "y = 40x + 12",
+        "y = 12x + 40",
+        "y = 52x",
+        "y = 12x − 40"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A basketball camp costs forty dollars to join, plus twelve dollars every week. Which equation gives the total cost? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A basketball camp costs $40 to join plus $12 each week. Which equation gives the total cost y after x weeks?",
+    "choices": [
+      "y = 40x + 12",
+      "y = 12x + 40",
+      "y = 52x",
+      "y = 12x − 40"
+    ],
+    "answer": 1,
+    "explain": "The $12 grows every week, so it goes with x (the slope). The $40 is paid once at the start, so it's b: y = 12x + 40.",
+    "trap_notes": {
+      "0": "Swapped them: the one-time $40 can't multiply x, the weekly $12 does",
+      "2": "Added 40 and 12 and multiplied it all by x, as if $52 were charged every week",
+      "3": "Subtracted the start fee. Joining adds $40, so b is +40"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Start Plus Speed quest: do one Khan Academy practice set on slope-intercept form (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=slope%20intercept%20form"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y = 3x + 5, then change the 3 and the 5 and watch the line move.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "In y = 4x + 9, what is the slope?",
+      "choices": [
+        "9",
+        "4",
+        "13",
+        "1/4"
+      ],
+      "answer": 1,
+      "why": "In y = mx + b, the number with the x is the slope."
+    },
+    {
+      "prompt": "In y = −2x + 7, where does the line cross the y-axis?",
+      "choices": [
+        "−2",
+        "5",
+        "7",
+        "−7"
+      ],
+      "answer": 2,
+      "why": "b is the start: when x = 0, y = 7."
+    },
+    {
+      "prompt": "Which line has slope 3 and y-intercept −5?",
+      "choices": [
+        "y = −5x + 3",
+        "y = 3x + 5",
+        "y = 3x − 5",
+        "y = −3x − 5"
+      ],
+      "answer": 2,
+      "why": "Slope goes with x, start goes at the end: y = 3x − 5."
+    },
+    {
+      "prompt": "A gym charges $15 to join plus $8 per visit. What is the total cost for 5 visits?",
+      "choices": [
+        "$83",
+        "$55",
+        "$115",
+        "$40"
+      ],
+      "answer": 1,
+      "why": "y = 8x + 15, so 8 × 5 + 15 = 55."
+    },
+    {
+      "prompt": "A line passes through (0, 4) and (2, 10). If it is y = mx + b, what is m + b?",
+      "choices": [
+        "3",
+        "12",
+        "7",
+        "4"
+      ],
+      "answer": 2,
+      "why": "b = 4 (x = 0), m = 6 ÷ 2 = 3, so m + b = 7."
+    }
+  ]
+}
