@@ -54,7 +54,7 @@ Why it changed: Days 9–14 he read every text (two a day, "loud", "streak on li
 - **Tone, always:** friendly and curious, never guilt. No "life support", "misses you", "on the line", countdowns or streak warnings. Lead with what's NEW or fun about today (the topic, a hook, a 60-second promise). Never send_style "loud".
 - **0–2 skipped:** normal hype text.
 - **3+ skipped:** it's a Fresh Start day (step 2): a light "new one today, 60 seconds" text. No mention of the skipped days.
-- **4+ skipped:** also email Len (subject "Math Blitz — Jack has skipped N days") with the dates, so Dad can step in. Don't escalate further on your own.
+- **4+ skipped:** no more "Jack has skipped N days" emails to Len (Dad asked 2026-12-21: "stop reminding on this"). Keep sending the friendly daily text; the log sheet shows him the skips. Still email Len for the other cases in this file (send failed, render/math blocked, Jack writes something not about the game).
 - **One Math Blitz text per day, total.** The 3:15 pm reminder no longer mentions Math Blitz unless it's to say nice work.
 - If Pause texts = yes, skip all of this.
 
@@ -87,3 +87,4 @@ After a successful send set `sent: true` in progress.json and push. If the send 
 - 2026-12-04 (no page change — rules): one friendly text a day at 4 pm weekdays / 10 am weekends, no guilt nudges, skips move on to a new topic, Fresh Start day after 3+ skips. Why: Days 9–14 every text was read, none opened; he'd been stuck on sign traps for 6 days.
 - 2026-12-06 (no page change — rules): every text ends with an A/B pick-one about tomorrow (mostly the theme of the problems); his picks shape the next day's lesson (step 4d). Why: he read every text but stopped opening them; his only reply ever was "hi" on Nov 20, so Inkbox hit its 30-unanswered limit and blocked the Day 17 text. Dad: "I just want him to enjoy it and get better at math."
 - 2026-12-04: Comeback day banner ("💪 COMEBACK DAY · DOUBLE XP") and doubled XP labels when he returns after 3+ skipped days — shown only once Len's scoreboard script reports `comebackGap`. Also "next video" hint now says 4pm on weekdays.
+- 2026-12-21 (no page change — rules): stopped the daily "Jack has skipped N days" email to Dad. Why: Dad asked to stop the reminders.
