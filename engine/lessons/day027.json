@@ -1,0 +1,179 @@
+{
+  "day": 27,
+  "title": "Build The Line",
+  "topic": "Writing a line from a word problem: rate + starting value (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "BUILD THE LINE",
+      "sub": "Turn any game story into an equation.",
+      "tag": "SAT skill: word problems to y = mx + b  ·  +25 XP",
+      "say": "Math Blitz! New one today: Build the Line! Turn any game story into an equation in three seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "START AND SPEED",
+      "lines": [
+        {
+          "t": "start = where you begin",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "speed = the 'per' or 'each' number",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "y = speed · x + start",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "20 coins, +6 each level",
+          "c": "white",
+          "s": 90
+        }
+      ],
+      "note": "y = 6x + 20",
+      "note_at": 3.5,
+      "say": "Every game story has a start and a speed. The per number sticks to x. The start goes last. Twenty coins, plus six each level? Six x plus twenty."
+    },
+    {
+      "kind": "board",
+      "heading": "LOSING STUFF?",
+      "lines": [
+        {
+          "t": "100 health, lose 8 per hit",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "losing = negative speed",
+          "c": "yellow",
+          "s": 90
+        },
+        {
+          "t": "y = −8x + 100",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "minus goes on the speed, not the start",
+      "note_at": 3.0,
+      "say": "Losing stuff? Make the speed negative! A hundred health, lose eight per hit? Negative eight x plus one hundred."
+    },
+    {
+      "kind": "question",
+      "prompt": "90 health, lose 6 every second in lava",
+      "ask": "Which equation gives your health y?",
+      "choices": [
+        "y = 90x − 6",
+        "y = 6x + 90",
+        "y = −6x + 90",
+        "y = 84x"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! You start with ninety health and lose six every second in lava. Which equation gives your health? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, you start with 90 health and lose 6 health every second in lava. Which equation gives your health y after x seconds?",
+    "choices": [
+      "y = 90x − 6",
+      "y = 6x + 90",
+      "y = −6x + 90",
+      "y = 84x"
+    ],
+    "answer": 2,
+    "explain": "The 6 is lost every second, so it's the speed, and losing makes it negative: −6x. The 90 is where you start, so it goes last: y = −6x + 90.",
+    "trap_notes": {
+      "0": "Swapped start and speed: the 90 can't multiply x, the 6 does",
+      "1": "Forgot that losing health makes the speed negative",
+      "3": "Combined 90 and 6 into one number, but the 6 is lost again every second"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Build The Line quest: do one Khan Academy practice set on writing linear equations from word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=writing%20linear%20equations%20word%20problems"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y = −6x + 90 and see when the health hits zero.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "A score starts at 20 and goes up 5 each round. Which equation gives the score y after x rounds?",
+      "choices": [
+        "y = 5x + 20",
+        "y = 20x + 5",
+        "y = 25x",
+        "y = 5x − 20"
+      ],
+      "answer": 0,
+      "why": "The 5 per round goes with x; the start of 20 goes last."
+    },
+    {
+      "prompt": "A game gives 15 coins to start plus 6 per level, so y = 6x + 15. How many coins after 7 levels?",
+      "choices": [
+        "147",
+        "42",
+        "57",
+        "105"
+      ],
+      "answer": 2,
+      "why": "6 × 7 + 15 = 42 + 15 = 57."
+    },
+    {
+      "prompt": "Using y = 6x + 15, after how many levels will you have 63 coins?",
+      "choices": [
+        "13",
+        "8",
+        "10.5",
+        "48"
+      ],
+      "answer": 1,
+      "why": "63 − 15 = 48, then 48 ÷ 6 = 8 levels."
+    },
+    {
+      "prompt": "You have 200 gems and spend 15 gems per upgrade. How many gems are left after 8 upgrades?",
+      "choices": [
+        "185",
+        "1480",
+        "120",
+        "80"
+      ],
+      "answer": 3,
+      "why": "200 − 15 × 8 = 200 − 120 = 80."
+    },
+    {
+      "prompt": "A player starts with 30 coins and earns 8 per level. If y = mx + b models this, what is b − m?",
+      "choices": [
+        "−22",
+        "22",
+        "38",
+        "240"
+      ],
+      "answer": 1,
+      "why": "b = 30 and m = 8, so b − m = 22."
+    }
+  ]
+}

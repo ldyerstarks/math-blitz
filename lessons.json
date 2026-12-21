@@ -858,6 +858,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiQSBzY29yZSBzdGFydHMgYXQgMjAgYW5kIGdvZXMgdXAgNSBlYWNoIHJvdW5kLiBXaGljaCBlcXVhdGlvbiBnaXZlcyB0aGUgc2NvcmUgeSBhZnRlciB4IHJvdW5kcz8iLCAiY2hvaWNlcyI6IFsieSA9IDV4ICsgMjAiLCAieSA9IDIweCArIDUiLCAieSA9IDI1eCIsICJ5ID0gNXggXHUyMjEyIDIwIl0sICJhIjogMCwgIndoeSI6ICJUaGUgNSBwZXIgcm91bmQgZ29lcyB3aXRoIHg7IHRoZSBzdGFydCBvZiAyMCBnb2VzIGxhc3QuIn0=",
+    "eyJwcm9tcHQiOiAiQSBnYW1lIGdpdmVzIDE1IGNvaW5zIHRvIHN0YXJ0IHBsdXMgNiBwZXIgbGV2ZWwsIHNvIHkgPSA2eCArIDE1LiBIb3cgbWFueSBjb2lucyBhZnRlciA3IGxldmVscz8iLCAiY2hvaWNlcyI6IFsiMTQ3IiwgIjQyIiwgIjU3IiwgIjEwNSJdLCAiYSI6IDIsICJ3aHkiOiAiNiBcdTAwZDcgNyArIDE1ID0gNDIgKyAxNSA9IDU3LiJ9",
+    "eyJwcm9tcHQiOiAiVXNpbmcgeSA9IDZ4ICsgMTUsIGFmdGVyIGhvdyBtYW55IGxldmVscyB3aWxsIHlvdSBoYXZlIDYzIGNvaW5zPyIsICJjaG9pY2VzIjogWyIxMyIsICI4IiwgIjEwLjUiLCAiNDgiXSwgImEiOiAxLCAid2h5IjogIjYzIFx1MjIxMiAxNSA9IDQ4LCB0aGVuIDQ4IFx1MDBmNyA2ID0gOCBsZXZlbHMuIn0=",
+    "eyJwcm9tcHQiOiAiWW91IGhhdmUgMjAwIGdlbXMgYW5kIHNwZW5kIDE1IGdlbXMgcGVyIHVwZ3JhZGUuIEhvdyBtYW55IGdlbXMgYXJlIGxlZnQgYWZ0ZXIgOCB1cGdyYWRlcz8iLCAiY2hvaWNlcyI6IFsiMTg1IiwgIjE0ODAiLCAiMTIwIiwgIjgwIl0sICJhIjogMywgIndoeSI6ICIyMDAgXHUyMjEyIDE1IFx1MDBkNyA4ID0gMjAwIFx1MjIxMiAxMjAgPSA4MC4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBwbGF5ZXIgc3RhcnRzIHdpdGggMzAgY29pbnMgYW5kIGVhcm5zIDggcGVyIGxldmVsLiBJZiB5ID0gbXggKyBiIG1vZGVscyB0aGlzLCB3aGF0IGlzIGIgXHUyMjEyIG0/IiwgImNob2ljZXMiOiBbIlx1MjIxMjIyIiwgIjIyIiwgIjM4IiwgIjI0MCJdLCAiYSI6IDEsICJ3aHkiOiAiYiA9IDMwIGFuZCBtID0gOCwgc28gYiBcdTIyMTIgbSA9IDIyLiJ9"
+   ],
+   "day": 27,
+   "title": "Build The Line",
+   "video": "videos/day027.mp4",
+   "poster": "videos/day027.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCB5b3Ugc3RhcnQgd2l0aCA5MCBoZWFsdGggYW5kIGxvc2UgNiBoZWFsdGggZXZlcnkgc2Vjb25kIGluIGxhdmEuIFdoaWNoIGVxdWF0aW9uIGdpdmVzIHlvdXIgaGVhbHRoIHkgYWZ0ZXIgeCBzZWNvbmRzPyIsICJjaG9pY2VzIjogWyJ5ID0gOTB4IFx1MjIxMiA2IiwgInkgPSA2eCArIDkwIiwgInkgPSBcdTIyMTI2eCArIDkwIiwgInkgPSA4NHgiXSwgImEiOiAyLCAiZXhwbGFpbiI6ICJUaGUgNiBpcyBsb3N0IGV2ZXJ5IHNlY29uZCwgc28gaXQncyB0aGUgc3BlZWQsIGFuZCBsb3NpbmcgbWFrZXMgaXQgbmVnYXRpdmU6IFx1MjIxMjZ4LiBUaGUgOTAgaXMgd2hlcmUgeW91IHN0YXJ0LCBzbyBpdCBnb2VzIGxhc3Q6IHkgPSBcdTIyMTI2eCArIDkwLiJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Build The Line quest: do one Khan Academy practice set on writing linear equations from word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=writing%20linear%20equations%20word%20problems"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y = \u22126x + 90 and see when the health hits zero.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
