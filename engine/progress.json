@@ -229,9 +229,10 @@
       "topic": "Graphing lines and reading intercepts (Fresh Start; Boss Battle held until he's back)",
       "title": "Goal Line Crossing",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "football",
-      "asked": "A) basketball / B) music"
+      "asked": "A) basketball / B) music",
+      "sent_date": "2026-12-22"
     }
   ],
   "picks": [],
