@@ -1,6 +1,6 @@
 {
-  "last_day": 27,
-  "topic_index": 17,
+  "last_day": 28,
+  "topic_index": 18,
   "level": 5.3,
   "history": [
     {
@@ -218,11 +218,20 @@
       "day": 27,
       "topic": "Writing a line from a word problem: rate + starting value (Fresh Start)",
       "title": "Build The Line",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "video games",
       "asked": "A) football / B) phones",
       "sent_date": "2026-12-21"
+    },
+    {
+      "day": 28,
+      "topic": "Graphing lines and reading intercepts (Fresh Start; Boss Battle held until he's back)",
+      "title": "Goal Line Crossing",
+      "result": "pending",
+      "sent": false,
+      "theme": "football",
+      "asked": "A) basketball / B) music"
     }
   ],
   "picks": [],

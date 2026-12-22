@@ -892,6 +892,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgeS1pbnRlcmNlcHQgb2YgeSA9IDN4ICsgNz8iLCAiY2hvaWNlcyI6IFsiMyIsICI3IiwgIlx1MjIxMjciLCAiMTAiXSwgImEiOiAxLCAid2h5IjogIlRoZSB5LWludGVyY2VwdCBpcyB3aGVyZSB4ID0gMCwgc28geSA9IDcuIn0=",
+    "eyJwcm9tcHQiOiAiV2hlcmUgZG9lcyB5ID0gMnggXHUyMjEyIDEwIGNyb3NzIHRoZSB4LWF4aXM/IiwgImNob2ljZXMiOiBbInggPSBcdTIyMTI1IiwgInggPSAxMCIsICJ4ID0gNSIsICJ4ID0gXHUyMjEyMTAiXSwgImEiOiAyLCAid2h5IjogIlNldCB5ID0gMDogMnggPSAxMCwgc28geCA9IDUuIn0=",
+    "eyJwcm9tcHQiOiAiQSBsaW5lIGNyb3NzZXMgdGhlIHktYXhpcyBhdCAoMCwgXHUyMjEyMykgYW5kIGhhcyBzbG9wZSAyLiBXaGljaCBlcXVhdGlvbiBpcyBpdD8iLCAiY2hvaWNlcyI6IFsieSA9IFx1MjIxMjN4ICsgMiIsICJ5ID0gMnggXHUyMjEyIDMiLCAieSA9IDJ4ICsgMyIsICJ5ID0gMngiXSwgImEiOiAxLCAid2h5IjogIlNsb3BlIDIgZ29lcyB3aXRoIHggYW5kIHRoZSB5LWludGVyY2VwdCBcdTIyMTIzIGdvZXMgbGFzdDogeSA9IDJ4IFx1MjIxMiAzLiJ9",
+    "eyJwcm9tcHQiOiAiQSBjb2FjaCBoYXMgNzIgd2F0ZXIgYm90dGxlcyBhbmQgdXNlcyA2IGVhY2ggcHJhY3RpY2UuIEFmdGVyIGhvdyBtYW55IHByYWN0aWNlcyBhcmUgbm9uZSBsZWZ0PyIsICJjaG9pY2VzIjogWyIxMiIsICI2NiIsICI0MzIiLCAiNzgiXSwgImEiOiAwLCAid2h5IjogIjcyIFx1MjIxMiA2eCA9IDAsIHNvIHggPSAxMi4ifQ==",
+    "eyJwcm9tcHQiOiAiVGhlIGxpbmUgeSA9IFx1MjIxMjR4ICsgMjAgY3Jvc3NlcyB0aGUgeS1heGlzIGF0ICgwLCBhKSBhbmQgdGhlIHgtYXhpcyBhdCAoYiwgMCkuIFdoYXQgaXMgYSArIGI/IiwgImNob2ljZXMiOiBbIjE1IiwgIjI1IiwgIjE2IiwgIjEwMCJdLCAiYSI6IDEsICJ3aHkiOiAiYSA9IDIwLCBhbmQgXHUyMjEyNGIgKyAyMCA9IDAgZ2l2ZXMgYiA9IDUsIHNvIGEgKyBiID0gMjUuIn0="
+   ],
+   "day": 28,
+   "title": "Goal Line Crossing",
+   "video": "videos/day028.mp4",
+   "poster": "videos/day028.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSByZWNlaXZlciBpcyA0OCB5YXJkcyBmcm9tIHRoZSBlbmQgem9uZSBhbmQgcnVucyA2IHlhcmRzIHBlciBzZWNvbmQgdG93YXJkIGl0LiBIaXMgZGlzdGFuY2UgaXMgeSA9IFx1MjIxMjZ4ICsgNDguIEF0IHdoYXQgeCBkb2VzIHRoZSBsaW5lIGNyb3NzIHRoZSB4LWF4aXMgKHdoZW4gZG9lcyBoZSBzY29yZSk/IiwgImNob2ljZXMiOiBbIjQ4IiwgIjgiLCAiNDIiLCAiMjg4Il0sICJhIjogMSwgImV4cGxhaW4iOiAiU2NvcmluZyBtZWFucyBkaXN0YW5jZSB5ID0gMC4gU29sdmUgXHUyMjEyNnggKyA0OCA9IDAsIHNvIDZ4ID0gNDggYW5kIHggPSA4IHNlY29uZHMuIFRoZSA0OCBpcyB3aGVyZSB0aGUgbGluZSBjcm9zc2VzIHRoZSB5LWF4aXMgKGhpcyBzdGFydCksIGEgZGlmZmVyZW50IHNwb3QuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Goal Line Crossing quest: do one Khan Academy practice set on intercepts of lines (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=intercepts%20of%20lines"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y = \u22126x + 48 and click where it touches the x-axis.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

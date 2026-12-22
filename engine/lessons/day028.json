@@ -1,0 +1,179 @@
+{
+  "day": 28,
+  "title": "Goal Line Crossing",
+  "topic": "Graphing lines and reading intercepts (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "football",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "GOAL LINE CROSSING",
+      "sub": "Spot where any line hits the axes.",
+      "tag": "SAT skill: intercepts  ·  +25 XP",
+      "say": "Math Blitz! New one today: Goal Line Crossing! Find where any line hits the axes in about ten seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE START: Y-INTERCEPT",
+      "lines": [
+        {
+          "t": "40 yards out, 8 per second",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "y = −8x + 40",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "x = 0, so y = 40",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "Crosses the y-axis at (0, 40)",
+      "note_at": 3.0,
+      "say": "Forty yards out, running eight per second: y equals negative eight x plus forty. At x equals zero, y is forty. That's the y-intercept!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE GOAL LINE: X-INTERCEPT",
+      "lines": [
+        {
+          "t": "reach the goal: y = 0",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "−8x + 40 = 0",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "8x = 40",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "x = 5",
+          "c": "green",
+          "s": 110
+        }
+      ],
+      "note": "Crosses the x-axis at (5, 0)",
+      "note_at": 3.0,
+      "say": "Reach the goal line? Then y is zero. Solve negative eight x plus forty equals zero. X is five! That's the x-intercept."
+    },
+    {
+      "kind": "question",
+      "prompt": "48 yards out, running 6 per second",
+      "ask": "y = −6x + 48. When does he score?",
+      "choices": [
+        "48",
+        "8",
+        "42",
+        "288"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A receiver is forty-eight yards out and runs six per second. Set y to zero and solve. When does he score? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A receiver is 48 yards from the end zone and runs 6 yards per second toward it. His distance is y = −6x + 48. At what x does the line cross the x-axis (when does he score)?",
+    "choices": [
+      "48",
+      "8",
+      "42",
+      "288"
+    ],
+    "answer": 1,
+    "explain": "Scoring means distance y = 0. Solve −6x + 48 = 0, so 6x = 48 and x = 8 seconds. The 48 is where the line crosses the y-axis (his start), a different spot.",
+    "trap_notes": {
+      "0": "That's the y-intercept (where he starts), not the x-intercept",
+      "2": "Subtracted 6 from 48; the 6 is per second, so you divide",
+      "3": "Multiplied 6 × 48; to undo the multiply you divide"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Goal Line Crossing quest: do one Khan Academy practice set on intercepts of lines (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=intercepts%20of%20lines"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y = −6x + 48 and click where it touches the x-axis.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "What is the y-intercept of y = 3x + 7?",
+      "choices": [
+        "3",
+        "7",
+        "−7",
+        "10"
+      ],
+      "answer": 1,
+      "why": "The y-intercept is where x = 0, so y = 7."
+    },
+    {
+      "prompt": "Where does y = 2x − 10 cross the x-axis?",
+      "choices": [
+        "x = −5",
+        "x = 10",
+        "x = 5",
+        "x = −10"
+      ],
+      "answer": 2,
+      "why": "Set y = 0: 2x = 10, so x = 5."
+    },
+    {
+      "prompt": "A line crosses the y-axis at (0, −3) and has slope 2. Which equation is it?",
+      "choices": [
+        "y = −3x + 2",
+        "y = 2x − 3",
+        "y = 2x + 3",
+        "y = 2x"
+      ],
+      "answer": 1,
+      "why": "Slope 2 goes with x and the y-intercept −3 goes last: y = 2x − 3."
+    },
+    {
+      "prompt": "A coach has 72 water bottles and uses 6 each practice. After how many practices are none left?",
+      "choices": [
+        "12",
+        "66",
+        "432",
+        "78"
+      ],
+      "answer": 0,
+      "why": "72 − 6x = 0, so x = 12."
+    },
+    {
+      "prompt": "The line y = −4x + 20 crosses the y-axis at (0, a) and the x-axis at (b, 0). What is a + b?",
+      "choices": [
+        "15",
+        "25",
+        "16",
+        "100"
+      ],
+      "answer": 1,
+      "why": "a = 20, and −4b + 20 = 0 gives b = 5, so a + b = 25."
+    }
+  ]
+}
