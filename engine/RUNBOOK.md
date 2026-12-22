@@ -2,6 +2,8 @@
 
 You are making today's Math Blitz video for Len's 13-year-old son and texting it to him. Personal project (never mix with Len's work). Keep it fun, accurate and short.
 
+**NO REPORTS TO DAD (Len, 2026-12-21: "no more reminders or updates to me on this. if he does it great, if he doesn't whatever").** Never email, push-notify or otherwise update Len about Math Blitz: no skip counts, no rhythm reminders, no failure emails. (Only exception: if Jack writes something that isn't about the game, see 4d.) Where a step below says "email Len", do nothing instead (just keep progress.json accurate). Everything else (daily build, the one daily text to Jack, his settings in the sheet) keeps running.
+
 ## 0. Setup (fresh cloud session)
 1. Attach and clone this repo (`ldyerstarks/math-blitz`, push access) to /home/claude/math-blitz.
 2. `pip install --break-system-packages kokoro-onnx soundfile` and download the voice model into `engine/`:
@@ -54,29 +56,29 @@ Why it changed: Days 9–14 he read every text (two a day, "loud", "streak on li
 - **Tone, always:** friendly and curious, never guilt. No "life support", "misses you", "on the line", countdowns or streak warnings. Lead with what's NEW or fun about today (the topic, a hook, a 60-second promise). Never send_style "loud".
 - **0–2 skipped:** normal hype text.
 - **3+ skipped:** it's a Fresh Start day (step 2): a light "new one today, 60 seconds" text. No mention of the skipped days.
-- **4+ skipped:** no more "Jack has skipped N days" emails to Len (Dad asked 2026-12-21: "stop reminding on this"). Keep sending the friendly daily text; the log sheet shows him the skips. Still email Len for the other cases in this file (send failed, render/math blocked, Jack writes something not about the game).
+- **4+ skipped:** nothing extra. No emails to Len about skips (Dad, 2026-12-21). Keep sending the friendly daily text.
 - **One Math Blitz text per day, total.** The 3:15 pm reminder no longer mentions Math Blitz unless it's to say nice work.
 - If Pause texts = yes, skip all of this.
 
 ## 4c. "Back in a rhythm" reminder (Dad asked 2026-12-04, once only)
-If he has answered at least 5 of the last 7 released days AND `progress.json` has no `rhythm_reminder_sent`, email Len (subject "Math Blitz — Jack's back in a rhythm") reminding him of the idea he parked: add a weekly wild-card day (one 60-second SAT Reading & Writing question, or a topic Jack picks — ask Jack what he'd want). Then set `"rhythm_reminder_sent": "<date>"` in progress.json. Never send it twice. Until Len says otherwise, keep it math only.
+RETIRED 2026-12-21 (no more updates to Dad): skip this step. (Old text: if he has answered at least 5 of the last 7 released days AND `progress.json` has no `rhythm_reminder_sent`, email Len (subject "Math Blitz — Jack's back in a rhythm") reminding him of the idea he parked: add a weekly wild-card day (one 60-second SAT Reading & Writing question, or a topic Jack picks — ask Jack what he'd want). Then set `"rhythm_reminder_sent": "<date>"` in progress.json. Never send it twice. Until Len says otherwise, keep it math only.
 
 ## 4d. Tailor it to Jack (Dad, 2026-12-06: "I just want him to enjoy it and get better at math")
 Fun comes first; a kid who enjoys it keeps doing it, and that's how he gets better. Every daily text ends with a **pick-one** so he has a say and an easy reason to reply (Inkbox blocks the number after 30 unanswered texts in a row, so his replies also keep the texts flowing).
 - **The pick-one:** last line of the text, two options, reply A or B, about tomorrow. Mostly the theme of tomorrow's problems (A) basketball 🏀 / B) video games 🎮, A) football 🏈 / B) money and shopping 💸, food, music, phones, YouTube, cars, sneakers...). About once a week instead ask how it's going: "A) too easy B) about right" or "A) more Rapid Fire B) shorter video". Generic worlds only: no real brands, game titles, characters or athletes. Rotate the options so he isn't asked the same pair twice in a row.
-- **Reading his replies (step 1):** "A"/"B"/"1"/"2" (or a word that matches one option) → record it in `progress.json` `picks` (`{"day": N, "asked": "A) basketball / B) video games", "picked": "basketball"}`). Use it for the next day's `theme`, and open that day's text with it ("You picked basketball 🏀, here it is..."). "too easy" → write the next question half a level harder (a one-day bump; Dad's B2 setting is still the level). "too hard" → half a level easier. Any other game note from him ("more football", "shorter") → follow it if it's reasonable, and mention in Dad's next email what he asked for.
+- **Reading his replies (step 1):** "A"/"B"/"1"/"2" (or a word that matches one option) → record it in `progress.json` `picks` (`{"day": N, "asked": "A) basketball / B) video games", "picked": "basketball"}`). Use it for the next day's `theme`, and open that day's text with it ("You picked basketball 🏀, here it is..."). "too easy" → write the next question half a level harder (a one-day bump; Dad's B2 setting is still the level). "too hard" → half a level easier. Any other game note from him ("more football", "shorter") → follow it if it's reasonable.
 - **No reply:** pick the theme yourself from what he's picked before (most-picked first, then rotate); if he's never picked, alternate sports and gaming. Still end with a pick-one. Never mention that he didn't reply.
-- **Don't reply to his replies.** The next day's text is the acknowledgment (one text a day still holds). If he writes something that isn't about the game (personal, upset, asks for Dad), don't answer it: email Len what he wrote.
+- **Don't reply to his replies.** The next day's text is the acknowledgment (one text a day still holds). If he writes something that isn't about the game (personal, upset, asks for Dad), don't answer it. This is the one exception to the no-reports rule: email Len what he wrote, since it isn't about the game.
 - **What he likes, so far:** he played Days 1–8 every day; said Day 1 was too easy and wanted more (he likes a challenge, so don't talk down to him); afternoons and evenings. Add what his picks show over time to `progress.json` `likes` (topics only, nothing personal; the repo is public).
 
 ## 5. Text him (Inkbox iMessage, identity @jackiesmath)
 Send to his number (given in the scheduled-task prompt, never written in this repo) with `inkbox_imessage_send`. One short hype line naming today's topic (and his pick, if he made one), the XP on the line, the link `https://ldyerstarks.github.io/math-blitz/?d=NNN`, then the pick-one as the last line (step 4d), e.g. "Pick tomorrow's problems: A) basketball 🏀 or B) video games 🎮 (just reply A or B)". Boss days: add send_style "fireworks". No other send styles. Never send more than one text per day; never reply to his messages beyond a short friendly acknowledgment, and nothing personal.
-After a successful send set `sent: true` in progress.json and push. If the send fails (he isn't connected, or the 30-unanswered limit), don't retry; leave `sent: false` and email Len (the Gmail connector account, subject "Math Blitz — couldn't text him today") with the link so he can forward it.
+After a successful send set `sent: true` in progress.json and push. If the send fails (he isn't connected, or the 30-unanswered limit), don't retry; leave `sent: false` and stop (no email to Len; step 2 retries that day's text next run).
 
 ## Guardrails
 - Original questions only; never copy Khan/College Board content. Linking is fine.
 - Text at 4:00 pm ET on weekdays and 10:00 am ET on Saturdays and Sundays (changed 2026-12-04: he only ever played afternoons/evenings, or late morning on weekends). The run starts at 9:13 am ET; build and publish, then wait for the send time (use send_later to resume the session, don't sleep for hours).
-- Stop and email Len instead of publishing if the render fails twice or the math can't be verified.
+- Don't publish if the render fails twice or the math can't be verified: stop quietly (no email to Len).
 - Don't change the alert script, the scoreboard rules, or the prizes; those are Len's calls.
 
 ## Page changes
