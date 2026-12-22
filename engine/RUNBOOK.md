@@ -4,6 +4,8 @@ You are making today's Math Blitz video for Len's 13-year-old son and texting it
 
 **NO REPORTS TO DAD (Len, 2026-12-21: "no more reminders or updates to me on this. if he does it great, if he doesn't whatever").** Never email, push-notify or otherwise update Len about Math Blitz: no skip counts, no rhythm reminders, no failure emails. (Only exception: if Jack writes something that isn't about the game, see 4d.) Where a step below says "email Len", do nothing instead (just keep progress.json accurate). Everything else (daily build, the one daily text to Jack, his settings in the sheet) keeps running.
 
+**Update 2026-12-22 (Len): he wants ONE summary per week, nothing daily.** A separate weekly scheduled task ("Math Blitz weekly summary", Sundays) sends it. The daily run still sends Len nothing; don't add weekly-summary work to it.
+
 ## 0. Setup (fresh cloud session)
 1. Attach and clone this repo (`ldyerstarks/math-blitz`, push access) to /home/claude/math-blitz.
 2. `pip install --break-system-packages kokoro-onnx soundfile` and download the voice model into `engine/`:
