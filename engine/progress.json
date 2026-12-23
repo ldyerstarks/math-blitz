@@ -239,9 +239,10 @@
       "topic": "Standard form to slope-intercept form (Fresh Start)",
       "title": "Flip The Form",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) football / B) sneakers"
+      "asked": "A) football / B) sneakers",
+      "sent_date": "2026-12-23"
     }
   ],
   "picks": [],
