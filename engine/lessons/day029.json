@@ -1,0 +1,179 @@
+{
+  "day": 29,
+  "title": "Flip The Form",
+  "topic": "Standard form to slope-intercept form (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "FLIP THE FORM",
+      "sub": "Turn any line into y = mx + b.",
+      "tag": "SAT skill: standard form  ·  +25 XP",
+      "say": "Math Blitz! New one today: Flip The Form! Turn any standard form line into y equals m x plus b in about ten seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "GET y ALONE",
+      "lines": [
+        {
+          "t": "3x + y = 12",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "subtract 3x from both sides",
+          "c": "white",
+          "s": 80
+        },
+        {
+          "t": "y = −3x + 12",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Slope −3, starts at 12",
+      "note_at": 3.0,
+      "say": "Say you have three x plus y equals twelve. Subtract three x from both sides. Now y equals negative three x plus twelve. Slope: negative three. Start: twelve!"
+    },
+    {
+      "kind": "board",
+      "heading": "NUMBER STUCK TO y?",
+      "lines": [
+        {
+          "t": "4x + 2y = 16",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "2y = −4x + 16",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "divide EVERY term by 2",
+          "c": "green",
+          "s": 90
+        },
+        {
+          "t": "y = −2x + 8",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Divide every term, even the −4x",
+      "note_at": 3.0,
+      "say": "A number stuck to y? Move the four x, then divide every term by two. Now y equals negative two x plus eight!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Swords 6 coins, shields 3 coins",
+      "ask": "6x + 3y = 24. Rewrite as y = mx + b. What is m?",
+      "choices": [
+        "−2",
+        "2",
+        "−6",
+        "8"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Swords cost six coins, shields cost three, and you spend exactly twenty-four. Get y alone. What is the slope? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, swords cost 6 coins and shields cost 3 coins. You spend exactly 24 coins, so 6x + 3y = 24. When this is rewritten as y = mx + b, what is the value of m?",
+    "choices": [
+      "−2",
+      "2",
+      "−6",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "Subtract 6x: 3y = −6x + 24. Then divide every term by 3: y = −2x + 8. So m = −2. Each extra sword means 2 fewer shields.",
+    "trap_notes": {
+      "1": "Lost the negative sign when moving 6x to the other side",
+      "2": "Moved the 6x but forgot to divide by the 3 stuck to y",
+      "3": "That's b, the y-intercept, not the slope"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Flip The Form quest: do one Khan Academy practice set on converting standard form to slope-intercept form (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=standard%20form%20to%20slope-intercept%20form"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type 6x + 3y = 24, then y = −2x + 8. Same line!",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Which is x + y = 9 rewritten as y = mx + b?",
+      "choices": [
+        "y = −x + 9",
+        "y = x + 9",
+        "y = x − 9",
+        "y = −x − 9"
+      ],
+      "answer": 0,
+      "why": "Subtract x from both sides: y = −x + 9."
+    },
+    {
+      "prompt": "What is the slope of 2x + y = 7?",
+      "choices": [
+        "−2",
+        "2",
+        "7",
+        "−7"
+      ],
+      "answer": 0,
+      "why": "y = −2x + 7, so the slope is −2."
+    },
+    {
+      "prompt": "What is the y-intercept of 3x + 2y = 12?",
+      "choices": [
+        "6",
+        "4",
+        "12",
+        "−6"
+      ],
+      "answer": 0,
+      "why": "2y = −3x + 12, divide by 2: y = −1.5x + 6, so b = 6."
+    },
+    {
+      "prompt": "Potions cost 5 gems, maps cost 10. You spend 50: 5x + 10y = 50. Buy 4 potions: how many maps?",
+      "choices": [
+        "3",
+        "5",
+        "30",
+        "6"
+      ],
+      "answer": 0,
+      "why": "5(4) + 10y = 50, so 10y = 30 and y = 3."
+    },
+    {
+      "prompt": "A line is 4x − 2y = 10 and equals y = mx + b. What is m + b?",
+      "choices": [
+        "−3",
+        "3",
+        "7",
+        "−7"
+      ],
+      "answer": 0,
+      "why": "−2y = −4x + 10, so y = 2x − 5. Then m + b = 2 + (−5) = −3."
+    }
+  ]
+}

@@ -926,6 +926,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hpY2ggaXMgeCArIHkgPSA5IHJld3JpdHRlbiBhcyB5ID0gbXggKyBiPyIsICJjaG9pY2VzIjogWyJ5ID0gXHUyMjEyeCArIDkiLCAieSA9IHggKyA5IiwgInkgPSB4IFx1MjIxMiA5IiwgInkgPSBcdTIyMTJ4IFx1MjIxMiA5Il0sICJhIjogMCwgIndoeSI6ICJTdWJ0cmFjdCB4IGZyb20gYm90aCBzaWRlczogeSA9IFx1MjIxMnggKyA5LiJ9",
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgc2xvcGUgb2YgMnggKyB5ID0gNz8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyMiIsICIyIiwgIjciLCAiXHUyMjEyNyJdLCAiYSI6IDAsICJ3aHkiOiAieSA9IFx1MjIxMjJ4ICsgNywgc28gdGhlIHNsb3BlIGlzIFx1MjIxMjIuIn0=",
+    "eyJwcm9tcHQiOiAiV2hhdCBpcyB0aGUgeS1pbnRlcmNlcHQgb2YgM3ggKyAyeSA9IDEyPyIsICJjaG9pY2VzIjogWyI2IiwgIjQiLCAiMTIiLCAiXHUyMjEyNiJdLCAiYSI6IDAsICJ3aHkiOiAiMnkgPSBcdTIyMTIzeCArIDEyLCBkaXZpZGUgYnkgMjogeSA9IFx1MjIxMjEuNXggKyA2LCBzbyBiID0gNi4ifQ==",
+    "eyJwcm9tcHQiOiAiUG90aW9ucyBjb3N0IDUgZ2VtcywgbWFwcyBjb3N0IDEwLiBZb3Ugc3BlbmQgNTA6IDV4ICsgMTB5ID0gNTAuIEJ1eSA0IHBvdGlvbnM6IGhvdyBtYW55IG1hcHM/IiwgImNob2ljZXMiOiBbIjMiLCAiNSIsICIzMCIsICI2Il0sICJhIjogMCwgIndoeSI6ICI1KDQpICsgMTB5ID0gNTAsIHNvIDEweSA9IDMwIGFuZCB5ID0gMy4ifQ==",
+    "eyJwcm9tcHQiOiAiQSBsaW5lIGlzIDR4IFx1MjIxMiAyeSA9IDEwIGFuZCBlcXVhbHMgeSA9IG14ICsgYi4gV2hhdCBpcyBtICsgYj8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyMyIsICIzIiwgIjciLCAiXHUyMjEyNyJdLCAiYSI6IDAsICJ3aHkiOiAiXHUyMjEyMnkgPSBcdTIyMTI0eCArIDEwLCBzbyB5ID0gMnggXHUyMjEyIDUuIFRoZW4gbSArIGIgPSAyICsgKFx1MjIxMjUpID0gXHUyMjEyMy4ifQ=="
+   ],
+   "day": 29,
+   "title": "Flip The Form",
+   "video": "videos/day029.mp4",
+   "poster": "videos/day029.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCBzd29yZHMgY29zdCA2IGNvaW5zIGFuZCBzaGllbGRzIGNvc3QgMyBjb2lucy4gWW91IHNwZW5kIGV4YWN0bHkgMjQgY29pbnMsIHNvIDZ4ICsgM3kgPSAyNC4gV2hlbiB0aGlzIGlzIHJld3JpdHRlbiBhcyB5ID0gbXggKyBiLCB3aGF0IGlzIHRoZSB2YWx1ZSBvZiBtPyIsICJjaG9pY2VzIjogWyJcdTIyMTIyIiwgIjIiLCAiXHUyMjEyNiIsICI4Il0sICJhIjogMCwgImV4cGxhaW4iOiAiU3VidHJhY3QgNng6IDN5ID0gXHUyMjEyNnggKyAyNC4gVGhlbiBkaXZpZGUgZXZlcnkgdGVybSBieSAzOiB5ID0gXHUyMjEyMnggKyA4LiBTbyBtID0gXHUyMjEyMi4gRWFjaCBleHRyYSBzd29yZCBtZWFucyAyIGZld2VyIHNoaWVsZHMuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Flip The Form quest: do one Khan Academy practice set on converting standard form to slope-intercept form (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=standard%20form%20to%20slope-intercept%20form"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type 6x + 3y = 24, then y = \u22122x + 8. Same line!",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
