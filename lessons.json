@@ -960,6 +960,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiQSBsaW5lIGlzIHBhcmFsbGVsIHRvIHkgPSAzeCArIDUuIFdoYXQgaXMgaXRzIHNsb3BlPyIsICJjaG9pY2VzIjogWyIzIiwgIlx1MjIxMjMiLCAiMS8zIiwgIjUiXSwgImEiOiAwLCAid2h5IjogIlBhcmFsbGVsIGxpbmVzIGhhdmUgdGhlIHNhbWUgc2xvcGUsIHNvIDMuIn0=",
+    "eyJwcm9tcHQiOiAiQSBsaW5lIGlzIHBlcnBlbmRpY3VsYXIgdG8gYSBsaW5lIHdpdGggc2xvcGUgNS4gV2hhdCBpcyBpdHMgc2xvcGU/IiwgImNob2ljZXMiOiBbIlx1MjIxMjEvNSIsICIxLzUiLCAiXHUyMjEyNSIsICI1Il0sICJhIjogMCwgIndoeSI6ICJGbGlwIDUgdG8gMS81IGFuZCBzd2l0Y2ggdGhlIHNpZ246IFx1MjIxMjEvNS4ifQ==",
+    "eyJwcm9tcHQiOiAiV2hpY2ggbGluZSBpcyBwYXJhbGxlbCB0byB5ID0gXHUyMjEyMnggKyA0PyIsICJjaG9pY2VzIjogWyJ5ID0gXHUyMjEyMnggKyA5IiwgInkgPSAyeCArIDQiLCAieSA9IHgvMiArIDQiLCAieSA9IFx1MjIxMngvMiArIDkiXSwgImEiOiAwLCAid2h5IjogIlNhbWUgc2xvcGUgXHUyMjEyMiwgZGlmZmVyZW50IHN0YXJ0LiJ9",
+    "eyJwcm9tcHQiOiAiQSBwYXNzaW5nIGxhbmUgb24gYSBjb3VydCBncmlkIGhhcyBzbG9wZSAyLzMuIEEgZGVmZW5kZXIncyBsaW5lIGlzIHBlcnBlbmRpY3VsYXIuIEl0cyBzbG9wZT8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyMy8yIiwgIjMvMiIsICJcdTIyMTIyLzMiLCAiMi8zIl0sICJhIjogMCwgIndoeSI6ICJGbGlwIDIvMyB0byAzLzIsIHN3aXRjaCB0aGUgc2lnbjogXHUyMjEyMy8yLiJ9",
+    "eyJwcm9tcHQiOiAiTGluZSBrIGlzIDJ4ICsgeSA9IDYuIExpbmUgbSBpcyBwZXJwZW5kaWN1bGFyIHRvIGsuIFdoYXQgaXMgdGhlIHNsb3BlIG9mIG0/IiwgImNob2ljZXMiOiBbIjEvMiIsICJcdTIyMTIxLzIiLCAiMiIsICJcdTIyMTIyIl0sICJhIjogMCwgIndoeSI6ICJrIGlzIHkgPSBcdTIyMTIyeCArIDYsIHNsb3BlIFx1MjIxMjIuIFBlcnBlbmRpY3VsYXI6IDEvMi4ifQ=="
+   ],
+   "day": 30,
+   "title": "Twin Lines",
+   "video": "videos/day030.mp4",
+   "poster": "videos/day030.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBjb2FjaCBkcmF3cyBhIGRyaWxsIGxpbmUgb24gYSBjb3VydCBncmlkOiB5ID0gNHggKyAzLiBBIHNlY29uZCBsaW5lIGlzIHBlcnBlbmRpY3VsYXIgdG8gaXQuIFdoYXQgaXMgdGhlIHNsb3BlIG9mIHRoZSBzZWNvbmQgbGluZT8iLCAiY2hvaWNlcyI6IFsiXHUyMjEyMS80IiwgIjEvNCIsICJcdTIyMTI0IiwgIjQiXSwgImEiOiAwLCAiZXhwbGFpbiI6ICJQZXJwZW5kaWN1bGFyIHNsb3BlID0gZmxpcCB0aGUgZnJhY3Rpb24gYW5kIHN3aXRjaCB0aGUgc2lnbi4gU2xvcGUgNCAodGhhdCdzIDQvMSkgZmxpcHMgdG8gMS80LCB0aGVuIHRoZSBzaWduIHN3aXRjaGVzIHRvIFx1MjIxMjEvNC4gQ2hlY2s6IDQgXHUwMGQ3IChcdTIyMTIxLzQpID0gXHUyMjEyMS4ifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Twin Lines quest: do one Khan Academy practice set on parallel and perpendicular lines (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=parallel%20and%20perpendicular%20lines%20equations"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph y = 4x + 3 and y = \u2212x/4 + 3. See the perfect corner?",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

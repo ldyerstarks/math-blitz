@@ -1,6 +1,6 @@
 {
-  "last_day": 29,
-  "topic_index": 19,
+  "last_day": 30,
+  "topic_index": 20,
   "level": 5.3,
   "history": [
     {
@@ -238,11 +238,20 @@
       "day": 29,
       "topic": "Standard form to slope-intercept form (Fresh Start)",
       "title": "Flip The Form",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "video games",
       "asked": "A) football / B) sneakers",
       "sent_date": "2026-12-23"
+    },
+    {
+      "day": 30,
+      "topic": "Parallel and perpendicular lines (Fresh Start)",
+      "title": "Twin Lines",
+      "result": "pending",
+      "sent": false,
+      "theme": "basketball",
+      "asked": "A) phones / B) music"
     }
   ],
   "picks": [],
