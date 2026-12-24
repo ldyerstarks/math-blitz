@@ -249,9 +249,10 @@
       "topic": "Parallel and perpendicular lines (Fresh Start)",
       "title": "Twin Lines",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "basketball",
-      "asked": "A) phones / B) music"
+      "asked": "A) phones / B) music",
+      "sent_date": "2026-12-24"
     }
   ],
   "picks": [],
