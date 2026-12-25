@@ -259,9 +259,10 @@
       "topic": "Linear models: what slope and intercept mean in context (Fresh Start)",
       "title": "Game Math Decoded",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) sneakers / B) cars"
+      "asked": "A) sneakers / B) cars",
+      "sent_date": "2026-12-25"
     }
   ],
   "picks": [],
