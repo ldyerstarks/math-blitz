@@ -1,0 +1,193 @@
+{
+  "day": 31,
+  "title": "Game Math Decoded",
+  "topic": "Linear models: what slope and intercept mean in context (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "GAME MATH DECODED",
+      "sub": "What do the numbers in a line really mean?",
+      "tag": "SAT skill: linear models  ·  +25 XP",
+      "say": "Math Blitz! New one today: Game Math Decoded! What do the numbers in a line really mean? Sixty seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "SLOPE = PER",
+      "lines": [
+        {
+          "t": "C = 15t + 40",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "15 goes with t",
+          "c": "green",
+          "s": 90
+        },
+        {
+          "t": "15 coins PER minute",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Slope is the rate",
+      "note_at": 3.0,
+      "say": "Here's a coin counter: C equals fifteen t plus forty. The number stuck to t is the slope. Fifteen coins per minute!"
+    },
+    {
+      "kind": "board",
+      "heading": "NUMBER ALONE = START",
+      "lines": [
+        {
+          "t": "t = 0 minutes",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "C = 15(0) + 40 = 40",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "40 coins at the start",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Pause at time zero",
+      "note_at": 3.0,
+      "say": "Now pause at time zero. Fifteen times zero is zero, so you're holding forty coins. The lonely number is where you start."
+    },
+    {
+      "kind": "board",
+      "heading": "THE RULE",
+      "lines": [
+        {
+          "t": "slope = the PER",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "lonely number = the START",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "Per and Start",
+      "note_at": 3.0,
+      "say": "Easy rule: slope is the per. The lonely number is the start. Per and start!"
+    },
+    {
+      "kind": "question",
+      "prompt": "Coins: C = 15t + 40",
+      "ask": "What does the 15 mean?",
+      "choices": [
+        "Starting coins",
+        "Coins per minute",
+        "Mins for 40 coins",
+        "Coins at 15 min"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A game's coins are fifteen t plus forty, where t is minutes played. What does the fifteen mean? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, your coins after t minutes are C = 15t + 40. What does the 15 mean?",
+    "choices": [
+      "Coins you start with",
+      "Coins earned each minute",
+      "Minutes needed to earn 40 coins",
+      "Total coins after 15 minutes"
+    ],
+    "answer": 1,
+    "explain": "The number stuck to t is the slope, which is the rate: 15 coins per minute. The 40 is the start (t = 0).",
+    "trap_notes": {
+      "0": "Mixed up slope and start: the starting amount is the 40",
+      "2": "Flipped what the numbers measure",
+      "3": "That would be 15(15) + 40 = 265, not what 15 means"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Game Math quest: do one Khan Academy practice set on what slope and intercept mean in word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=linear%20models%20slope%20and%20intercept%20in%20context"
+    },
+    {
+      "name": "Desmos",
+      "label": "Graph y = 15x + 40. Where does it cross the y-axis? That's the start.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Score: S = 20m + 10 (m = minutes). What is the score at the start (m = 0)?",
+      "choices": [
+        "20",
+        "10",
+        "30",
+        "200"
+      ],
+      "answer": 1,
+      "why": "At m = 0 the score is just the lonely number, 10."
+    },
+    {
+      "prompt": "Level bar: y = 6x + 12, x = minutes played. How full is it after 5 minutes?",
+      "choices": [
+        "30",
+        "17",
+        "42",
+        "72"
+      ],
+      "answer": 2,
+      "why": "6 × 5 = 30, plus 12 is 42."
+    },
+    {
+      "prompt": "You have 120 gems and spend 8 each round. Which gives gems g after r rounds?",
+      "choices": [
+        "g = 8r + 120",
+        "g = 120 − 8r",
+        "g = 8 − 120r",
+        "g = 8r − 120"
+      ],
+      "answer": 1,
+      "why": "Start at 120, lose 8 per round: g = 120 − 8r."
+    },
+    {
+      "prompt": "A game server costs $12 to join plus $3 per hour. What is the cost for 7 hours?",
+      "choices": [
+        "$36",
+        "$21",
+        "$33",
+        "$105"
+      ],
+      "answer": 2,
+      "why": "3 × 7 = 21, plus the $12 start fee is $33."
+    },
+    {
+      "prompt": "Coins: C = 15t + 40. A skin costs 175 coins. After how many minutes can you buy it?",
+      "choices": [
+        "12",
+        "14",
+        "9",
+        "135"
+      ],
+      "answer": 2,
+      "why": "15t + 40 = 175, so 15t = 135 and t = 9."
+    }
+  ]
+}

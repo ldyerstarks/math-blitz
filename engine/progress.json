@@ -1,6 +1,6 @@
 {
-  "last_day": 30,
-  "topic_index": 20,
+  "last_day": 31,
+  "topic_index": 21,
   "level": 5.3,
   "history": [
     {
@@ -248,11 +248,20 @@
       "day": 30,
       "topic": "Parallel and perpendicular lines (Fresh Start)",
       "title": "Twin Lines",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "basketball",
       "asked": "A) phones / B) music",
       "sent_date": "2026-12-24"
+    },
+    {
+      "day": 31,
+      "topic": "Linear models: what slope and intercept mean in context (Fresh Start)",
+      "title": "Game Math Decoded",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) sneakers / B) cars"
     }
   ],
   "picks": [],

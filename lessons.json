@@ -994,6 +994,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiU2NvcmU6IFMgPSAyMG0gKyAxMCAobSA9IG1pbnV0ZXMpLiBXaGF0IGlzIHRoZSBzY29yZSBhdCB0aGUgc3RhcnQgKG0gPSAwKT8iLCAiY2hvaWNlcyI6IFsiMjAiLCAiMTAiLCAiMzAiLCAiMjAwIl0sICJhIjogMSwgIndoeSI6ICJBdCBtID0gMCB0aGUgc2NvcmUgaXMganVzdCB0aGUgbG9uZWx5IG51bWJlciwgMTAuIn0=",
+    "eyJwcm9tcHQiOiAiTGV2ZWwgYmFyOiB5ID0gNnggKyAxMiwgeCA9IG1pbnV0ZXMgcGxheWVkLiBIb3cgZnVsbCBpcyBpdCBhZnRlciA1IG1pbnV0ZXM/IiwgImNob2ljZXMiOiBbIjMwIiwgIjE3IiwgIjQyIiwgIjcyIl0sICJhIjogMiwgIndoeSI6ICI2IFx1MDBkNyA1ID0gMzAsIHBsdXMgMTIgaXMgNDIuIn0=",
+    "eyJwcm9tcHQiOiAiWW91IGhhdmUgMTIwIGdlbXMgYW5kIHNwZW5kIDggZWFjaCByb3VuZC4gV2hpY2ggZ2l2ZXMgZ2VtcyBnIGFmdGVyIHIgcm91bmRzPyIsICJjaG9pY2VzIjogWyJnID0gOHIgKyAxMjAiLCAiZyA9IDEyMCBcdTIyMTIgOHIiLCAiZyA9IDggXHUyMjEyIDEyMHIiLCAiZyA9IDhyIFx1MjIxMiAxMjAiXSwgImEiOiAxLCAid2h5IjogIlN0YXJ0IGF0IDEyMCwgbG9zZSA4IHBlciByb3VuZDogZyA9IDEyMCBcdTIyMTIgOHIuIn0=",
+    "eyJwcm9tcHQiOiAiQSBnYW1lIHNlcnZlciBjb3N0cyAkMTIgdG8gam9pbiBwbHVzICQzIHBlciBob3VyLiBXaGF0IGlzIHRoZSBjb3N0IGZvciA3IGhvdXJzPyIsICJjaG9pY2VzIjogWyIkMzYiLCAiJDIxIiwgIiQzMyIsICIkMTA1Il0sICJhIjogMiwgIndoeSI6ICIzIFx1MDBkNyA3ID0gMjEsIHBsdXMgdGhlICQxMiBzdGFydCBmZWUgaXMgJDMzLiJ9",
+    "eyJwcm9tcHQiOiAiQ29pbnM6IEMgPSAxNXQgKyA0MC4gQSBza2luIGNvc3RzIDE3NSBjb2lucy4gQWZ0ZXIgaG93IG1hbnkgbWludXRlcyBjYW4geW91IGJ1eSBpdD8iLCAiY2hvaWNlcyI6IFsiMTIiLCAiMTQiLCAiOSIsICIxMzUiXSwgImEiOiAyLCAid2h5IjogIjE1dCArIDQwID0gMTc1LCBzbyAxNXQgPSAxMzUgYW5kIHQgPSA5LiJ9"
+   ],
+   "day": 31,
+   "title": "Game Math Decoded",
+   "video": "videos/day031.mp4",
+   "poster": "videos/day031.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCB5b3VyIGNvaW5zIGFmdGVyIHQgbWludXRlcyBhcmUgQyA9IDE1dCArIDQwLiBXaGF0IGRvZXMgdGhlIDE1IG1lYW4/IiwgImNob2ljZXMiOiBbIkNvaW5zIHlvdSBzdGFydCB3aXRoIiwgIkNvaW5zIGVhcm5lZCBlYWNoIG1pbnV0ZSIsICJNaW51dGVzIG5lZWRlZCB0byBlYXJuIDQwIGNvaW5zIiwgIlRvdGFsIGNvaW5zIGFmdGVyIDE1IG1pbnV0ZXMiXSwgImEiOiAxLCAiZXhwbGFpbiI6ICJUaGUgbnVtYmVyIHN0dWNrIHRvIHQgaXMgdGhlIHNsb3BlLCB3aGljaCBpcyB0aGUgcmF0ZTogMTUgY29pbnMgcGVyIG1pbnV0ZS4gVGhlIDQwIGlzIHRoZSBzdGFydCAodCA9IDApLiJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Game Math quest: do one Khan Academy practice set on what slope and intercept mean in word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=linear%20models%20slope%20and%20intercept%20in%20context"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph y = 15x + 40. Where does it cross the y-axis? That's the start.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
