@@ -1028,6 +1028,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAieSA9IDJ4IGFuZCB4ICsgeSA9IDkuIFdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiMyIsICI2IiwgIjkiLCAiNC41Il0sICJhIjogMCwgIndoeSI6ICJTd2FwOiB4ICsgMnggPSA5LCBzbyAzeCA9IDkgYW5kIHggPSAzLiJ9",
+    "eyJwcm9tcHQiOiAieSA9IHggKyA0IGFuZCB4ICsgeSA9IDEyLiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIjgiLCAiNCIsICI2IiwgIjEyIl0sICJhIjogMSwgIndoeSI6ICJ4ICsgKHggKyA0KSA9IDEyLCBzbyAyeCA9IDggYW5kIHggPSA0LiJ9",
+    "eyJwcm9tcHQiOiAieCA9IDV5IGFuZCB4ICsgeSA9IDE4LiBXaGF0IGlzIHg/IiwgImNob2ljZXMiOiBbIjMiLCAiMTUiLCAiMTgiLCAiOTAiXSwgImEiOiAxLCAid2h5IjogIjV5ICsgeSA9IDE4LCBzbyB5ID0gMywgYW5kIHggPSA1IFx1MDBkNyAzID0gMTUuIn0=",
+    "eyJwcm9tcHQiOiAiQSBqZXJzZXkgY29zdHMgNCB0aW1lcyBhIGNhcC4gT25lIGplcnNleSBwbHVzIG9uZSBjYXAgaXMgJDc1LiBXaGF0IGRvZXMgdGhlIGNhcCBjb3N0PyIsICJjaG9pY2VzIjogWyIkNjAiLCAiJDI1IiwgIiQxNSIsICIkMzcuNTAiXSwgImEiOiAyLCAid2h5IjogImogPSA0Yywgc28gNGMgKyBjID0gNzUgYW5kIGMgPSAxNS4ifQ==",
+    "eyJwcm9tcHQiOiAieSA9IDN4IFx1MjIxMiAyIGFuZCB4ICsgeSA9IDEwLiBXaGF0IGlzIHk/IiwgImNob2ljZXMiOiBbIjMiLCAiNyIsICIxMiIsICIxMCJdLCAiYSI6IDEsICJ3aHkiOiAieCArIDN4IFx1MjIxMiAyID0gMTAgZ2l2ZXMgeCA9IDMsIHNvIHkgPSAzKDMpIFx1MjIxMiAyID0gNy4ifQ=="
+   ],
+   "day": 32,
+   "title": "Swap It In",
+   "video": "videos/day032.mp4",
+   "poster": "videos/day032.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBmb290YmFsbCB0ZWFtJ3MgcGFzc2luZyB5YXJkcyBwIGFyZSAzIHRpbWVzIGl0cyBydXNoaW5nIHlhcmRzIHI6IHAgPSAzci4gVG9nZXRoZXIgcCArIHIgPSAyNDAuIEhvdyBtYW55IHJ1c2hpbmcgeWFyZHM/IiwgImNob2ljZXMiOiBbIjYwIiwgIjE4MCIsICI4MCIsICIxMjAiXSwgImEiOiAwLCAiZXhwbGFpbiI6ICJTd2FwIHAgZm9yIDNyOiAzciArIHIgPSAyNDAsIHNvIDRyID0gMjQwIGFuZCByID0gNjAuICgxODAgaXMgdGhlIHBhc3NpbmcgeWFyZHMsIG5vdCB3aGF0IHRoZXkgYXNrZWQuKSJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Swap It In quest: do one Khan Academy practice set on solving systems by substitution (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20substitution"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph y = 3x and x + y = 240 in the same window. The crossing point is the answer.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

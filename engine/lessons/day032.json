@@ -1,0 +1,193 @@
+{
+  "day": 32,
+  "title": "Swap It In",
+  "topic": "Systems of equations: substitution (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "football",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "SWAP IT IN",
+      "sub": "Solve two equations with one swap",
+      "tag": "SAT skill: systems  ·  +25 XP",
+      "say": "Math Blitz! New one today: Swap It In! Two equations, one clean trick. Sixty seconds. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "SWAP ONE FOR THE OTHER",
+      "lines": [
+        {
+          "t": "a = 2b",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "a + b = 12",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "swap: 2b + b = 12",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Replace a with 2b",
+      "note_at": 3.0,
+      "say": "Two receivers caught twelve passes. Ana caught twice as many as Ben: a equals two b. See a in the second equation? Swap it for two b!"
+    },
+    {
+      "kind": "board",
+      "heading": "NOW SOLVE",
+      "lines": [
+        {
+          "t": "3b = 12",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "b = 4",
+          "c": "green",
+          "s": 100
+        },
+        {
+          "t": "Ben caught 4",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "One letter left",
+      "note_at": 3.0,
+      "say": "Two b plus b is three b. Three b equals twelve, so b is four. Ben caught four!"
+    },
+    {
+      "kind": "board",
+      "heading": "THE RULE",
+      "lines": [
+        {
+          "t": "swap, solve,",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "answer what was asked",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "Check the question",
+      "note_at": 3.0,
+      "say": "Swap, solve, then answer the exact thing they asked. Swap it in!"
+    },
+    {
+      "kind": "question",
+      "prompt": "p = 3r  and  p + r = 240",
+      "ask": "How many rushing yards (r)?",
+      "choices": [
+        "60",
+        "180",
+        "80",
+        "120"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! A team's passing yards are three times its rushing yards, and together they're two hundred forty. How many rushing yards? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A football team's passing yards p are 3 times its rushing yards r: p = 3r. Together p + r = 240. How many rushing yards?",
+    "choices": [
+      "60",
+      "180",
+      "80",
+      "120"
+    ],
+    "answer": 0,
+    "explain": "Swap p for 3r: 3r + r = 240, so 4r = 240 and r = 60. (180 is the passing yards, not what they asked.)",
+    "trap_notes": {
+      "1": "That's p (passing yards), the other letter",
+      "2": "Divided by 3 instead of combining 3r + r = 4r",
+      "3": "Split 240 in half without using p = 3r"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Swap It In quest: do one Khan Academy practice set on solving systems by substitution (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20substitution"
+    },
+    {
+      "name": "Desmos",
+      "label": "Graph y = 3x and x + y = 240 in the same window. The crossing point is the answer.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "y = 2x and x + y = 9. What is x?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "4.5"
+      ],
+      "answer": 0,
+      "why": "Swap: x + 2x = 9, so 3x = 9 and x = 3."
+    },
+    {
+      "prompt": "y = x + 4 and x + y = 12. What is x?",
+      "choices": [
+        "8",
+        "4",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "why": "x + (x + 4) = 12, so 2x = 8 and x = 4."
+    },
+    {
+      "prompt": "x = 5y and x + y = 18. What is x?",
+      "choices": [
+        "3",
+        "15",
+        "18",
+        "90"
+      ],
+      "answer": 1,
+      "why": "5y + y = 18, so y = 3, and x = 5 × 3 = 15."
+    },
+    {
+      "prompt": "A jersey costs 4 times a cap. One jersey plus one cap is $75. What does the cap cost?",
+      "choices": [
+        "$60",
+        "$25",
+        "$15",
+        "$37.50"
+      ],
+      "answer": 2,
+      "why": "j = 4c, so 4c + c = 75 and c = 15."
+    },
+    {
+      "prompt": "y = 3x − 2 and x + y = 10. What is y?",
+      "choices": [
+        "3",
+        "7",
+        "12",
+        "10"
+      ],
+      "answer": 1,
+      "why": "x + 3x − 2 = 10 gives x = 3, so y = 3(3) − 2 = 7."
+    }
+  ]
+}

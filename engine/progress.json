@@ -1,6 +1,6 @@
 {
-  "last_day": 31,
-  "topic_index": 21,
+  "last_day": 32,
+  "topic_index": 22,
   "level": 5.3,
   "history": [
     {
@@ -258,11 +258,20 @@
       "day": 31,
       "topic": "Linear models: what slope and intercept mean in context (Fresh Start)",
       "title": "Game Math Decoded",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "video games",
       "asked": "A) sneakers / B) cars",
       "sent_date": "2026-12-25"
+    },
+    {
+      "day": 32,
+      "topic": "Systems of equations: substitution (Fresh Start)",
+      "title": "Swap It In",
+      "result": "pending",
+      "sent": false,
+      "theme": "football",
+      "asked": "A) basketball / B) phones"
     }
   ],
   "picks": [],
