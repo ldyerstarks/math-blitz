@@ -279,9 +279,10 @@
       "topic": "Systems of equations: elimination (Fresh Start)",
       "title": "Cancel The Letter",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) too easy / B) about right"
+      "asked": "A) too easy / B) about right",
+      "sent_date": "2026-12-27"
     }
   ],
   "picks": [],
