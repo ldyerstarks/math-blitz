@@ -1,6 +1,6 @@
 {
-  "last_day": 32,
-  "topic_index": 22,
+  "last_day": 33,
+  "topic_index": 23,
   "level": 5.3,
   "history": [
     {
@@ -268,11 +268,20 @@
       "day": 32,
       "topic": "Systems of equations: substitution (Fresh Start)",
       "title": "Swap It In",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "football",
       "asked": "A) basketball / B) phones",
       "sent_date": "2026-12-26"
+    },
+    {
+      "day": 33,
+      "topic": "Systems of equations: elimination (Fresh Start)",
+      "title": "Cancel The Letter",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) too easy / B) about right"
     }
   ],
   "picks": [],

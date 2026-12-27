@@ -1,0 +1,193 @@
+{
+  "day": 33,
+  "title": "Cancel The Letter",
+  "topic": "Systems of equations: elimination (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "CANCEL THE LETTER",
+      "sub": "Add two equations and one letter vanishes",
+      "tag": "SAT skill: systems  ·  +25 XP",
+      "say": "Math Blitz! New one today: Cancel The Letter! Add two equations and a letter vanishes. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "ADD STRAIGHT DOWN",
+      "lines": [
+        {
+          "t": "s + f = 14",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "s − f = 6",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "add: 2s = 20",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "f and minus f cancel",
+      "note_at": 3.0,
+      "say": "Two players' scores. s plus f is fourteen. s minus f is six. Add them straight down. Plus f and minus f cancel! Two s equals twenty."
+    },
+    {
+      "kind": "board",
+      "heading": "NOW SOLVE",
+      "lines": [
+        {
+          "t": "2s = 20",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "s = 10",
+          "c": "green",
+          "s": 100
+        },
+        {
+          "t": "f = 4",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "Split the 20 in two",
+      "note_at": 3.0,
+      "say": "Two s equals twenty, so s is ten. Then f is fourteen minus ten, which is four."
+    },
+    {
+      "kind": "board",
+      "heading": "THE RULE",
+      "lines": [
+        {
+          "t": "opposites? add them",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "answer what was asked",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "Check the question",
+      "note_at": 3.0,
+      "say": "See a letter and its opposite? Add, solve, then answer exactly what they asked. Cancel it!"
+    },
+    {
+      "kind": "question",
+      "prompt": "s + f = 14  and  s − f = 6",
+      "ask": "What is your score (s)?",
+      "choices": [
+        "20",
+        "10",
+        "4",
+        "8"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Your score plus your friend's is fourteen, and your score minus theirs is six. What's your score? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, your score s plus your friend's score f is 14: s + f = 14. Also s − f = 6. What is your score s?",
+    "choices": [
+      "20",
+      "10",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "Add the equations: 2s = 20, so s = 10. (4 is your friend's score f, and 20 forgot to split in two.)",
+    "trap_notes": {
+      "0": "Stopped at 2s = 20 and forgot to divide by 2",
+      "2": "That's f (your friend's score), the other letter",
+      "3": "Subtracted 14 − 6 instead of adding the equations"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Cancel The Letter quest: do one Khan Academy practice set on solving systems by elimination (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20elimination"
+    },
+    {
+      "name": "Desmos",
+      "label": "Graph x + y = 14 and x − y = 6 in the same window. The crossing point is (10, 4).",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "x + y = 9 and x − y = 3. What is x?",
+      "choices": [
+        "6",
+        "12",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "why": "Add: 2x = 12, so x = 6."
+    },
+    {
+      "prompt": "a + b = 11 and a − b = 5. What is b?",
+      "choices": [
+        "8",
+        "16",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "why": "Add: 2a = 16, so a = 8, and b = 11 − 8 = 3."
+    },
+    {
+      "prompt": "2x + y = 13 and 3x − y = 12. What is x?",
+      "choices": [
+        "5",
+        "25",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "why": "Add: 5x = 25, so x = 5 (the y's cancel)."
+    },
+    {
+      "prompt": "Level 1 score plus Level 2 score is 50. Level 1 beat Level 2 by 12. What was Level 1's score?",
+      "choices": [
+        "62",
+        "31",
+        "19",
+        "38"
+      ],
+      "answer": 1,
+      "why": "a + b = 50 and a − b = 12 add to 2a = 62, so a = 31."
+    },
+    {
+      "prompt": "x + y = 12 and x − y = 8. What is 2x + 1?",
+      "choices": [
+        "21",
+        "20",
+        "11",
+        "10"
+      ],
+      "answer": 0,
+      "why": "Adding gives 2x = 20 right away, so 2x + 1 = 21."
+    }
+  ]
+}

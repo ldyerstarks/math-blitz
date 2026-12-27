@@ -1062,6 +1062,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAieCArIHkgPSA5IGFuZCB4IFx1MjIxMiB5ID0gMy4gV2hhdCBpcyB4PyIsICJjaG9pY2VzIjogWyI2IiwgIjEyIiwgIjMiLCAiOSJdLCAiYSI6IDAsICJ3aHkiOiAiQWRkOiAyeCA9IDEyLCBzbyB4ID0gNi4ifQ==",
+    "eyJwcm9tcHQiOiAiYSArIGIgPSAxMSBhbmQgYSBcdTIyMTIgYiA9IDUuIFdoYXQgaXMgYj8iLCAiY2hvaWNlcyI6IFsiOCIsICIxNiIsICIzIiwgIjYiXSwgImEiOiAyLCAid2h5IjogIkFkZDogMmEgPSAxNiwgc28gYSA9IDgsIGFuZCBiID0gMTEgXHUyMjEyIDggPSAzLiJ9",
+    "eyJwcm9tcHQiOiAiMnggKyB5ID0gMTMgYW5kIDN4IFx1MjIxMiB5ID0gMTIuIFdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiNSIsICIyNSIsICIzIiwgIjEiXSwgImEiOiAwLCAid2h5IjogIkFkZDogNXggPSAyNSwgc28geCA9IDUgKHRoZSB5J3MgY2FuY2VsKS4ifQ==",
+    "eyJwcm9tcHQiOiAiTGV2ZWwgMSBzY29yZSBwbHVzIExldmVsIDIgc2NvcmUgaXMgNTAuIExldmVsIDEgYmVhdCBMZXZlbCAyIGJ5IDEyLiBXaGF0IHdhcyBMZXZlbCAxJ3Mgc2NvcmU/IiwgImNob2ljZXMiOiBbIjYyIiwgIjMxIiwgIjE5IiwgIjM4Il0sICJhIjogMSwgIndoeSI6ICJhICsgYiA9IDUwIGFuZCBhIFx1MjIxMiBiID0gMTIgYWRkIHRvIDJhID0gNjIsIHNvIGEgPSAzMS4ifQ==",
+    "eyJwcm9tcHQiOiAieCArIHkgPSAxMiBhbmQgeCBcdTIyMTIgeSA9IDguIFdoYXQgaXMgMnggKyAxPyIsICJjaG9pY2VzIjogWyIyMSIsICIyMCIsICIxMSIsICIxMCJdLCAiYSI6IDAsICJ3aHkiOiAiQWRkaW5nIGdpdmVzIDJ4ID0gMjAgcmlnaHQgYXdheSwgc28gMnggKyAxID0gMjEuIn0="
+   ],
+   "day": 33,
+   "title": "Cancel The Letter",
+   "video": "videos/day033.mp4",
+   "poster": "videos/day033.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCB5b3VyIHNjb3JlIHMgcGx1cyB5b3VyIGZyaWVuZCdzIHNjb3JlIGYgaXMgMTQ6IHMgKyBmID0gMTQuIEFsc28gcyBcdTIyMTIgZiA9IDYuIFdoYXQgaXMgeW91ciBzY29yZSBzPyIsICJjaG9pY2VzIjogWyIyMCIsICIxMCIsICI0IiwgIjgiXSwgImEiOiAxLCAiZXhwbGFpbiI6ICJBZGQgdGhlIGVxdWF0aW9uczogMnMgPSAyMCwgc28gcyA9IDEwLiAoNCBpcyB5b3VyIGZyaWVuZCdzIHNjb3JlIGYsIGFuZCAyMCBmb3Jnb3QgdG8gc3BsaXQgaW4gdHdvLikifQ==",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Cancel The Letter quest: do one Khan Academy practice set on solving systems by elimination (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20elimination"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph x + y = 14 and x \u2212 y = 6 in the same window. The crossing point is (10, 4).",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
