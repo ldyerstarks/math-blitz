@@ -289,9 +289,10 @@
       "topic": "Systems of equations in word problems (Fresh Start)",
       "title": "Count The Buckets",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "basketball",
-      "asked": "A) football / B) food"
+      "asked": "A) football / B) food",
+      "sent_date": "2026-12-28"
     }
   ],
   "picks": [],
