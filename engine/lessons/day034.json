@@ -1,0 +1,198 @@
+{
+  "day": 34,
+  "title": "Count The Buckets",
+  "topic": "Systems of equations in word problems (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "basketball",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "COUNT THE BUCKETS",
+      "sub": "Two clues, two letters, one answer",
+      "tag": "SAT skill: systems  ·  +25 XP",
+      "say": "Math Blitz! New one today: Count The Buckets! Two clues, two letters, one answer. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "WRITE THE CLUES",
+      "lines": [
+        {
+          "t": "w = twos,  t = threes",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "shots: w + t = 10",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "points: 2w + 3t = 24",
+          "c": "yellow",
+          "s": 100
+        }
+      ],
+      "note": "One equation per clue",
+      "note_at": 3.0,
+      "say": "Ten shots, twenty-four points. Let w be twos, t be threes. Shots: w plus t is ten. Points: two w plus three t is twenty-four."
+    },
+    {
+      "kind": "board",
+      "heading": "SWAP w FOR 10 − t",
+      "lines": [
+        {
+          "t": "2(10 − t) + 3t = 24",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "20 + t = 24",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "t = 4,  w = 6",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "4 threes and 6 twos",
+      "note_at": 3.0,
+      "say": "Swap w for ten minus t. That's twenty plus t equals twenty-four. So t is four, and w is six."
+    },
+    {
+      "kind": "board",
+      "heading": "THE RULE",
+      "lines": [
+        {
+          "t": "name your letters",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "one equation per clue",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "answer what was asked",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "Check the question",
+      "note_at": 3.0,
+      "say": "Name your letters, write one equation per clue, then answer exactly what they asked. Buckets!"
+    },
+    {
+      "kind": "question",
+      "prompt": "10 shots, 24 points",
+      "ask": "How many threes (t)?",
+      "choices": [
+        "6",
+        "4",
+        "8",
+        "14"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Ten shots, twenty-four points, twos and threes. How many threes? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A player takes 10 shots, all 2-pointers and 3-pointers, and scores 24 points. Let w = 2-pointers made and t = 3-pointers made. How many 3-pointers did the player make?",
+    "choices": [
+      "6",
+      "4",
+      "8",
+      "14"
+    ],
+    "answer": 1,
+    "explain": "w + t = 10 and 2w + 3t = 24. Swap w = 10 − t: 20 + t = 24, so t = 4. (6 is the number of 2-pointers, w.)",
+    "trap_notes": {
+      "0": "That's w (the 2-pointers), the other letter",
+      "2": "24 ÷ 3, ignoring the 2-pointers",
+      "3": "24 − 10, mixing up shots and points"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Count The Buckets quest: do one Khan Academy practice set on systems of equations word problems (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20word%20problems"
+    },
+    {
+      "name": "Desmos",
+      "label": "Graph w + t = 10 and 2w + 3t = 24 in the same window. The crossing point is (6, 4).",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Two numbers add to 15 and differ by 3. What is the bigger number?",
+      "choices": [
+        "6",
+        "12",
+        "9",
+        "18"
+      ],
+      "answer": 2,
+      "why": "a + b = 15 and a − b = 3 add to 2a = 18, so a = 9."
+    },
+    {
+      "prompt": "A player made 8 shots (twos and threes) for 19 points. How many threes?",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "16"
+      ],
+      "answer": 1,
+      "why": "w + t = 8 and 2w + 3t = 19 give 16 + t = 19, so t = 3."
+    },
+    {
+      "prompt": "2 adult + 1 student ticket = $26. 1 adult + 1 student = $17. Adult ticket?",
+      "choices": [
+        "8",
+        "12",
+        "9",
+        "18"
+      ],
+      "answer": 2,
+      "why": "Subtract the equations: a = 26 − 17 = 9."
+    },
+    {
+      "prompt": "Team store: 3 hoodies + 2 caps = $96. 1 hoodie + 2 caps = $48. Price of one hoodie?",
+      "choices": [
+        "24",
+        "12",
+        "16",
+        "48"
+      ],
+      "answer": 0,
+      "why": "Subtract: 2h = 48, so h = 24."
+    },
+    {
+      "prompt": "13 shots (twos and threes) for 30 points. How many points came from threes?",
+      "choices": [
+        "4",
+        "18",
+        "12",
+        "9"
+      ],
+      "answer": 2,
+      "why": "w + t = 13 and 2w + 3t = 30 give t = 4, so threes scored 3 × 4 = 12."
+    }
+  ]
+}

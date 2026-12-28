@@ -1096,6 +1096,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiVHdvIG51bWJlcnMgYWRkIHRvIDE1IGFuZCBkaWZmZXIgYnkgMy4gV2hhdCBpcyB0aGUgYmlnZ2VyIG51bWJlcj8iLCAiY2hvaWNlcyI6IFsiNiIsICIxMiIsICI5IiwgIjE4Il0sICJhIjogMiwgIndoeSI6ICJhICsgYiA9IDE1IGFuZCBhIFx1MjIxMiBiID0gMyBhZGQgdG8gMmEgPSAxOCwgc28gYSA9IDkuIn0=",
+    "eyJwcm9tcHQiOiAiQSBwbGF5ZXIgbWFkZSA4IHNob3RzICh0d29zIGFuZCB0aHJlZXMpIGZvciAxOSBwb2ludHMuIEhvdyBtYW55IHRocmVlcz8iLCAiY2hvaWNlcyI6IFsiNSIsICIzIiwgIjQiLCAiMTYiXSwgImEiOiAxLCAid2h5IjogIncgKyB0ID0gOCBhbmQgMncgKyAzdCA9IDE5IGdpdmUgMTYgKyB0ID0gMTksIHNvIHQgPSAzLiJ9",
+    "eyJwcm9tcHQiOiAiMiBhZHVsdCArIDEgc3R1ZGVudCB0aWNrZXQgPSAkMjYuIDEgYWR1bHQgKyAxIHN0dWRlbnQgPSAkMTcuIEFkdWx0IHRpY2tldD8iLCAiY2hvaWNlcyI6IFsiOCIsICIxMiIsICI5IiwgIjE4Il0sICJhIjogMiwgIndoeSI6ICJTdWJ0cmFjdCB0aGUgZXF1YXRpb25zOiBhID0gMjYgXHUyMjEyIDE3ID0gOS4ifQ==",
+    "eyJwcm9tcHQiOiAiVGVhbSBzdG9yZTogMyBob29kaWVzICsgMiBjYXBzID0gJDk2LiAxIGhvb2RpZSArIDIgY2FwcyA9ICQ0OC4gUHJpY2Ugb2Ygb25lIGhvb2RpZT8iLCAiY2hvaWNlcyI6IFsiMjQiLCAiMTIiLCAiMTYiLCAiNDgiXSwgImEiOiAwLCAid2h5IjogIlN1YnRyYWN0OiAyaCA9IDQ4LCBzbyBoID0gMjQuIn0=",
+    "eyJwcm9tcHQiOiAiMTMgc2hvdHMgKHR3b3MgYW5kIHRocmVlcykgZm9yIDMwIHBvaW50cy4gSG93IG1hbnkgcG9pbnRzIGNhbWUgZnJvbSB0aHJlZXM/IiwgImNob2ljZXMiOiBbIjQiLCAiMTgiLCAiMTIiLCAiOSJdLCAiYSI6IDIsICJ3aHkiOiAidyArIHQgPSAxMyBhbmQgMncgKyAzdCA9IDMwIGdpdmUgdCA9IDQsIHNvIHRocmVlcyBzY29yZWQgMyBcdTAwZDcgNCA9IDEyLiJ9"
+   ],
+   "day": 34,
+   "title": "Count The Buckets",
+   "video": "videos/day034.mp4",
+   "poster": "videos/day034.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBwbGF5ZXIgdGFrZXMgMTAgc2hvdHMsIGFsbCAyLXBvaW50ZXJzIGFuZCAzLXBvaW50ZXJzLCBhbmQgc2NvcmVzIDI0IHBvaW50cy4gTGV0IHcgPSAyLXBvaW50ZXJzIG1hZGUgYW5kIHQgPSAzLXBvaW50ZXJzIG1hZGUuIEhvdyBtYW55IDMtcG9pbnRlcnMgZGlkIHRoZSBwbGF5ZXIgbWFrZT8iLCAiY2hvaWNlcyI6IFsiNiIsICI0IiwgIjgiLCAiMTQiXSwgImEiOiAxLCAiZXhwbGFpbiI6ICJ3ICsgdCA9IDEwIGFuZCAydyArIDN0ID0gMjQuIFN3YXAgdyA9IDEwIFx1MjIxMiB0OiAyMCArIHQgPSAyNCwgc28gdCA9IDQuICg2IGlzIHRoZSBudW1iZXIgb2YgMi1wb2ludGVycywgdy4pIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Count The Buckets quest: do one Khan Academy practice set on systems of equations word problems (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20word%20problems"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph w + t = 10 and 2w + 3t = 24 in the same window. The crossing point is (6, 4).",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
