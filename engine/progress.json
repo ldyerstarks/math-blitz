@@ -1,6 +1,6 @@
 {
-  "last_day": 34,
-  "topic_index": 24,
+  "last_day": 35,
+  "topic_index": 25,
   "level": 5.3,
   "history": [
     {
@@ -288,11 +288,20 @@
       "day": 34,
       "topic": "Systems of equations in word problems (Fresh Start)",
       "title": "Count The Buckets",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "basketball",
       "asked": "A) football / B) food",
       "sent_date": "2026-12-28"
+    },
+    {
+      "day": 35,
+      "topic": "Systems with no solution / infinitely many solutions (Fresh Start; Boss Battle held until he's back)",
+      "title": "Same Speed, No Tie",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) cars / B) football"
     }
   ],
   "picks": [],

@@ -1130,6 +1130,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAieSA9IDJ4ICsgMSBhbmQgeSA9IDJ4ICsgNy4gSG93IG1hbnkgc29sdXRpb25zIGRvZXMgdGhlIHN5c3RlbSBoYXZlPyIsICJjaG9pY2VzIjogWyJFeGFjdGx5IG9uZSIsICJOb25lIiwgIkluZmluaXRlbHkgbWFueSIsICJFeGFjdGx5IHR3byJdLCAiYSI6IDEsICJ3aHkiOiAiU2FtZSBzbG9wZSAyLCBkaWZmZXJlbnQgc3RhcnRzLCBzbyB0aGUgbGluZXMgYXJlIHBhcmFsbGVsIGFuZCBuZXZlciBtZWV0LiJ9",
+    "eyJwcm9tcHQiOiAieCArIHkgPSA0IGFuZCAyeCArIDJ5ID0gOC4gSG93IG1hbnkgc29sdXRpb25zIGRvZXMgdGhlIHN5c3RlbSBoYXZlPyIsICJjaG9pY2VzIjogWyJOb25lIiwgIkV4YWN0bHkgb25lIiwgIkluZmluaXRlbHkgbWFueSIsICJFeGFjdGx5IHR3byJdLCAiYSI6IDIsICJ3aHkiOiAiRG91YmxlIHRoZSBmaXJzdCBlcXVhdGlvbiBhbmQgeW91IGdldCB0aGUgc2Vjb25kLCBzbyBpdCBpcyB0aGUgc2FtZSBsaW5lLiJ9",
+    "eyJwcm9tcHQiOiAiSG93IG1hbnkgc29sdXRpb25zIGRvZXMgNHggXHUyMjEyIDcgPSA0eCArIDIgaGF2ZT8iLCAiY2hvaWNlcyI6IFsiTm9uZSIsICJFeGFjdGx5IG9uZSIsICJJbmZpbml0ZWx5IG1hbnkiLCAiRXhhY3RseSB0d28iXSwgImEiOiAwLCAid2h5IjogIlN1YnRyYWN0IDR4IGZyb20gYm90aCBzaWRlczogXHUyMjEyNyA9IDIgaXMgZmFsc2UsIHNvIG5vIHggd29ya3MuIn0=",
+    "eyJwcm9tcHQiOiAiUGxhbiBBIGNvc3RzICQxMCArICQzIHBlciBob3VyLiBQbGFuIEIgY29zdHMgJDE1ICsgJDMgcGVyIGhvdXIuIFdoZW4gZG8gdGhleSBjb3N0IHRoZSBzYW1lPyIsICJjaG9pY2VzIjogWyJBZnRlciA1IGhvdXJzIiwgIkFmdGVyIDAgaG91cnMiLCAiQWZ0ZXIgMyBob3VycyIsICJOZXZlciJdLCAiYSI6IDMsICJ3aHkiOiAiMTAgKyAzaCA9IDE1ICsgM2ggZ2l2ZXMgMTAgPSAxNSwgd2hpY2ggaXMgZmFsc2UuIEIgaXMgYWx3YXlzICQ1IG1vcmUuIn0=",
+    "eyJwcm9tcHQiOiAiRm9yIHdoYXQgayBkb2VzIHkgPSA0eCArIDEgYW5kIHkgPSBreCArIDYgaGF2ZSBubyBzb2x1dGlvbj8iLCAiY2hvaWNlcyI6IFsiayA9IDUiLCAiayA9IDQiLCAiayA9IDEiLCAiayA9IDYiXSwgImEiOiAxLCAid2h5IjogIk5vIHNvbHV0aW9uIG5lZWRzIHRoZSBzYW1lIHNsb3BlIChrID0gNCkgYnV0IGRpZmZlcmVudCBzdGFydHMgKDEgYW5kIDYpLiJ9"
+   ],
+   "day": 35,
+   "title": "Same Speed, No Tie",
+   "video": "videos/day035.mp4",
+   "poster": "videos/day035.jpg",
+   "q": "eyJwcm9tcHQiOiAiSW4gYSBnYW1lLCBQbGF5ZXIgQSdzIHNjb3JlIGFmdGVyIHggbGV2ZWxzIGlzIDN4ICsgNC4gUGxheWVyIEIncyBzY29yZSBpcyAzeCArIDkuIEZvciB3aGljaCB4IGRvIHRoZSB0d28gc2NvcmVzIHRpZT8iLCAiY2hvaWNlcyI6IFsieCA9IDUiLCAieCA9IDAiLCAiTmV2ZXIgdGllIiwgIkFsd2F5cyB0aWVkIl0sICJhIjogMiwgImV4cGxhaW4iOiAiU2V0IDN4ICsgNCA9IDN4ICsgOS4gVGhlIHgncyBjYW5jZWwgYW5kIHlvdSBnZXQgNCA9IDksIHdoaWNoIGlzIGZhbHNlLiBTbyB0aGVyZSBpcyBubyB4IHdoZXJlIHRoZXkgdGllOiBzYW1lIHNwZWVkLCBkaWZmZXJlbnQgc3RhcnQuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Same Speed quest: do one Khan Academy practice set on systems with no solution or infinitely many solutions (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20number%20of%20solutions"
+    },
+    {
+     "name": "Desmos",
+     "label": "Graph y = 3x + 4 and y = 3x + 9 in the same window. Parallel lines never cross.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

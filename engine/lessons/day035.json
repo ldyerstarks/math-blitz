@@ -1,0 +1,198 @@
+{
+  "day": 35,
+  "title": "Same Speed, No Tie",
+  "topic": "Systems with no solution / infinitely many solutions (Fresh Start; Boss Battle held until he's back)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "SAME SPEED, NO TIE",
+      "sub": "Can two lines never meet?",
+      "tag": "SAT skill: systems  ·  +25 XP",
+      "say": "Math Blitz! New one today: Same Speed, No Tie! Can two lines never meet? Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "SAME SPEED, NEW START",
+      "lines": [
+        {
+          "t": "A: y = 3x + 4",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "B: y = 3x + 9",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "same slope = parallel",
+          "c": "yellow",
+          "s": 90
+        }
+      ],
+      "note": "Parallel lines never meet",
+      "note_at": 3.0,
+      "say": "Two players earn three points a level. A starts with four, B starts with nine. Same speed, so the lines are parallel. They never meet!"
+    },
+    {
+      "kind": "board",
+      "heading": "SET THEM EQUAL",
+      "lines": [
+        {
+          "t": "3x + 4 = 3x + 9",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "4 = 9  ???",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "false means NO solution",
+          "c": "green",
+          "s": 90
+        }
+      ],
+      "note": "The x's cancel",
+      "note_at": 3.0,
+      "say": "Set them equal. Subtract three x from both sides. Four equals nine? Nope! A false statement means no solution."
+    },
+    {
+      "kind": "board",
+      "heading": "THREE OUTCOMES",
+      "lines": [
+        {
+          "t": "4 = 9 false: none",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "4 = 4 true: every x",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "x = 2: just one",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "Watch what the x's do",
+      "note_at": 3.0,
+      "say": "Letters vanish and it's false? None. Letters vanish and it's true? Every x works. Otherwise, just one solution. Now you!"
+    },
+    {
+      "kind": "question",
+      "prompt": "A: 3x + 4   B: 3x + 9",
+      "ask": "When do they tie?",
+      "choices": [
+        "x = 5",
+        "x = 0",
+        "Never tie",
+        "Always tied"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Same speed, different start. When do the scores tie? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "In a game, Player A's score after x levels is 3x + 4. Player B's score is 3x + 9. For which x do the two scores tie?",
+    "choices": [
+      "x = 5",
+      "x = 0",
+      "Never tie",
+      "Always tied"
+    ],
+    "answer": 2,
+    "explain": "Set 3x + 4 = 3x + 9. The x's cancel and you get 4 = 9, which is false. So there is no x where they tie: same speed, different start.",
+    "trap_notes": {
+      "0": "9 − 4 = 5 is the gap between the starts, not a tie point",
+      "1": "At x = 0 the scores are 4 and 9, not equal",
+      "3": "Always tied needs a TRUE statement like 4 = 4"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Same Speed quest: do one Khan Academy practice set on systems with no solution or infinitely many solutions (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20equations%20number%20of%20solutions"
+    },
+    {
+      "name": "Desmos",
+      "label": "Graph y = 3x + 4 and y = 3x + 9 in the same window. Parallel lines never cross.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "y = 2x + 1 and y = 2x + 7. How many solutions does the system have?",
+      "choices": [
+        "Exactly one",
+        "None",
+        "Infinitely many",
+        "Exactly two"
+      ],
+      "answer": 1,
+      "why": "Same slope 2, different starts, so the lines are parallel and never meet."
+    },
+    {
+      "prompt": "x + y = 4 and 2x + 2y = 8. How many solutions does the system have?",
+      "choices": [
+        "None",
+        "Exactly one",
+        "Infinitely many",
+        "Exactly two"
+      ],
+      "answer": 2,
+      "why": "Double the first equation and you get the second, so it is the same line."
+    },
+    {
+      "prompt": "How many solutions does 4x − 7 = 4x + 2 have?",
+      "choices": [
+        "None",
+        "Exactly one",
+        "Infinitely many",
+        "Exactly two"
+      ],
+      "answer": 0,
+      "why": "Subtract 4x from both sides: −7 = 2 is false, so no x works."
+    },
+    {
+      "prompt": "Plan A costs $10 + $3 per hour. Plan B costs $15 + $3 per hour. When do they cost the same?",
+      "choices": [
+        "After 5 hours",
+        "After 0 hours",
+        "After 3 hours",
+        "Never"
+      ],
+      "answer": 3,
+      "why": "10 + 3h = 15 + 3h gives 10 = 15, which is false. B is always $5 more."
+    },
+    {
+      "prompt": "For what k does y = 4x + 1 and y = kx + 6 have no solution?",
+      "choices": [
+        "k = 5",
+        "k = 4",
+        "k = 1",
+        "k = 6"
+      ],
+      "answer": 1,
+      "why": "No solution needs the same slope (k = 4) but different starts (1 and 6)."
+    }
+  ]
+}
