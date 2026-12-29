@@ -299,9 +299,10 @@
       "topic": "Systems with no solution / infinitely many solutions (Fresh Start; Boss Battle held until he's back)",
       "title": "Same Speed, No Tie",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "video games",
-      "asked": "A) cars / B) football"
+      "asked": "A) cars / B) football",
+      "sent_date": "2026-12-29"
     }
   ],
   "picks": [],
