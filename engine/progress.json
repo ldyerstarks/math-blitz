@@ -309,9 +309,10 @@
       "topic": "Systems of inequalities and graphs (Fresh Start)",
       "title": "Both Rules Win",
       "result": "pending",
-      "sent": false,
+      "sent": true,
       "theme": "football",
-      "asked": "A) basketball / B) sneakers"
+      "asked": "A) basketball / B) sneakers",
+      "sent_date": "2026-12-30"
     }
   ],
   "picks": [],
