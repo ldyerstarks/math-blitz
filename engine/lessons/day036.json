@@ -1,0 +1,198 @@
+{
+  "day": 36,
+  "title": "Both Rules Win",
+  "topic": "Systems of inequalities and graphs (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "football",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "BOTH RULES WIN",
+      "sub": "Two rules, one point",
+      "tag": "SAT skill: systems  ·  +25 XP",
+      "say": "Math Blitz! New one today: Both Rules Win! Two rules, one point. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "TWO RULES, ONE SPOT",
+      "lines": [
+        {
+          "t": "y > 2x − 1",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "y ≤ −x + 6",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "test the point (1, 3)",
+          "c": "yellow",
+          "s": 90
+        }
+      ],
+      "note": "A kicker needs a spot that passes both",
+      "note_at": 3.0,
+      "say": "Two rules for a good kick spot. Y is bigger than two x minus one. Y is at most negative x plus six. Let's test the spot one, three."
+    },
+    {
+      "kind": "board",
+      "heading": "PLUG IT IN",
+      "lines": [
+        {
+          "t": "Rule 1: 3 > 1  true",
+          "c": "green",
+          "s": 95
+        },
+        {
+          "t": "Rule 2: 3 ≤ 5  true",
+          "c": "green",
+          "s": 95
+        },
+        {
+          "t": "both true = solution",
+          "c": "yellow",
+          "s": 90
+        }
+      ],
+      "note": "x = 1 and y = 3",
+      "note_at": 3.0,
+      "say": "Plug it in. Three is bigger than one. True! Three is at most five. True! Both rules pass, so one, three is a solution."
+    },
+    {
+      "kind": "board",
+      "heading": "ONE FAIL = OUT",
+      "lines": [
+        {
+          "t": "Try (2, 3)",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "Rule 1: 3 > 3  false",
+          "c": "pink",
+          "s": 95
+        },
+        {
+          "t": "one fail = not a solution",
+          "c": "yellow",
+          "s": 85
+        }
+      ],
+      "note": "Strictly bigger means the line itself does not count",
+      "note_at": 3.0,
+      "say": "Now try two, three. Three bigger than three? False! One rule fails, so it's out. Bigger than means the line itself doesn't count. Now you!"
+    },
+    {
+      "kind": "question",
+      "prompt": "y > 2x − 1   y ≤ −x + 6",
+      "ask": "Which point passes both?",
+      "choices": [
+        "(2, 5)",
+        "(1, 3)",
+        "(3, 2)",
+        "(2, 3)"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! Which kick spot passes both rules? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A kicker's spot (x, y) is good if y > 2x − 1 and y ≤ −x + 6. Which spot is good?",
+    "choices": [
+      "(2, 5)",
+      "(1, 3)",
+      "(3, 2)",
+      "(2, 3)"
+    ],
+    "answer": 1,
+    "explain": "Plug (1, 3) into both rules: 3 > 1 is true and 3 ≤ 5 is true. Every other spot fails at least one rule.",
+    "trap_notes": {
+      "0": "(2, 5) passes rule 1 but 5 ≤ 4 is false",
+      "2": "(3, 2) passes rule 2 but 2 > 5 is false",
+      "3": "3 > 3 is false: > does not allow the line itself"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Both Rules quest: do one Khan Academy practice set on systems of inequalities (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20inequalities"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y > 2x − 1 and y ≤ −x + 6 in the same window. The spot where the shading overlaps is where both rules win.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "Which point is a solution of both y > x and y < 5?",
+      "choices": [
+        "(1, 3)",
+        "(3, 1)",
+        "(2, 5)",
+        "(1, 7)"
+      ],
+      "answer": 0,
+      "why": "Only (1, 3) has y bigger than x and y under 5."
+    },
+    {
+      "prompt": "Which point is a solution of both x + y ≤ 8 and x ≥ 3?",
+      "choices": [
+        "(2, 4)",
+        "(5, 3)",
+        "(4, 5)",
+        "(1, 6)"
+      ],
+      "answer": 1,
+      "why": "(5, 3): 5 + 3 = 8 is at most 8, and 5 is at least 3."
+    },
+    {
+      "prompt": "Which point is a solution of both y > x − 2 and y ≤ 4?",
+      "choices": [
+        "(3, 1)",
+        "(1, 5)",
+        "(0, 0)",
+        "(−1, −4)"
+      ],
+      "answer": 2,
+      "why": "(0, 0): 0 > −2 is true and 0 ≤ 4 is true."
+    },
+    {
+      "prompt": "Touchdown = 6, field goal = 3. Need 20+ points in at most 5 scores. Which (TDs, FGs) works?",
+      "choices": [
+        "(1, 4)",
+        "(3, 3)",
+        "(2, 3)",
+        "(1, 2)"
+      ],
+      "answer": 2,
+      "why": "(2, 3): 12 + 9 = 21 points is at least 20, and 5 scores is at most 5."
+    },
+    {
+      "prompt": "The point (2, k) is a solution of y > x and y ≤ 6. What is the greatest whole number k?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "why": "k must be bigger than 2 and at most 6, so the greatest whole number is 6."
+    }
+  ]
+}

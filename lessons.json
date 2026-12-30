@@ -1164,6 +1164,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiV2hpY2ggcG9pbnQgaXMgYSBzb2x1dGlvbiBvZiBib3RoIHkgPiB4IGFuZCB5IDwgNT8iLCAiY2hvaWNlcyI6IFsiKDEsIDMpIiwgIigzLCAxKSIsICIoMiwgNSkiLCAiKDEsIDcpIl0sICJhIjogMCwgIndoeSI6ICJPbmx5ICgxLCAzKSBoYXMgeSBiaWdnZXIgdGhhbiB4IGFuZCB5IHVuZGVyIDUuIn0=",
+    "eyJwcm9tcHQiOiAiV2hpY2ggcG9pbnQgaXMgYSBzb2x1dGlvbiBvZiBib3RoIHggKyB5IFx1MjI2NCA4IGFuZCB4IFx1MjI2NSAzPyIsICJjaG9pY2VzIjogWyIoMiwgNCkiLCAiKDUsIDMpIiwgIig0LCA1KSIsICIoMSwgNikiXSwgImEiOiAxLCAid2h5IjogIig1LCAzKTogNSArIDMgPSA4IGlzIGF0IG1vc3QgOCwgYW5kIDUgaXMgYXQgbGVhc3QgMy4ifQ==",
+    "eyJwcm9tcHQiOiAiV2hpY2ggcG9pbnQgaXMgYSBzb2x1dGlvbiBvZiBib3RoIHkgPiB4IFx1MjIxMiAyIGFuZCB5IFx1MjI2NCA0PyIsICJjaG9pY2VzIjogWyIoMywgMSkiLCAiKDEsIDUpIiwgIigwLCAwKSIsICIoXHUyMjEyMSwgXHUyMjEyNCkiXSwgImEiOiAyLCAid2h5IjogIigwLCAwKTogMCA+IFx1MjIxMjIgaXMgdHJ1ZSBhbmQgMCBcdTIyNjQgNCBpcyB0cnVlLiJ9",
+    "eyJwcm9tcHQiOiAiVG91Y2hkb3duID0gNiwgZmllbGQgZ29hbCA9IDMuIE5lZWQgMjArIHBvaW50cyBpbiBhdCBtb3N0IDUgc2NvcmVzLiBXaGljaCAoVERzLCBGR3MpIHdvcmtzPyIsICJjaG9pY2VzIjogWyIoMSwgNCkiLCAiKDMsIDMpIiwgIigyLCAzKSIsICIoMSwgMikiXSwgImEiOiAyLCAid2h5IjogIigyLCAzKTogMTIgKyA5ID0gMjEgcG9pbnRzIGlzIGF0IGxlYXN0IDIwLCBhbmQgNSBzY29yZXMgaXMgYXQgbW9zdCA1LiJ9",
+    "eyJwcm9tcHQiOiAiVGhlIHBvaW50ICgyLCBrKSBpcyBhIHNvbHV0aW9uIG9mIHkgPiB4IGFuZCB5IFx1MjI2NCA2LiBXaGF0IGlzIHRoZSBncmVhdGVzdCB3aG9sZSBudW1iZXIgaz8iLCAiY2hvaWNlcyI6IFsiNSIsICI2IiwgIjciLCAiMiJdLCAiYSI6IDEsICJ3aHkiOiAiayBtdXN0IGJlIGJpZ2dlciB0aGFuIDIgYW5kIGF0IG1vc3QgNiwgc28gdGhlIGdyZWF0ZXN0IHdob2xlIG51bWJlciBpcyA2LiJ9"
+   ],
+   "day": 36,
+   "title": "Both Rules Win",
+   "video": "videos/day036.mp4",
+   "poster": "videos/day036.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBraWNrZXIncyBzcG90ICh4LCB5KSBpcyBnb29kIGlmIHkgPiAyeCBcdTIyMTIgMSBhbmQgeSBcdTIyNjQgXHUyMjEyeCArIDYuIFdoaWNoIHNwb3QgaXMgZ29vZD8iLCAiY2hvaWNlcyI6IFsiKDIsIDUpIiwgIigxLCAzKSIsICIoMywgMikiLCAiKDIsIDMpIl0sICJhIjogMSwgImV4cGxhaW4iOiAiUGx1ZyAoMSwgMykgaW50byBib3RoIHJ1bGVzOiAzID4gMSBpcyB0cnVlIGFuZCAzIFx1MjI2NCA1IGlzIHRydWUuIEV2ZXJ5IG90aGVyIHNwb3QgZmFpbHMgYXQgbGVhc3Qgb25lIHJ1bGUuIn0=",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Both Rules quest: do one Khan Academy practice set on systems of inequalities (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=systems%20of%20inequalities"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y > 2x \u2212 1 and y \u2264 \u2212x + 6 in the same window. The spot where the shading overlaps is where both rules win.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {
