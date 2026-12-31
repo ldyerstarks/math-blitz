@@ -1,0 +1,203 @@
+{
+  "day": 37,
+  "title": "Name That Output",
+  "topic": "Linear functions and f(x) notation (Fresh Start)",
+  "sat_domain": "Algebra",
+  "level": 4.8,
+  "boss": false,
+  "fresh_start": true,
+  "theme": "video games",
+  "voice": "am_puck",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "kind": "title",
+      "big": "NAME THAT OUTPUT",
+      "sub": "f(x) is just a machine",
+      "tag": "SAT skill: f(x)  ·  +25 XP",
+      "say": "Math Blitz! New one today: Name That Output! F of x is just a machine. Let's go!"
+    },
+    {
+      "kind": "board",
+      "heading": "F OF X = A MACHINE",
+      "lines": [
+        {
+          "t": "f(x) = 3x + 2",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "x goes in, f(x) comes out",
+          "c": "white",
+          "s": 90
+        },
+        {
+          "t": "f(4): put 4 in for x",
+          "c": "yellow",
+          "s": 90
+        }
+      ],
+      "note": "3 points a coin, plus a 2 point bonus",
+      "note_at": 3.0,
+      "say": "Three points a coin, plus a two point bonus: f of x equals three x plus two. F of four? Put four in for x."
+    },
+    {
+      "kind": "board",
+      "heading": "PLUG AND CRUNCH",
+      "lines": [
+        {
+          "t": "f(4) = 3(4) + 2",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "= 12 + 2",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "f(4) = 14",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "4 coins = 14 points",
+      "note_at": 3.0,
+      "say": "Three times four is twelve. Plus two is fourteen. So f of four equals fourteen. Four coins, fourteen points."
+    },
+    {
+      "kind": "board",
+      "heading": "WORK IT BACKWARDS",
+      "lines": [
+        {
+          "t": "f(x) = 20",
+          "c": "yellow",
+          "s": 100
+        },
+        {
+          "t": "3x + 2 = 20",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "3x = 18",
+          "c": "white",
+          "s": 100
+        },
+        {
+          "t": "x = 6",
+          "c": "green",
+          "s": 100
+        }
+      ],
+      "note": "f(x) = 20 means the OUTPUT is 20",
+      "note_at": 3.0,
+      "say": "Now flip it! If f of x equals twenty, the output is twenty. Solve three x plus two equals twenty. X is six. Now you!"
+    },
+    {
+      "kind": "question",
+      "prompt": "f(x) = 4x − 3   f(a) = 17",
+      "ask": "What is a?",
+      "choices": [
+        "17",
+        "20",
+        "5",
+        "4.25"
+      ],
+      "hold": 3.0,
+      "say": "Your turn! The output is seventeen. What is a? Tap your answer!"
+    }
+  ],
+  "question": {
+    "prompt": "A player's score is f(x) = 4x − 3, where x is kills. If f(a) = 17, what is a?",
+    "choices": [
+      "17",
+      "20",
+      "5",
+      "4.25"
+    ],
+    "answer": 2,
+    "explain": "f(a) = 17 means the output is 17, so solve 4a − 3 = 17. Add 3 to get 4a = 20, then divide by 4: a = 5.",
+    "trap_notes": {
+      "0": "17 is the output, not the input a",
+      "1": "20 adds the 3 but forgets to divide by 4",
+      "3": "4.25 divides 17 by 4 but forgets to add the 3 first"
+    }
+  },
+  "resources": [
+    {
+      "name": "Khan Academy",
+      "quest": true,
+      "label": "Name That Output quest: do one Khan Academy practice set on function notation (get 3 right in a row).",
+      "button": "Practice on Khan Academy",
+      "url": "https://www.khanacademy.org/search?page_search_query=evaluating%20functions"
+    },
+    {
+      "name": "Desmos",
+      "label": "Type y = 4x − 3 and find the spot where y = 17. The x there is a.",
+      "url": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Khan: Get Ready for SAT Prep",
+      "label": "Free warm-up course for SAT Math, made for students starting early.",
+      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+  ],
+  "rapid": [
+    {
+      "prompt": "If f(x) = 2x + 1, what is f(3)?",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answer": 2,
+      "why": "2(3) + 1 = 6 + 1 = 7."
+    },
+    {
+      "prompt": "If g(x) = 5x − 8, what is g(4)?",
+      "choices": [
+        "28",
+        "12",
+        "−20",
+        "−4"
+      ],
+      "answer": 1,
+      "why": "5(4) − 8 = 20 − 8 = 12."
+    },
+    {
+      "prompt": "If f(x) = 3x − 7 and f(x) = 11, what is x?",
+      "choices": [
+        "18",
+        "4",
+        "6",
+        "26"
+      ],
+      "answer": 2,
+      "why": "3x − 7 = 11, so 3x = 18 and x = 6."
+    },
+    {
+      "prompt": "Coins after x levels: f(x) = 12x + 30. How many coins after 5 levels?",
+      "choices": [
+        "90",
+        "60",
+        "420",
+        "162"
+      ],
+      "answer": 0,
+      "why": "12(5) + 30 = 60 + 30 = 90."
+    },
+    {
+      "prompt": "If f(x) = 2x + 5, what is f(x + 1)?",
+      "choices": [
+        "2x + 6",
+        "2x + 7",
+        "3x + 6",
+        "2x + 2"
+      ],
+      "answer": 1,
+      "why": "Put x + 1 in: 2(x + 1) + 5 = 2x + 7."
+    }
+  ]
+}

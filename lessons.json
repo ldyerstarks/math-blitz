@@ -1198,6 +1198,40 @@
      "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
     }
    ]
+  },
+  {
+   "rapid": [
+    "eyJwcm9tcHQiOiAiSWYgZih4KSA9IDJ4ICsgMSwgd2hhdCBpcyBmKDMpPyIsICJjaG9pY2VzIjogWyI2IiwgIjgiLCAiNyIsICI1Il0sICJhIjogMiwgIndoeSI6ICIyKDMpICsgMSA9IDYgKyAxID0gNy4ifQ==",
+    "eyJwcm9tcHQiOiAiSWYgZyh4KSA9IDV4IFx1MjIxMiA4LCB3aGF0IGlzIGcoNCk/IiwgImNob2ljZXMiOiBbIjI4IiwgIjEyIiwgIlx1MjIxMjIwIiwgIlx1MjIxMjQiXSwgImEiOiAxLCAid2h5IjogIjUoNCkgXHUyMjEyIDggPSAyMCBcdTIyMTIgOCA9IDEyLiJ9",
+    "eyJwcm9tcHQiOiAiSWYgZih4KSA9IDN4IFx1MjIxMiA3IGFuZCBmKHgpID0gMTEsIHdoYXQgaXMgeD8iLCAiY2hvaWNlcyI6IFsiMTgiLCAiNCIsICI2IiwgIjI2Il0sICJhIjogMiwgIndoeSI6ICIzeCBcdTIyMTIgNyA9IDExLCBzbyAzeCA9IDE4IGFuZCB4ID0gNi4ifQ==",
+    "eyJwcm9tcHQiOiAiQ29pbnMgYWZ0ZXIgeCBsZXZlbHM6IGYoeCkgPSAxMnggKyAzMC4gSG93IG1hbnkgY29pbnMgYWZ0ZXIgNSBsZXZlbHM/IiwgImNob2ljZXMiOiBbIjkwIiwgIjYwIiwgIjQyMCIsICIxNjIiXSwgImEiOiAwLCAid2h5IjogIjEyKDUpICsgMzAgPSA2MCArIDMwID0gOTAuIn0=",
+    "eyJwcm9tcHQiOiAiSWYgZih4KSA9IDJ4ICsgNSwgd2hhdCBpcyBmKHggKyAxKT8iLCAiY2hvaWNlcyI6IFsiMnggKyA2IiwgIjJ4ICsgNyIsICIzeCArIDYiLCAiMnggKyAyIl0sICJhIjogMSwgIndoeSI6ICJQdXQgeCArIDEgaW46IDIoeCArIDEpICsgNSA9IDJ4ICsgNy4ifQ=="
+   ],
+   "day": 37,
+   "title": "Name That Output",
+   "video": "videos/day037.mp4",
+   "poster": "videos/day037.jpg",
+   "q": "eyJwcm9tcHQiOiAiQSBwbGF5ZXIncyBzY29yZSBpcyBmKHgpID0gNHggXHUyMjEyIDMsIHdoZXJlIHggaXMga2lsbHMuIElmIGYoYSkgPSAxNywgd2hhdCBpcyBhPyIsICJjaG9pY2VzIjogWyIxNyIsICIyMCIsICI1IiwgIjQuMjUiXSwgImEiOiAyLCAiZXhwbGFpbiI6ICJmKGEpID0gMTcgbWVhbnMgdGhlIG91dHB1dCBpcyAxNywgc28gc29sdmUgNGEgXHUyMjEyIDMgPSAxNy4gQWRkIDMgdG8gZ2V0IDRhID0gMjAsIHRoZW4gZGl2aWRlIGJ5IDQ6IGEgPSA1LiJ9",
+   "boss": false,
+   "resources": [
+    {
+     "name": "Khan Academy",
+     "quest": true,
+     "label": "Name That Output quest: do one Khan Academy practice set on function notation (get 3 right in a row).",
+     "button": "Practice on Khan Academy",
+     "url": "https://www.khanacademy.org/search?page_search_query=evaluating%20functions"
+    },
+    {
+     "name": "Desmos",
+     "label": "Type y = 4x \u2212 3 and find the spot where y = 17. The x there is a.",
+     "url": "https://www.desmos.com/calculator"
+    },
+    {
+     "name": "Khan: Get Ready for SAT Prep",
+     "label": "Free warm-up course for SAT Math, made for students starting early.",
+     "url": "https://www.khanacademy.org/search?page_search_query=get%20ready%20for%20SAT%20prep%20math"
+    }
+   ]
   }
  ],
  "prizes": {

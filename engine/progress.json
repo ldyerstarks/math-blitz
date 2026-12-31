@@ -1,6 +1,6 @@
 {
-  "last_day": 36,
-  "topic_index": 26,
+  "last_day": 37,
+  "topic_index": 27,
   "level": 5.3,
   "history": [
     {
@@ -308,11 +308,20 @@
       "day": 36,
       "topic": "Systems of inequalities and graphs (Fresh Start)",
       "title": "Both Rules Win",
-      "result": "pending",
+      "result": "skipped",
       "sent": true,
       "theme": "football",
       "asked": "A) basketball / B) sneakers",
       "sent_date": "2026-12-30"
+    },
+    {
+      "day": 37,
+      "topic": "Linear functions and f(x) notation (Fresh Start)",
+      "title": "Name That Output",
+      "result": "pending",
+      "sent": false,
+      "theme": "video games",
+      "asked": "A) music / B) shopping"
     }
   ],
   "picks": [],
